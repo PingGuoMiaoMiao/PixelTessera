@@ -1,0 +1,292 @@
+<!doctype html>
+<!--
+  PixelTessera — 2D level & pixel-animation editor workspace
+  Copyright (c) 2026 苹果喵喵
+  SPDX-License-Identifier: MIT
+  Licensed under the MIT License; see LICENSE.
+-->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="PixelTessera 浏览器编辑器：编辑瓦片层、实体、碰撞、触发器与像素动画，支持 Tiled / Aseprite JSON 导入导出与浏览器试玩。">
+  <title>编辑器 — PixelTessera</title>
+  <link rel="stylesheet" href="assets/css/editor.css">
+</head>
+<body>
+<script>
+  (function () {
+    var q = new URLSearchParams(location.search);
+    if (q.has("embed")) document.body.classList.add("embed");
+  })();
+</script>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-logo" viewBox="0 0 16 16">
+    <rect x="1" y="1" width="6" height="6" fill="currentColor"/>
+    <rect x="9" y="1" width="6" height="6" fill="#fffcf5"/>
+    <rect x="1" y="9" width="6" height="6" fill="#fffcf5"/>
+    <rect x="9" y="9" width="6" height="6" fill="currentColor"/>
+    <rect x="6" y="6" width="4" height="4" fill="#ffc549" stroke="currentColor" stroke-width="1"/>
+  </symbol>
+  <symbol id="i-undo" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M5 3h5v2h2v2h2v6h-2v2H8v-2h4V8h-2V6H5v3H3V7H1V5h2V3z"/>
+  </symbol>
+  <symbol id="i-redo" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M11 3H6v2H4v2H2v6h2v2h4v-2H4V8h2V6h5v3h2V7h2V5h-2V3z"/>
+  </symbol>
+  <symbol id="i-play" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M4 2h2v2h2v2h2v2H8v2H6v2H4z"/>
+  </symbol>
+  <symbol id="i-pause" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M4 3h3v10H4zM9 3h3v10H9z"/>
+  </symbol>
+  <symbol id="i-eye" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M2 7h2V5h8v2h2v2h-2v2H4V9H2zM7 7h2v2H7z"/>
+  </symbol>
+  <symbol id="i-lock" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M5 2h6v2h2v4h2v6H1V8h2V4h2zm2 2v4h2V4zM3 9v3h10V9z"/>
+  </symbol>
+  <symbol id="i-up" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M7 3h2v2h2v2h2v2H9v4H7V9H3V7h2V5h2z"/>
+  </symbol>
+  <symbol id="i-down" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M7 3h2v4h4v2h-2v2h-2v2H7v-2H5V9H3V7h4z"/>
+  </symbol>
+  <symbol id="i-zoom-fit" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M2 2h4v2H4v2H2zM10 2h4v4h-2V4h-2zM2 10h2v2h2v2H2zM12 10h2v4h-4v-2h2z"/>
+  </symbol>
+</svg>
+
+<header class="app-header">
+  <a class="app-brand" href="index.html" title="返回首页">
+    <span class="app-logo" aria-hidden="true"><svg><use href="#i-logo"/></svg></span>
+    <span class="app-name">PixelTessera</span>
+    <span class="app-sub">EDITOR</span>
+  </a>
+  <div class="header-divider"></div>
+  <div class="project-title">
+    <span class="project-dot" aria-hidden="true"></span>
+    <input id="project-name" type="text" value="苔原小径" aria-label="项目名称" maxlength="48" spellcheck="false">
+    <span class="tiny-badge" id="schema-badge">schema v1</span>
+  </div>
+  <div class="header-actions">
+    <button id="btn-undo" class="icon-btn" type="button" title="撤销 (Ctrl+Z)" aria-label="撤销" disabled><svg><use href="#i-undo"/></svg></button>
+    <button id="btn-redo" class="icon-btn" type="button" title="重做 (Shift+Ctrl+Z)" aria-label="重做" disabled><svg><use href="#i-redo"/></svg></button>
+    <span class="header-divider"></span>
+    <div class="menu-wrap" id="menu-file">
+      <button class="btn btn-ghost btn-sm" type="button" aria-haspopup="true" aria-expanded="false">文件 ▾</button>
+      <div class="menu-panel" role="menu">
+        <div class="menu-label">项目</div>
+        <button type="button" data-action="new" role="menuitem">新建项目 <span class="k">空白</span></button>
+        <button type="button" data-action="open-project" role="menuitem">打开项目… <span class="k">.json</span></button>
+        <button type="button" data-action="save-local" role="menuitem">保存到本地 <span class="k">Ctrl S</span></button>
+        <button type="button" data-action="download-project" role="menuitem">另存为项目文件 <span class="k">.ptproj</span></button>
+        <div class="menu-sep"></div>
+        <button type="button" data-action="reset-sample" role="menuitem">重置为示例项目</button>
+      </div>
+    </div>
+    <div class="menu-wrap" id="menu-import">
+      <button class="btn btn-ghost btn-sm" type="button" aria-haspopup="true" aria-expanded="false">导入 ▾</button>
+      <div class="menu-panel" role="menu">
+        <div class="menu-label">开放格式（常用子集）</div>
+        <button type="button" data-action="import-tiled" role="menuitem">导入 Tiled JSON… <span class="k">.json</span></button>
+        <button type="button" data-action="import-aseprite" role="menuitem">导入 Aseprite JSON… <span class="k">.json</span></button>
+        <div class="menu-sep"></div>
+        <button type="button" data-action="open-project" role="menuitem">打开 PixelTessera 项目</button>
+      </div>
+    </div>
+    <div class="menu-wrap" id="menu-export">
+      <button class="btn btn-ghost btn-sm" type="button" aria-haspopup="true" aria-expanded="false">导出 ▾</button>
+      <div class="menu-panel" role="menu">
+        <button type="button" data-action="download-project" role="menuitem">项目文件 .ptproj <span class="k">JSON</span></button>
+        <button type="button" data-action="export-neutral" role="menuitem">中性 JSON <span class="k">scene.json</span></button>
+        <button type="button" data-action="export-mbt" role="menuitem">MoonBit 数据模块 <span class="k">.mbt</span></button>
+        <button type="button" data-action="export-tiled" role="menuitem">Tiled JSON <span class="k">.json</span></button>
+      </div>
+    </div>
+    <a class="btn btn-ghost btn-sm hide-embed" href="index.html">首页</a>
+    <button id="btn-preview" class="btn btn-primary" type="button"><span id="preview-btn-symbol">▶</span><span id="preview-btn-label">试玩预览</span></button>
+  </div>
+</header>
+
+<input type="file" id="file-project" accept=".json,.ptproj,application/json" hidden>
+<input type="file" id="file-tiled" accept=".json,application/json" hidden>
+<input type="file" id="file-aseprite" accept=".json,application/json" hidden>
+
+<main class="editor-shell">
+  <aside class="sidebar left-sidebar" aria-label="工具、图块、实体与图层">
+    <section class="side-block">
+      <div class="side-head"><h2>工具</h2><span class="hint">V B E G M H X</span></div>
+      <div class="tool-grid" id="tool-list" role="toolbar" aria-label="编辑工具">
+        <button class="tool-btn active" type="button" data-tool="select" title="选择 / 移动实体 (V)"><span class="tool-key">V</span><span>选择</span></button>
+        <button class="tool-btn" type="button" data-tool="brush" title="画笔 (B)"><span class="tool-key">B</span><span>画笔</span></button>
+        <button class="tool-btn" type="button" data-tool="eraser" title="橡皮 (E)"><span class="tool-key">E</span><span>橡皮</span></button>
+        <button class="tool-btn" type="button" data-tool="fill" title="填充 (G)"><span class="tool-key">G</span><span>填充</span></button>
+        <button class="tool-btn" type="button" data-tool="rect" title="矩形选择 (M)"><span class="tool-key">M</span><span>矩形选</span></button>
+        <button class="tool-btn" type="button" data-tool="entity" title="放置实体 (X)"><span class="tool-key">X</span><span>实体</span></button>
+        <button class="tool-btn" type="button" data-tool="pan" title="平移画布 (H / 按住空格)"><span class="tool-key">H</span><span>平移</span></button>
+      </div>
+    </section>
+
+    <section class="side-block">
+      <div class="side-head"><h2>图块</h2><span class="hint" id="tile-count">8 种</span></div>
+      <div class="tile-palette" id="tile-palette"></div>
+    </section>
+
+    <section class="side-block">
+      <div class="side-head"><h2>实体</h2><span class="hint">X 放置</span></div>
+      <div class="entity-palette" id="entity-palette"></div>
+    </section>
+
+    <section class="side-block">
+      <div class="side-head">
+        <h2>图层</h2>
+        <div class="layer-actions">
+          <button id="btn-add-layer" class="mini-btn" type="button" title="新建瓦片图层">+</button>
+          <button id="btn-del-layer" class="mini-btn danger" type="button" title="删除当前图层">−</button>
+        </div>
+      </div>
+      <div id="layer-list" class="layer-list"></div>
+      <p class="side-note">列表顶部在上层；可切换可见 / 锁定，锁定图层不接受绘制。</p>
+    </section>
+
+    <section class="side-block">
+      <div class="side-head"><h2>资源</h2><span class="hint" id="missing-assets">缺失 0</span></div>
+      <div class="atlas-preview"><canvas id="atlas-preview" width="160" height="80" aria-label="图集预览"></canvas></div>
+      <ul class="asset-list" id="asset-list"></ul>
+    </section>
+  </aside>
+
+  <section class="workspace-wrap" aria-label="编辑画布与时间轴">
+    <div class="workspace-bar">
+      <div class="ws-left">
+        <span class="ws-pill" id="scene-info">场景 1 · 24×14 · 16px</span>
+        <span class="ws-status" id="save-status">已自动保存</span>
+      </div>
+      <div class="ws-right">
+        <label class="toggle-chip"><input type="checkbox" id="toggle-grid" checked><span>网格</span></label>
+        <label class="toggle-chip"><input type="checkbox" id="toggle-snap" checked><span>吸附</span></label>
+        <label class="toggle-chip"><input type="checkbox" id="toggle-colliders" checked><span>碰撞</span></label>
+        <span class="divider"></span>
+        <button id="zoom-out" class="mini-btn" type="button" title="缩小 (-)">−</button>
+        <span id="zoom-label" class="zoom-label">100%</span>
+        <button id="zoom-in" class="mini-btn" type="button" title="放大 (+)">+</button>
+        <button id="zoom-fit" class="mini-btn" type="button" title="适应窗口"><svg width="11" height="11" aria-hidden="true"><use href="#i-zoom-fit"/></svg></button>
+      </div>
+    </div>
+
+    <div class="canvas-viewport" id="canvas-viewport">
+      <div class="canvas-stage" id="canvas-stage">
+        <canvas id="editor-canvas" width="768" height="448" aria-label="关卡编辑画布。使用工具绘制瓦片或选择实体。"></canvas>
+        <div class="hover-hint" id="hover-hint">左键绘制 · 右键擦除 · 空格拖拽平移</div>
+      </div>
+      <div class="preview-hud" id="preview-hud" hidden>
+        <span class="hud-tag">试玩预览</span>
+        <span class="hud-msg" id="preview-message">方向键 / A D 移动 · 空格 / W / ↑ 跳跃 · Esc 返回编辑</span>
+        <button id="btn-exit-preview" class="btn btn-sm" type="button">退出 (Esc)</button>
+      </div>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+
+    <section class="timeline" aria-label="动画时间轴">
+      <div class="timeline-head">
+        <div class="timeline-title">
+          <h2>动画</h2>
+          <div id="clip-tabs" class="clip-tabs"></div>
+        </div>
+        <div class="timeline-actions">
+          <button id="btn-add-clip" class="mini-btn" type="button" title="新建动画片段">+ 片段</button>
+          <button id="btn-del-clip" class="mini-btn danger" type="button" title="删除当前片段">删除</button>
+          <button id="btn-play-clip" class="btn btn-sm" type="button" title="播放 / 暂停 (Enter)"><svg width="11" height="11" aria-hidden="true"><use id="play-clip-icon" href="#i-play"/></svg><span id="play-clip-label">播放</span></button>
+        </div>
+      </div>
+      <div class="timeline-body">
+        <div class="frame-strip" id="frame-strip"></div>
+        <div class="timeline-side">
+          <label class="field-row"><span>循环模式</span>
+            <select id="clip-loop">
+              <option value="loop">循环</option>
+              <option value="once">单次</option>
+              <option value="pingpong">往复</option>
+            </select>
+          </label>
+          <label class="field-row"><span>帧时长 (ms)</span><input id="frame-duration" type="number" min="20" max="2000" step="10" value="150"></label>
+          <label class="field-row"><span>锚点 X / Y</span><span class="inline-inputs"><input id="clip-anchor-x" type="number" min="0" max="32" value="5"><input id="clip-anchor-y" type="number" min="0" max="32" value="12"></span></label>
+          <label class="field-row"><span>事件标记</span><input id="clip-events" type="text" placeholder="step, jump" value=""></label>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <aside class="sidebar right-sidebar" aria-label="检查器与项目设置">
+    <section class="side-block">
+      <div class="side-head"><h2>检查器</h2><span class="hint" id="selection-kind">未选中</span></div>
+      <div id="inspector-empty" class="empty-panel">
+        <p>用 <b>V</b> 选择工具点击实体，或切到 <b>B</b> 画笔绘制当前瓦片图层。</p>
+        <ul class="tip-list">
+          <li>左键绘制，右键擦除</li>
+          <li>空格 + 拖拽平移画布</li>
+          <li>方向键微调选中实体，Shift 为 8px</li>
+          <li>Ctrl+C / Ctrl+V 复制粘贴</li>
+        </ul>
+      </div>
+      <div id="inspector-entity" hidden>
+        <label class="field-col"><span>名称</span><input id="entity-name" type="text" maxlength="40"></label>
+        <label class="field-col"><span>预制体 / 类型</span><select id="entity-prefab"></select></label>
+        <div class="grid-2">
+          <label class="field-col"><span>X</span><input id="entity-x" type="number" step="1"></label>
+          <label class="field-col"><span>Y</span><input id="entity-y" type="number" step="1"></label>
+          <label class="field-col"><span>宽</span><input id="entity-w" type="number" min="4" max="256" step="1"></label>
+          <label class="field-col"><span>高</span><input id="entity-h" type="number" min="4" max="256" step="1"></label>
+          <label class="field-col"><span>旋转°</span><input id="entity-rotation" type="number" step="5" min="-180" max="180"></label>
+          <label class="field-col"><span>缩放</span><input id="entity-scale" type="number" min="0.25" max="4" step="0.25"></label>
+        </div>
+        <label class="check-row"><input type="checkbox" id="entity-collider"><span>Collider 组件（实体碰撞）</span></label>
+        <label class="check-row"><input type="checkbox" id="entity-trigger"><span>Trigger 组件（触发器）</span></label>
+        <label class="field-col"><span>AnimationPlayer 片段</span><select id="entity-clip"><option value="">无</option></select></label>
+        <div class="inspector-actions">
+          <button id="btn-copy-entity" class="mini-btn" type="button">复制</button>
+          <button id="btn-paste-entity" class="mini-btn" type="button">粘贴</button>
+          <button id="btn-delete-entity" class="mini-btn danger" type="button">删除</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="side-block">
+      <div class="side-head"><h2>项目设置</h2><span class="hint">schema v1</span></div>
+      <div class="grid-2">
+        <label class="field-col"><span>列数 (8–40)</span><input id="scene-cols" type="number" min="8" max="40" step="1"></label>
+        <label class="field-col"><span>行数 (8–24)</span><input id="scene-rows" type="number" min="8" max="24" step="1"></label>
+      </div>
+      <button id="btn-apply-size" class="btn btn-sm full-width" type="button" style="margin-top:7px">应用画布尺寸</button>
+      <p class="side-note">上限：40×24 瓦片、200 实体、8 图层、64 帧。超出会明确报错。</p>
+      <div class="stats-mini" id="project-stats"></div>
+    </section>
+
+    <section class="side-block">
+      <div class="side-head"><h2>快捷操作</h2><span class="hint">键盘</span></div>
+      <div class="shortcut-card">
+        <div><kbd>Space</kbd><span>按住平移画布</span></div>
+        <div><kbd>Enter</kbd><span>播放 / 暂停动画</span></div>
+        <div><kbd>P</kbd><span>进入 / 退出试玩</span></div>
+        <div><kbd>Ctrl</kbd><kbd>S</kbd><span>立即保存到本地</span></div>
+        <div><kbd>Delete</kbd><span>删除选中实体 / 区域</span></div>
+      </div>
+    </section>
+  </aside>
+</main>
+
+<div class="modal-backdrop" id="modal-backdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-head"><h2 id="modal-title">提示</h2><button id="modal-close" class="mini-btn" type="button" aria-label="关闭">×</button></div>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-foot" id="modal-foot"></div>
+  </div>
+</div>
+
+<script src="assets/js/pixel-art.js"></script>
+<script src="assets/js/editor.js"></script>
+</body>
+</html>

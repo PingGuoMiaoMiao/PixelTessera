@@ -1,0 +1,6 @@
+# OpenSeek session data and local scratch files
+.openseek/
+
+# Local build / dependency directories
+_build/
+node_modules/
