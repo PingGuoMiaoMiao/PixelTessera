@@ -751,12 +751,23 @@ body.embed .right-sidebar .side-block:last-child { display: none; }
   .project-title { flex: 1; }
   .editor-shell { display: flex; flex-direction: column; height: auto; }
   .left-sidebar { order: 2; flex-direction: row; overflow-x: auto; border-right: 0; border-top: 1.5px solid var(--line-soft); }
-  .left-sidebar .side-block { min-width: 190px; }
-  .workspace-wrap { order: 1; min-height: 520px; }
+  .left-sidebar .side-block { min-width: 190px; flex: none; }
+  .right-sidebar {
+    display: flex;
+    order: 3;
+    flex-direction: row;
+    overflow-x: auto;
+    border-left: 0;
+    border-top: 1.5px solid var(--line-soft);
+    padding: 8px;
+    gap: 8px;
+  }
+  .right-sidebar .side-block { min-width: 238px; flex: none; }
+  .workspace-wrap { order: 1; min-height: 720px; }
   .timeline { max-height: none; }
   .timeline-body { grid-template-columns: minmax(0, 1fr); }
   .timeline-side { border-left: 0; border-top: 1.5px solid var(--line-faint); padding-left: 0; padding-top: 6px; }
-  .canvas-viewport { min-height: 320px; }
+  .canvas-viewport { min-height: 360px; }
   .workspace-bar { height: auto; min-height: 34px; flex-wrap: wrap; padding: 4px 8px; gap: 4px 8px; }
   .ws-left { flex-wrap: wrap; }
   .ws-status { display: none; }
