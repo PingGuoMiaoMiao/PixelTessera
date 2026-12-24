@@ -852,18 +852,6 @@
   function _M0TP219moonbit_2dcommunity7rabbita3App(param0) {
     this.builder = param0;
   }
-  function _M0TP212pixeltessera3web5Model(param0, param1, param2, param3, param4, param5) {
-    this.grid = param0;
-    this.selected_tile = param1;
-    this.undo_stack = param2;
-    this.redo_stack = param3;
-    this.show_grid = param4;
-    this.last_action = param5;
-  }
-  function _M0TPB5ArrayGRPB5ArrayGiEE(param0, param1) {
-    this.buf = param0;
-    this.len = param1;
-  }
   function _M0DTP212pixeltessera3web3Msg10SelectTile(param0) {
     this._0 = param0;
   }
@@ -888,6 +876,18 @@
   function _M0DTP212pixeltessera3web3Msg10ToggleGrid() {}
   _M0DTP212pixeltessera3web3Msg10ToggleGrid.prototype.$tag = 6;
   var _M0DTP212pixeltessera3web3Msg10ToggleGrid__ = new _M0DTP212pixeltessera3web3Msg10ToggleGrid();
+  function _M0TP212pixeltessera3web5Model(param0, param1, param2, param3, param4, param5) {
+    this.grid = param0;
+    this.selected_tile = param1;
+    this.undo_stack = param2;
+    this.redo_stack = param3;
+    this.show_grid = param4;
+    this.last_action = param5;
+  }
+  function _M0TPB5ArrayGRPB5ArrayGiEE(param0, param1) {
+    this.buf = param0;
+    this.len = param1;
+  }
   var _M0FP0130moonbit_2dcommunity_2frabbita_2finternal_2fruntime_2fDummyHost_24as_24_40moonbit_2dcommunity_2frabbita_2finternal_2fruntime_2eHost = { method_0: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime9DummyHostP419moonbit_2dcommunity7rabbita8internal7runtime4Host5flush, method_1: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime9DummyHostP419moonbit_2dcommunity7rabbita8internal7runtime4Host7cleanup, method_2: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime9DummyHostP419moonbit_2dcommunity7rabbita8internal7runtime4Host11get__stores, method_3: _M0IP016_24default__implP319moonbit_2dcommunity7rabbita3cmd9Scheduler3addGRP419moonbit_2dcommunity7rabbita8internal7runtime9DummyHostE, method_4: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime9DummyHostP319moonbit_2dcommunity7rabbita3cmd9Scheduler14queue__command, method_5: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime9DummyHostP319moonbit_2dcommunity7rabbita3cmd9Scheduler27set__url__changed__injector, method_6: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime9DummyHostP319moonbit_2dcommunity7rabbita3cmd9Scheduler27set__url__request__injector, method_7: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime9DummyHostP319moonbit_2dcommunity7rabbita3cmd7Context14get__base__uri, method_8: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime9DummyHostP319moonbit_2dcommunity7rabbita3cmd7Context20inject__url__changed, method_9: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime9DummyHostP319moonbit_2dcommunity7rabbita3cmd7Context20inject__url__request };
   var _M0FP0132moonbit_2dcommunity_2frabbita_2finternal_2fruntime_2fBrowserHost_24as_24_40moonbit_2dcommunity_2frabbita_2finternal_2fruntime_2eHost = { method_0: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHostP419moonbit_2dcommunity7rabbita8internal7runtime4Host5flush, method_1: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHostP419moonbit_2dcommunity7rabbita8internal7runtime4Host7cleanup, method_2: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHostP419moonbit_2dcommunity7rabbita8internal7runtime4Host11get__stores, method_3: _M0IP016_24default__implP319moonbit_2dcommunity7rabbita3cmd9Scheduler3addGRP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHostE, method_4: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHostP319moonbit_2dcommunity7rabbita3cmd9Scheduler14queue__command, method_5: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHostP319moonbit_2dcommunity7rabbita3cmd9Scheduler27set__url__changed__injector, method_6: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHostP319moonbit_2dcommunity7rabbita3cmd9Scheduler27set__url__request__injector, method_7: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHostP319moonbit_2dcommunity7rabbita3cmd7Context14get__base__uri, method_8: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHostP319moonbit_2dcommunity7rabbita3cmd7Context20inject__url__changed, method_9: _M0IP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHostP319moonbit_2dcommunity7rabbita3cmd7Context20inject__url__request };
   var _M0FP092moonbitlang_2fcore_2fbuiltin_2fStringBuilder_24as_24_40moonbitlang_2fcore_2fbuiltin_2eLogger = { method_0: _M0IPB13StringBuilderPB6Logger13write__string, method_1: _M0IP016_24default__implPB6Logger16write__substringGRPB13StringBuilderE, method_2: _M0IPB13StringBuilderPB6Logger11write__view, method_3: _M0IPB13StringBuilderPB6Logger11write__char, method_4: _M0IP016_24default__implPB6Logger28write__string__interpolationGRPB13StringBuilderE, method_5: _M0IP016_24default__implPB6Logger5writeGRPB13StringBuilderE };
@@ -923,115 +923,241 @@
   var _M0MPB4Iter4nextN6constrS541GUsRP319moonbit_2dcommunity7rabbita3sub10RunningSubEE = 0;
   var _M0MPB4Iter4IterN6constrS630GUsRP319moonbit_2dcommunity7rabbita3sub10RunningSubEE = 0;
   var _M0FP419moonbit_2dcommunity7rabbita8internal3key3key = undefined;
-  var _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handler = new _M0TP319moonbit_2dcommunity7rabbita3cmd2Op(_M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2659, _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2656, _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2655, _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2657, _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2658);
+  var _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handler = new _M0TP319moonbit_2dcommunity7rabbita3cmd2Op(_M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2660, _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2657, _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2656, _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2658, _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2659);
   var _M0FP319moonbit_2dcommunity7rabbita3cmd4none = new _M0DTP319moonbit_2dcommunity7rabbita3cmd3Cmd5Batch(new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita3cmd3CmdE([], 0));
   var _M0FP419moonbit_2dcommunity7rabbita8internal4vdom11dom__events = new _M0TPC13ref3RefGiE(0);
   var _M0FPB4seed = _M0FPB12random__seed();
-  var _M0FP319moonbit_2dcommunity7rabbita4html11push__styleN6recordS3351 = new _M0TPC16string10StringView(";", 0, 1);
+  var _M0FP319moonbit_2dcommunity7rabbita4html11push__styleN6recordS3352 = new _M0TPC16string10StringView(";", 0, 1);
+  var _M0FP212pixeltessera3web11footer__colN6constrS5059 = "footer-col";
+  var _M0FP212pixeltessera3web23page__marketing__footerN6constrS5065 = "site-footer";
+  var _M0FP212pixeltessera3web23page__marketing__footerN6constrS5066 = "footer-inner";
+  var _M0FP212pixeltessera3web23page__marketing__footerN6constrS5067 = "footer-brand";
+  var _M0FP212pixeltessera3web23page__marketing__footerN6constrS5068 = "brand-name";
+  var _M0FP212pixeltessera3web23page__marketing__footerN6constrS5069 = "footer-bottom-wrap";
+  var _M0FP212pixeltessera3web23page__marketing__footerN6constrS5070 = "footer-bottom";
+  var _M0FP212pixeltessera3web10step__cardN6constrS4998 = "step-card";
+  var _M0FP212pixeltessera3web10step__cardN6constrS4999 = "step-no";
+  var _M0FP212pixeltessera3web10step__cardN6constrS5000 = "step-title";
+  var _M0FP212pixeltessera3web10step__cardN6constrS5001 = "step-text";
+  var _M0FP212pixeltessera3web10mark__textN6constrS4730 = "mark";
+  var _M0FP212pixeltessera3web9page__howN6constrS5005 = "how";
+  var _M0FP212pixeltessera3web9page__howN6constrS5006 = "wrap section";
+  var _M0FP212pixeltessera3web9page__howN6constrS5007 = "section-head";
+  var _M0FP212pixeltessera3web9page__howN6constrS5008 = "section-title";
+  var _M0FP212pixeltessera3web9page__howN6constrS5009 = "steps";
   const _p = new _M0TPB5ArrayGRP419moonbit_2dcommunity7rabbita8internal4vdom5VNodeE([], 0);
   var _M0FP319moonbit_2dcommunity7rabbita4html7nothing = new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Frag(_p);
-  var _M0FP212pixeltessera3web14palette__panelN6constrS4532 = "button";
-  var _M0FP212pixeltessera3web14palette__panelN6constrS4533 = "palette-copy";
-  var _M0FP212pixeltessera3web14palette__panelN6constrS4534 = "palette-name";
-  var _M0FP212pixeltessera3web14palette__panelN6constrS4535 = "palette-code";
-  var _M0FP212pixeltessera3web14palette__panelN6constrS4536 = "palette-active";
-  var _M0FP212pixeltessera3web14palette__panelN6constrS4537 = "panel palette-panel";
-  var _M0FP212pixeltessera3web14palette__panelN6constrS4538 = "panel-title";
-  var _M0FP212pixeltessera3web14palette__panelN6constrS4539 = "panel-kicker";
-  var _M0FP212pixeltessera3web14palette__panelN6constrS4540 = "palette-list";
-  var _M0FP212pixeltessera3web14palette__panelN6constrS4541 = "panel-note";
-  var _M0FP212pixeltessera3web10stat__lineN6constrS4579 = "stat-line";
-  var _M0FP212pixeltessera3web10stat__lineN6constrS4580 = "stat-name";
-  var _M0FP212pixeltessera3web10stat__lineN6constrS4581 = "stat-value";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4586 = "panel inspector";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4587 = "panel-title";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4588 = "panel-kicker";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4589 = "selected-card";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4590 = "selected-copy";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4591 = "meta-label";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4592 = "meta-value";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4593 = "stat-grid";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4594 = "stat-card";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4595 = "stat-card-label";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4596 = "stat-card-value";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4597 = "stat-card";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4598 = "stat-card-label";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4599 = "stat-card-value";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4600 = "stat-list";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4601 = "action-grid";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4602 = "btn btn-sm";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4603 = "button";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4604 = "btn btn-sm";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4605 = "button";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4606 = "btn btn-sm";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4607 = "button";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4608 = "btn btn-sm";
-  var _M0FP212pixeltessera3web16inspector__panelN6constrS4609 = "button";
-  var _M0FP212pixeltessera3web11grid__panelN6constrS4552 = "button";
-  var _M0FP212pixeltessera3web11grid__panelN6constrS4553 = "panel canvas-panel";
-  var _M0FP212pixeltessera3web11grid__panelN6constrS4554 = "canvas-head";
-  var _M0FP212pixeltessera3web11grid__panelN6constrS4555 = "panel-kicker";
-  var _M0FP212pixeltessera3web11grid__panelN6constrS4556 = "canvas-tools";
-  var _M0FP212pixeltessera3web11grid__panelN6constrS4557 = "tool-chip";
-  var _M0FP212pixeltessera3web11grid__panelN6constrS4558 = "btn btn-sm";
-  var _M0FP212pixeltessera3web11grid__panelN6constrS4559 = "button";
-  var _M0FP212pixeltessera3web11grid__panelN6constrS4560 = "log-bar";
-  var _M0FP212pixeltessera3web11grid__panelN6constrS4561 = "log-dot";
-  var _M0FP212pixeltessera3web11grid__panelN6constrS4562 = "log-label";
-  var _M0FP212pixeltessera3web11grid__panelN6constrS4563 = "log-text";
-  var _M0FP212pixeltessera3web9workbenchN6constrS4623 = "workbench";
-  var _M0FP212pixeltessera3web9workbenchN6constrS4624 = "workbench";
-  var _M0FP212pixeltessera3web9workbenchN6constrS4625 = "workbench-head";
-  var _M0FP212pixeltessera3web9workbenchN6constrS4626 = "eyebrow";
-  var _M0FP212pixeltessera3web9workbenchN6constrS4627 = "section-title";
-  var _M0FP212pixeltessera3web9workbenchN6constrS4628 = "workbench-note";
-  var _M0FP212pixeltessera3web9workbenchN6constrS4629 = "workspace";
-  var _M0FP212pixeltessera3web5brandN6constrS4499 = "brand";
-  var _M0FP212pixeltessera3web5brandN6constrS4500 = "brand-mark";
-  var _M0FP212pixeltessera3web5brandN6constrS4501 = "brand-pixel pixel-a";
-  var _M0FP212pixeltessera3web5brandN6constrS4502 = "brand-pixel pixel-b";
-  var _M0FP212pixeltessera3web5brandN6constrS4503 = "brand-pixel pixel-c";
-  var _M0FP212pixeltessera3web5brandN6constrS4504 = "brand-pixel pixel-d";
-  var _M0FP212pixeltessera3web5brandN6constrS4505 = "brand-text";
-  var _M0FP212pixeltessera3web5brandN6constrS4506 = "brand-name";
-  var _M0FP212pixeltessera3web5brandN6constrS4507 = "brand-sub";
-  var _M0FP212pixeltessera3web6headerN6constrS4508 = "top";
-  var _M0FP212pixeltessera3web6headerN6constrS4509 = "site-header";
-  var _M0FP212pixeltessera3web6headerN6constrS4510 = "header-inner";
-  var _M0FP212pixeltessera3web6headerN6constrS4511 = "site-nav";
-  var _M0FP212pixeltessera3web6headerN6constrS4512 = 1;
-  var _M0FP212pixeltessera3web6headerN6constrS4513 = "noreferrer";
-  var _M0FP212pixeltessera3web6headerN6constrS4514 = "header-actions";
-  var _M0FP212pixeltessera3web6headerN6constrS4515 = "btn btn-ghost";
-  var _M0FP212pixeltessera3web6headerN6constrS4516 = "btn btn-primary";
-  var _M0FP212pixeltessera3web6headerN6constrS4517 = "button";
-  var _M0FP212pixeltessera3web10note__cardN6constrS4632 = "note-card";
-  var _M0FP212pixeltessera3web10note__cardN6constrS4633 = "note-kicker";
-  var _M0FP212pixeltessera3web14notes__sectionN6constrS4637 = "how";
-  var _M0FP212pixeltessera3web14notes__sectionN6constrS4638 = "how";
-  var _M0FP212pixeltessera3web14notes__sectionN6constrS4639 = "section-head";
-  var _M0FP212pixeltessera3web14notes__sectionN6constrS4640 = "eyebrow";
-  var _M0FP212pixeltessera3web14notes__sectionN6constrS4641 = "section-title";
-  var _M0FP212pixeltessera3web14notes__sectionN6constrS4642 = "note-grid";
-  var _M0FP212pixeltessera3web6footerN6constrS4643 = "site-footer";
-  var _M0FP212pixeltessera3web6footerN6constrS4644 = "footer-inner";
-  var _M0FP212pixeltessera3web6footerN6constrS4645 = "footer-brand";
-  var _M0FP212pixeltessera3web6footerN6constrS4646 = "brand-name";
-  var _M0FP212pixeltessera3web6footerN6constrS4647 = "footer-meta";
-  var _M0FP212pixeltessera3web6footerN6constrS4648 = 1;
-  var _M0FP212pixeltessera3web6footerN6constrS4649 = "noreferrer";
-  var _M0FP212pixeltessera3web4heroN6constrS4520 = "hero";
-  var _M0FP212pixeltessera3web4heroN6constrS4521 = "eyebrow";
-  var _M0FP212pixeltessera3web4heroN6constrS4522 = "display";
-  var _M0FP212pixeltessera3web4heroN6constrS4523 = "highlight";
-  var _M0FP212pixeltessera3web4heroN6constrS4524 = "lead";
-  var _M0FP212pixeltessera3web4heroN6constrS4525 = "hero-actions";
-  var _M0FP212pixeltessera3web4heroN6constrS4526 = "btn btn-primary";
-  var _M0FP212pixeltessera3web4heroN6constrS4527 = "btn";
-  var _M0FP212pixeltessera3web4heroN6constrS4528 = "button";
-  var _M0FP212pixeltessera3web4heroN6constrS4529 = "hero-facts";
-  var _M0FP212pixeltessera3web4viewN6constrS4650 = "page";
-  var _M0FP212pixeltessera3web4viewN6constrS4651 = "wrap";
+  var _M0FP212pixeltessera3web20page__palette__panelN6constrS4762 = "button";
+  var _M0FP212pixeltessera3web20page__palette__panelN6constrS4763 = "palette-copy";
+  var _M0FP212pixeltessera3web20page__palette__panelN6constrS4764 = "palette-name";
+  var _M0FP212pixeltessera3web20page__palette__panelN6constrS4765 = "palette-code";
+  var _M0FP212pixeltessera3web20page__palette__panelN6constrS4766 = "palette-badge";
+  var _M0FP212pixeltessera3web20page__palette__panelN6constrS4767 = "editor-panel palette-panel";
+  var _M0FP212pixeltessera3web20page__palette__panelN6constrS4768 = "editor-panel-head";
+  var _M0FP212pixeltessera3web20page__palette__panelN6constrS4769 = "panel-kicker";
+  var _M0FP212pixeltessera3web20page__palette__panelN6constrS4770 = "palette-list";
+  var _M0FP212pixeltessera3web20page__palette__panelN6constrS4771 = "panel-note";
+  var _M0FP212pixeltessera3web19page__canvas__panelN6constrS4782 = "button";
+  var _M0FP212pixeltessera3web19page__canvas__panelN6constrS4783 = "editor-panel canvas-panel";
+  var _M0FP212pixeltessera3web19page__canvas__panelN6constrS4784 = "canvas-head";
+  var _M0FP212pixeltessera3web19page__canvas__panelN6constrS4785 = "panel-kicker";
+  var _M0FP212pixeltessera3web19page__canvas__panelN6constrS4786 = "canvas-tools";
+  var _M0FP212pixeltessera3web19page__canvas__panelN6constrS4787 = "tool-chip";
+  var _M0FP212pixeltessera3web19page__canvas__panelN6constrS4788 = "mini-btn";
+  var _M0FP212pixeltessera3web19page__canvas__panelN6constrS4789 = "button";
+  var _M0FP212pixeltessera3web19page__canvas__panelN6constrS4790 = "log-bar";
+  var _M0FP212pixeltessera3web19page__canvas__panelN6constrS4791 = "log-dot";
+  var _M0FP212pixeltessera3web19page__canvas__panelN6constrS4792 = "log-label";
+  var _M0FP212pixeltessera3web19page__canvas__panelN6constrS4793 = "log-text";
+  var _M0FP212pixeltessera3web10stat__lineN6constrS4809 = "stat-line";
+  var _M0FP212pixeltessera3web10stat__lineN6constrS4810 = "stat-name";
+  var _M0FP212pixeltessera3web10stat__lineN6constrS4811 = "stat-value";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4831 = "editor-panel inspector";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4832 = "editor-panel-head";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4833 = "panel-kicker";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4834 = "selected-card";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4835 = "selected-copy";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4836 = "meta-label";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4837 = "meta-value";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4838 = "stat-grid";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4839 = "stat-card";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4840 = "stat-card-label";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4841 = "stat-card-value";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4842 = "stat-card";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4843 = "stat-card-label";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4844 = "stat-card-value";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4845 = "stat-list";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4846 = "action-grid";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4847 = "mini-btn";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4848 = "button";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4849 = "mini-btn";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4850 = "button";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4851 = "mini-btn";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4852 = "button";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4853 = "mini-btn";
+  var _M0FP212pixeltessera3web22page__inspector__panelN6constrS4854 = "button";
+  var _M0FP212pixeltessera3web11page__stageN6constrS4868 = "stage";
+  var _M0FP212pixeltessera3web11page__stageN6constrS4869 = "wrap stage-section";
+  var _M0FP212pixeltessera3web11page__stageN6constrS4870 = "stage-shell";
+  var _M0FP212pixeltessera3web11page__stageN6constrS4871 = "stage-frame";
+  var _M0FP212pixeltessera3web11page__stageN6constrS4872 = "stage-bar";
+  var _M0FP212pixeltessera3web11page__stageN6constrS4873 = "stage-light";
+  var _M0FP212pixeltessera3web11page__stageN6constrS4874 = "stage-name";
+  var _M0FP212pixeltessera3web11page__stageN6constrS4875 = "stage-live";
+  var _M0FP212pixeltessera3web11page__stageN6constrS4876 = "stage-take";
+  var _M0FP212pixeltessera3web11page__stageN6constrS4877 = "button";
+  var _M0FP212pixeltessera3web11page__stageN6constrS4878 = "stage-view";
+  var _M0FP212pixeltessera3web11page__stageN6constrS4879 = "editor-grid";
+  var _M0FP212pixeltessera3web11check__iconN6constrS4732 = "check-icon";
+  var _M0FP212pixeltessera3web9pain__rowN6constrS4890 = "pain-row";
+  var _M0FP212pixeltessera3web9pain__rowN6constrS4891 = "pain-question";
+  var _M0FP212pixeltessera3web9pain__rowN6constrS4892 = "pain-answer";
+  var _M0FP212pixeltessera3web11page__painsN6constrS4895 = "compare";
+  var _M0FP212pixeltessera3web11page__painsN6constrS4896 = "wrap section";
+  var _M0FP212pixeltessera3web11page__painsN6constrS4897 = "section-head";
+  var _M0FP212pixeltessera3web11page__painsN6constrS4898 = "section-title";
+  var _M0FP212pixeltessera3web11page__painsN6constrS4899 = "pains";
+  var _M0FP212pixeltessera3web11page__painsN6constrS4900 = "pains-head";
+  var _M0FP212pixeltessera3web11page__painsN6constrS4901 = "pains-list";
+  var _M0FP212pixeltessera3web5brandN6constrS4733 = "brand";
+  var _M0FP212pixeltessera3web5brandN6constrS4734 = "brand-mark";
+  var _M0FP212pixeltessera3web5brandN6constrS4735 = "brand-pixel pixel-a";
+  var _M0FP212pixeltessera3web5brandN6constrS4736 = "brand-pixel pixel-b";
+  var _M0FP212pixeltessera3web5brandN6constrS4737 = "brand-pixel pixel-c";
+  var _M0FP212pixeltessera3web5brandN6constrS4738 = "brand-pixel pixel-d";
+  var _M0FP212pixeltessera3web5brandN6constrS4739 = "brand-text";
+  var _M0FP212pixeltessera3web5brandN6constrS4740 = "brand-name";
+  var _M0FP212pixeltessera3web5brandN6constrS4741 = "brand-sub";
+  var _M0FP212pixeltessera3web23page__marketing__headerN6constrS4742 = "top";
+  var _M0FP212pixeltessera3web23page__marketing__headerN6constrS4743 = "site-header";
+  var _M0FP212pixeltessera3web23page__marketing__headerN6constrS4744 = "header-inner";
+  var _M0FP212pixeltessera3web23page__marketing__headerN6constrS4745 = "site-nav";
+  var _M0FP212pixeltessera3web23page__marketing__headerN6constrS4746 = "header-actions";
+  var _M0FP212pixeltessera3web23page__marketing__headerN6constrS4747 = "btn btn-ghost btn-sm";
+  var _M0FP212pixeltessera3web23page__marketing__headerN6constrS4748 = 1;
+  var _M0FP212pixeltessera3web23page__marketing__headerN6constrS4749 = "noreferrer";
+  var _M0FP212pixeltessera3web23page__marketing__headerN6constrS4750 = "btn btn-sm";
+  var _M0FP212pixeltessera3web15palette__visualN6constrS4940 = "showcase-name";
+  var _M0FP212pixeltessera3web15palette__visualN6constrS4941 = "f-visual";
+  var _M0FP212pixeltessera3web15palette__visualN6constrS4942 = "visual-frame";
+  var _M0FP212pixeltessera3web15palette__visualN6constrS4943 = "visual-bar";
+  var _M0FP212pixeltessera3web15palette__visualN6constrS4944 = "visual-dot";
+  var _M0FP212pixeltessera3web15palette__visualN6constrS4945 = "visual-spacer";
+  var _M0FP212pixeltessera3web15palette__visualN6constrS4946 = "palette-showcase";
+  var _M0FP212pixeltessera3web15palette__visualN6constrS4947 = "visual-caption";
+  var _M0FP212pixeltessera3web15preview__visualN6constrS4920 = "f-visual";
+  var _M0FP212pixeltessera3web15preview__visualN6constrS4921 = "visual-frame";
+  var _M0FP212pixeltessera3web15preview__visualN6constrS4922 = "visual-bar";
+  var _M0FP212pixeltessera3web15preview__visualN6constrS4923 = "visual-dot";
+  var _M0FP212pixeltessera3web15preview__visualN6constrS4924 = "visual-spacer";
+  var _M0FP212pixeltessera3web15preview__visualN6constrS4925 = "preview-stage";
+  var _M0FP212pixeltessera3web15preview__visualN6constrS4926 = "scene-grid";
+  var _M0FP212pixeltessera3web15preview__visualN6constrS4927 = "scene-player";
+  var _M0FP212pixeltessera3web15preview__visualN6constrS4928 = "preview-hud";
+  var _M0FP212pixeltessera3web15preview__visualN6constrS4929 = "hud-chip";
+  var _M0FP212pixeltessera3web15preview__visualN6constrS4930 = "visual-caption";
+  var _M0FP212pixeltessera3web8how__boxN6constrS4909 = "f-how";
+  var _M0FP212pixeltessera3web8how__boxN6constrS4910 = "how-label";
+  var _M0FP212pixeltessera3web8how__boxN6constrS4911 = "how-steps";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4955 = "wrap feature-rows";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4956 = "part-1";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4957 = "feature-row plain";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4958 = "feature-copy";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4959 = "part-tag";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4960 = "section-title";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4961 = "body-copy";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4962 = "part-2";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4963 = "feature-row split flip";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4964 = "feature-copy";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4965 = "part-tag";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4966 = "section-title";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4967 = "body-copy";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4968 = "mini-checks";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4969 = "more-link";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4970 = "part-3";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4971 = "feature-row plain";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4972 = "feature-copy";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4973 = "part-tag";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4974 = "section-title";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4975 = "body-copy";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4976 = "part-4";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4977 = "feature-row split flip";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4978 = "feature-copy";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4979 = "part-tag";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4980 = "section-title";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4981 = "body-copy";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4982 = "mini-checks";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4983 = "part-5";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4984 = "feature-row plain";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4985 = "feature-copy";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4986 = "part-tag";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4987 = "section-title";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4988 = "body-copy";
+  var _M0FP212pixeltessera3web14page__featuresN6constrS4989 = "code-block";
+  var _M0FP212pixeltessera3web8key__rowN6constrS5010 = "kbd";
+  var _M0FP212pixeltessera3web8key__rowN6constrS5011 = "key-row";
+  var _M0FP212pixeltessera3web8key__rowN6constrS5012 = "key-label";
+  var _M0FP212pixeltessera3web8key__rowN6constrS5013 = "kbd-list";
+  var _M0FP212pixeltessera3web10page__keysN6constrS5022 = "keys";
+  var _M0FP212pixeltessera3web10page__keysN6constrS5023 = "wrap section";
+  var _M0FP212pixeltessera3web10page__keysN6constrS5024 = "section-head";
+  var _M0FP212pixeltessera3web10page__keysN6constrS5025 = "section-title";
+  var _M0FP212pixeltessera3web10page__keysN6constrS5026 = "keys-box";
+  var _M0FP212pixeltessera3web10page__keysN6constrS5027 = "keys-grid";
+  var _M0FP212pixeltessera3web10page__keysN6constrS5028 = "keys-note";
+  var _M0FP212pixeltessera3web9faq__itemN6constrS5041 = "faq-item";
+  var _M0FP212pixeltessera3web9faq__itemN6constrS5042 = "faq-answer";
+  var _M0FP212pixeltessera3web9page__faqN6constrS5046 = "faq";
+  var _M0FP212pixeltessera3web9page__faqN6constrS5047 = "wrap section";
+  var _M0FP212pixeltessera3web9page__faqN6constrS5048 = "section-head";
+  var _M0FP212pixeltessera3web9page__faqN6constrS5049 = "section-title";
+  var _M0FP212pixeltessera3web9page__faqN6constrS5050 = "faq-box";
+  var _M0FP212pixeltessera3web12page__finaleN6constrS5051 = "wrap finale-wrap";
+  var _M0FP212pixeltessera3web12page__finaleN6constrS5052 = "finale";
+  var _M0FP212pixeltessera3web12page__finaleN6constrS5053 = "display";
+  var _M0FP212pixeltessera3web12page__finaleN6constrS5054 = "actions";
+  var _M0FP212pixeltessera3web12page__finaleN6constrS5055 = "btn btn-primary";
+  var _M0FP212pixeltessera3web12page__finaleN6constrS5056 = "btn";
+  var _M0FP212pixeltessera3web12page__finaleN6constrS5057 = 1;
+  var _M0FP212pixeltessera3web12page__finaleN6constrS5058 = "noreferrer";
+  var _M0FP212pixeltessera3web16page__parts__navN6constrS4902 = "wrap parts-nav";
+  var _M0FP212pixeltessera3web16page__parts__navN6constrS4903 = "parts-list";
+  var _M0FP212pixeltessera3web16page__parts__navN6constrS4904 = "part-n";
+  var _M0FP212pixeltessera3web16page__parts__navN6constrS4905 = "part-n";
+  var _M0FP212pixeltessera3web16page__parts__navN6constrS4906 = "part-n";
+  var _M0FP212pixeltessera3web16page__parts__navN6constrS4907 = "part-n";
+  var _M0FP212pixeltessera3web16page__parts__navN6constrS4908 = "part-n";
+  var _M0FP212pixeltessera3web10stat__itemN6constrS4883 = "stat-item";
+  var _M0FP212pixeltessera3web10stat__itemN6constrS4884 = "stat-label";
+  var _M0FP212pixeltessera3web10stat__itemN6constrS4885 = "stat-number";
+  var _M0FP212pixeltessera3web11page__statsN6constrS4888 = "wrap stats-wrap";
+  var _M0FP212pixeltessera3web11page__statsN6constrS4889 = "stats";
+  var _M0FP212pixeltessera3web21page__marketing__heroN6constrS4751 = "wrap hero";
+  var _M0FP212pixeltessera3web21page__marketing__heroN6constrS4752 = "crumbs";
+  var _M0FP212pixeltessera3web21page__marketing__heroN6constrS4753 = "crumbs-muted";
+  var _M0FP212pixeltessera3web21page__marketing__heroN6constrS4754 = "crumbs-sep";
+  var _M0FP212pixeltessera3web21page__marketing__heroN6constrS4755 = "display";
+  var _M0FP212pixeltessera3web21page__marketing__heroN6constrS4756 = "lead";
+  var _M0FP212pixeltessera3web21page__marketing__heroN6constrS4757 = "actions";
+  var _M0FP212pixeltessera3web21page__marketing__heroN6constrS4758 = "btn btn-primary";
+  var _M0FP212pixeltessera3web21page__marketing__heroN6constrS4759 = "btn";
+  var _M0FP212pixeltessera3web21page__marketing__heroN6constrS4760 = "hero-checks";
+  var _M0FP212pixeltessera3web12detail__itemN6constrS4990 = "detail-item";
+  var _M0FP212pixeltessera3web13page__detailsN6constrS4993 = "details";
+  var _M0FP212pixeltessera3web13page__detailsN6constrS4994 = "wrap section";
+  var _M0FP212pixeltessera3web13page__detailsN6constrS4995 = "section-head";
+  var _M0FP212pixeltessera3web13page__detailsN6constrS4996 = "section-title";
+  var _M0FP212pixeltessera3web13page__detailsN6constrS4997 = "details-grid";
+  var _M0FP212pixeltessera3web12module__cardN6constrS5029 = "module-card";
+  var _M0FP212pixeltessera3web12module__cardN6constrS5030 = "module-icon";
+  var _M0FP212pixeltessera3web12module__cardN6constrS5031 = "module-code";
+  var _M0FP212pixeltessera3web13page__modulesN6constrS5036 = "modules";
+  var _M0FP212pixeltessera3web13page__modulesN6constrS5037 = "wrap section";
+  var _M0FP212pixeltessera3web13page__modulesN6constrS5038 = "section-head";
+  var _M0FP212pixeltessera3web13page__modulesN6constrS5039 = "section-title";
+  var _M0FP212pixeltessera3web13page__modulesN6constrS5040 = "module-grid";
+  var _M0FP212pixeltessera3web10page__viewN6constrS5071 = "page";
+  var _M0FP212pixeltessera3web10page__viewN6constrS5072 = "page-main";
   var _M0FP419moonbit_2dcommunity7rabbita8internal6duplix14global__scopes = _M0MP419moonbit_2dcommunity7rabbita8internal7slotmap7SlotMap7SlotMapGRP419moonbit_2dcommunity7rabbita8internal7runtime5StoreE();
   var _M0FP419moonbit_2dcommunity7rabbita8internal6duplix12dummy__scope = _M0MP419moonbit_2dcommunity7rabbita8internal7slotmap7SlotMap14allocate__withGRP419moonbit_2dcommunity7rabbita8internal6duplix5ScopeE(_M0FP419moonbit_2dcommunity7rabbita8internal6duplix14global__scopes, (id) => {
     const _bind = [];
@@ -4048,7 +4174,7 @@
       return;
     }
   }
-  function _M0FPC35async8internal9coroutine5spawnN16_2aasync__driverS2347(_state) {
+  function _M0FPC35async8internal9coroutine5spawnN16_2aasync__driverS2348(_state) {
     let _tmp$2 = _state;
     _L: while (true) {
       const _state$2 = _tmp$2;
@@ -4119,14 +4245,14 @@
       _L: {
         _L$2: {
           const _bind$7 = f((_cont_param) => {
-            const _bind$8 = _M0FPC35async8internal9coroutine5spawnN16_2aasync__driverS2347(new _M0DTPC35async8internal9coroutine66_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2espawn_2erunL5StateS2708State__2(_cont_param, coro));
+            const _bind$8 = _M0FPC35async8internal9coroutine5spawnN16_2aasync__driverS2348(new _M0DTPC35async8internal9coroutine66_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2espawn_2erunL5StateS2708State__2(_cont_param, coro));
             if (_bind$8 === -1) {
               return;
             } else {
               return;
             }
           }, (_cont_param) => {
-            const _bind$8 = _M0FPC35async8internal9coroutine5spawnN16_2aasync__driverS2347(new _M0DTPC35async8internal9coroutine66_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2espawn_2erunL5StateS27030_2acancellation__handler_2f101(_cont_param, coro));
+            const _bind$8 = _M0FPC35async8internal9coroutine5spawnN16_2aasync__driverS2348(new _M0DTPC35async8internal9coroutine66_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2espawn_2erunL5StateS27030_2acancellation__handler_2f101(_cont_param, coro));
             if (_bind$8 === -1) {
               return;
             } else {
@@ -4146,11 +4272,11 @@
           } else {
             const _Some = _bind$8;
             const _payload = _Some;
-            _M0FPC35async8internal9coroutine5spawnN16_2aasync__driverS2347(new _M0DTPC35async8internal9coroutine66_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2espawn_2erunL5StateS2708State__2(_payload, coro));
+            _M0FPC35async8internal9coroutine5spawnN16_2aasync__driverS2348(new _M0DTPC35async8internal9coroutine66_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2espawn_2erunL5StateS2708State__2(_payload, coro));
           }
           break _L;
         }
-        _M0FPC35async8internal9coroutine5spawnN16_2aasync__driverS2347(new _M0DTPC35async8internal9coroutine66_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2espawn_2erunL5StateS27030_2acancellation__handler_2f101(_err, coro));
+        _M0FPC35async8internal9coroutine5spawnN16_2aasync__driverS2348(new _M0DTPC35async8internal9coroutine66_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2espawn_2erunL5StateS27030_2acancellation__handler_2f101(_err, coro));
       }
     };
     coro.state = new _M0DTPC35async8internal9coroutine5State7Suspend(run);
@@ -4158,7 +4284,7 @@
     _M0MPC13set3Set6insertGRPC35async8internal9coroutine9CoroutineE(_M0FPC35async8internal9coroutine9scheduler.all_coros, coro);
     return coro;
   }
-  function _M0FPC35async8internal9coroutine20handle__cancellationN16_2aasync__driverS2387GuE(_state) {
+  function _M0FPC35async8internal9coroutine20handle__cancellationN16_2aasync__driverS2388GuE(_state) {
     if (_state.$tag === 0) {
       const _$42$cancellation_handler$47$176 = _state;
       const _err = _$42$cancellation_handler$47$176._0;
@@ -4179,7 +4305,7 @@
       const _bind$3 = f((_cont_param) => {
         let _err$2;
         _L$2: {
-          const _bind$4 = _M0FPC35async8internal9coroutine20handle__cancellationN16_2aasync__driverS2387GuE(new _M0DTPC35async8internal9coroutine75_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2ehandle__cancellationL5StateS358GuE8State__1(_cont_param));
+          const _bind$4 = _M0FPC35async8internal9coroutine20handle__cancellationN16_2aasync__driverS2388GuE(new _M0DTPC35async8internal9coroutine75_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2ehandle__cancellationL5StateS358GuE8State__1(_cont_param));
           let _tmp$2;
           if (_bind$4.$tag === 1) {
             const _ok = _bind$4;
@@ -4203,7 +4329,7 @@
       }, (_cont_param) => {
         let _err$2;
         _L$2: {
-          const _bind$4 = _M0FPC35async8internal9coroutine20handle__cancellationN16_2aasync__driverS2387GuE(new _M0DTPC35async8internal9coroutine75_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2ehandle__cancellationL5StateS358GuE30_2acancellation__handler_2f176(_cont_param));
+          const _bind$4 = _M0FPC35async8internal9coroutine20handle__cancellationN16_2aasync__driverS2388GuE(new _M0DTPC35async8internal9coroutine75_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2ehandle__cancellationL5StateS358GuE30_2acancellation__handler_2f176(_cont_param));
           let _tmp$2;
           if (_bind$4.$tag === 1) {
             const _ok = _bind$4;
@@ -4239,10 +4365,10 @@
       } else {
         const _Some = _bind$4;
         const _payload = _Some;
-        return _M0FPC35async8internal9coroutine20handle__cancellationN16_2aasync__driverS2387GuE(new _M0DTPC35async8internal9coroutine75_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2ehandle__cancellationL5StateS358GuE8State__1(_payload));
+        return _M0FPC35async8internal9coroutine20handle__cancellationN16_2aasync__driverS2388GuE(new _M0DTPC35async8internal9coroutine75_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2ehandle__cancellationL5StateS358GuE8State__1(_payload));
       }
     }
-    return _M0FPC35async8internal9coroutine20handle__cancellationN16_2aasync__driverS2387GuE(new _M0DTPC35async8internal9coroutine75_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2ehandle__cancellationL5StateS358GuE30_2acancellation__handler_2f176(_err));
+    return _M0FPC35async8internal9coroutine20handle__cancellationN16_2aasync__driverS2388GuE(new _M0DTPC35async8internal9coroutine75_24moonbitlang_2fcore_2fasync_2finternal_2fcoroutine_2ehandle__cancellationL5StateS358GuE30_2acancellation__handler_2f176(_err));
   }
   function _M0FPC35async8internal11event__loop10reschedule() {
     const _p$2 = _M0FPC35async8internal9coroutine9scheduler.all_coros;
@@ -4472,7 +4598,7 @@
       return $panic("valid slot index");
     }
   }
-  function _M0MPC25async9js__async7Promise11from__asyncN16_2aasync__driverS2563GuE(_state) {
+  function _M0MPC25async9js__async7Promise11from__asyncN16_2aasync__driverS2564GuE(_state) {
     let _tmp$2 = _state;
     _L: while (true) {
       const _state$2 = _tmp$2;
@@ -4557,7 +4683,7 @@
           const _bind$3 = _M0FPC35async8internal9coroutine20handle__cancellationGuE(f, (_cont_param) => {
             let _err$2;
             _L$2: {
-              const _bind$4 = _M0MPC25async9js__async7Promise11from__asyncN16_2aasync__driverS2563GuE(new _M0DTPC25async9js__async68_40moonbitlang_2fcore_2fasync_2fjs__async_2ePromise_3a_3afrom__asyncL5StateS316GuE8State__3(_cont_param, resolve, reject, _defer));
+              const _bind$4 = _M0MPC25async9js__async7Promise11from__asyncN16_2aasync__driverS2564GuE(new _M0DTPC25async9js__async68_40moonbitlang_2fcore_2fasync_2fjs__async_2ePromise_3a_3afrom__asyncL5StateS316GuE8State__3(_cont_param, resolve, reject, _defer));
               let _bind$5;
               if (_bind$4.$tag === 1) {
                 const _ok = _bind$4;
@@ -4580,7 +4706,7 @@
           }, (_cont_param) => {
             let _err$2;
             _L$2: {
-              const _bind$4 = _M0MPC25async9js__async7Promise11from__asyncN16_2aasync__driverS2563GuE(new _M0DTPC25async9js__async68_40moonbitlang_2fcore_2fasync_2fjs__async_2ePromise_3a_3afrom__asyncL5StateS316GuE12_2atry_2f155(_cont_param, reject, _defer));
+              const _bind$4 = _M0MPC25async9js__async7Promise11from__asyncN16_2aasync__driverS2564GuE(new _M0DTPC25async9js__async68_40moonbitlang_2fcore_2fasync_2fjs__async_2ePromise_3a_3afrom__asyncL5StateS316GuE12_2atry_2f155(_cont_param, reject, _defer));
               let _bind$5;
               if (_bind$4.$tag === 1) {
                 const _ok = _bind$4;
@@ -4614,12 +4740,12 @@
           if (_tmp$3.$tag === 1) {
             const _Some = _tmp$3;
             const _payload = _Some._0;
-            return _M0MPC25async9js__async7Promise11from__asyncN16_2aasync__driverS2563GuE(new _M0DTPC25async9js__async68_40moonbitlang_2fcore_2fasync_2fjs__async_2ePromise_3a_3afrom__asyncL5StateS316GuE8State__3(_payload, resolve, reject, _defer));
+            return _M0MPC25async9js__async7Promise11from__asyncN16_2aasync__driverS2564GuE(new _M0DTPC25async9js__async68_40moonbitlang_2fcore_2fasync_2fjs__async_2ePromise_3a_3afrom__asyncL5StateS316GuE8State__3(_payload, resolve, reject, _defer));
           } else {
             return new _M0DTPC16result6ResultGOuRPC15error5ErrorE2Ok(-1);
           }
         }
-        return _M0MPC25async9js__async7Promise11from__asyncN16_2aasync__driverS2563GuE(new _M0DTPC25async9js__async68_40moonbitlang_2fcore_2fasync_2fjs__async_2ePromise_3a_3afrom__asyncL5StateS316GuE12_2atry_2f155(_err, reject, _defer));
+        return _M0MPC25async9js__async7Promise11from__asyncN16_2aasync__driverS2564GuE(new _M0DTPC25async9js__async68_40moonbitlang_2fcore_2fasync_2fjs__async_2ePromise_3a_3afrom__asyncL5StateS316GuE12_2atry_2f155(_err, reject, _defer));
       }, "async/js_async/js_async.mbt:233:13-257:7@moonbitlang/core");
     });
     _M0FPC35async8internal11event__loop10reschedule();
@@ -4673,19 +4799,19 @@
   function _M0MPC15queue5Queue3popGURP319moonbit_2dcommunity7rabbita3cmd2OpRP319moonbit_2dcommunity7rabbita3cmd9ExtensionEE(self) {
     return _M0MPC15deque5Deque10pop__frontGURP319moonbit_2dcommunity7rabbita3cmd2OpRP319moonbit_2dcommunity7rabbita3cmd9ExtensionEE(self);
   }
-  function _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2655(_discard_, _discard_$2, _discard_$3) {
+  function _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2656(_discard_, _discard_$2, _discard_$3) {
     return new _M0DTPC16result6ResultGRP319moonbit_2dcommunity7rabbita3cmd3CmdRP319moonbit_2dcommunity7rabbita3cmd10HydrateExnE3Err(_M0DTPC15error5Error60moonbit_2dcommunity_2frabbita_2fcmd_2eHydrateExn_2eUnhandled__);
   }
-  function _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2656(_discard_, _discard_$2) {
+  function _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2657(_discard_, _discard_$2) {
     return new _M0DTPC16result6ResultGRP319moonbit_2dcommunity7rabbita3cmd6OpContGURPC14json4JsonRP319moonbit_2dcommunity7rabbita3cmd3CmdEERP319moonbit_2dcommunity7rabbita3cmd9UnhandledE3Err(_M0DTPC15error5Error59moonbit_2dcommunity_2frabbita_2fcmd_2eUnhandled_2eUnhandled__);
   }
-  function _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2657(_discard_) {
+  function _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2658(_discard_) {
     return new _M0DTPC16result6ResultGsRP319moonbit_2dcommunity7rabbita3cmd9UnhandledE3Err(_M0DTPC15error5Error59moonbit_2dcommunity_2frabbita_2fcmd_2eUnhandled_2eUnhandled__);
   }
-  function _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2658(_discard_) {
+  function _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2659(_discard_) {
     return new _M0DTPC16result6ResultGRPC15debug4ReprRP319moonbit_2dcommunity7rabbita3cmd9UnhandledE3Err(_M0DTPC15error5Error59moonbit_2dcommunity_2frabbita_2fcmd_2eUnhandled_2eUnhandled__);
   }
-  function _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2659(_discard_, _discard_$2) {
+  function _M0FP319moonbit_2dcommunity7rabbita3cmd16default__handlerN7_2abindS2660(_discard_, _discard_$2) {
     return new _M0DTPC16result6ResultGRP319moonbit_2dcommunity7rabbita3cmd6OpContGRP319moonbit_2dcommunity7rabbita3cmd3CmdERP319moonbit_2dcommunity7rabbita3cmd9UnhandledE3Err(_M0DTPC15error5Error59moonbit_2dcommunity_2frabbita_2fcmd_2eUnhandled_2eUnhandled__);
   }
   function _M0IP016_24default__implP319moonbit_2dcommunity7rabbita3cmd9Scheduler3addGRP419moonbit_2dcommunity7rabbita8internal7runtime9DummyHostE(self, cmd) {}
@@ -6275,7 +6401,7 @@
   }
   function _M0FP319moonbit_2dcommunity7rabbita4html11push__style(style, attrs) {
     if (style.len > 0) {
-      _M0MP319moonbit_2dcommunity7rabbita4html5Attrs9attribute(attrs, "style", _M0MPC15array5Array4joinGsE(style, _M0FP319moonbit_2dcommunity7rabbita4html11push__styleN6recordS3351));
+      _M0MP319moonbit_2dcommunity7rabbita4html5Attrs9attribute(attrs, "style", _M0MPC15array5Array4joinGsE(style, _M0FP319moonbit_2dcommunity7rabbita4html11push__styleN6recordS3352));
       return;
     } else {
       return;
@@ -6450,6 +6576,36 @@
     _M0MPB3Map3setGsRP319moonbit_2dcommunity7rabbita7variant7VariantE(self.props, key, value);
     return self;
   }
+  function _M0FP319moonbit_2dcommunity7rabbita4html10push__open(value, attrs) {
+    if (value === -1) {
+      return;
+    } else {
+      const _Some = value;
+      const _v = _Some;
+      _M0MP319moonbit_2dcommunity7rabbita4html5Attrs8property(attrs, "open", new _M0DTP319moonbit_2dcommunity7rabbita7variant7Variant7Boolean(_v));
+      return;
+    }
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html14push__reversed(value, attrs) {
+    if (value === -1) {
+      return;
+    } else {
+      const _Some = value;
+      const _v = _Some;
+      _M0MP319moonbit_2dcommunity7rabbita4html5Attrs9attribute(attrs, "reversed", _v ? "true" : "false");
+      return;
+    }
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html11push__start(value, attrs) {
+    if (value === undefined) {
+      return;
+    } else {
+      const _Some = value;
+      const _v = _Some;
+      _M0MP319moonbit_2dcommunity7rabbita4html5Attrs9attribute(attrs, "start", _M0MPC13int3Int18to__string_2einner(_v, 10));
+      return;
+    }
+  }
   function _M0FP319moonbit_2dcommunity7rabbita4html22push__value__attr__int(value, attrs) {
     if (value === undefined) {
       return;
@@ -6572,6 +6728,39 @@
   }
   function _M0MP319moonbit_2dcommunity7rabbita4html5Attrs4copy(self) {
     return _M0MP419moonbit_2dcommunity7rabbita8internal4vdom5Props4copy(self);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGRP319moonbit_2dcommunity7rabbita4html4HtmlE(attrs, children) {
+    let attrs$2;
+    if (attrs === undefined) {
+      attrs$2 = _M0MP319moonbit_2dcommunity7rabbita4html5Attrs5build();
+    } else {
+      const _Some = attrs;
+      const _a = _Some;
+      attrs$2 = _M0MP319moonbit_2dcommunity7rabbita4html5Attrs4copy(_a);
+    }
+    let children$2;
+    _L: {
+      _L$2: {
+        const _bind$3 = _M0MPB3Map3getGsRP319moonbit_2dcommunity7rabbita7variant7VariantE(attrs$2.props, "innerHTML");
+        if (_bind$3 === undefined) {
+          break _L$2;
+        } else {
+          const _Some = _bind$3;
+          const _x = _Some;
+          if (_x.$tag === 3) {
+            const _String = _x;
+            const _raw_html = _String._0;
+            _M0MPB3Map6removeGsRP319moonbit_2dcommunity7rabbita7variant7VariantE(attrs$2.props, "innerHTML");
+            children$2 = new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom8ChildrenGRP419moonbit_2dcommunity7rabbita8internal4vdom5VNodeE7RawHtml(_raw_html);
+          } else {
+            break _L$2;
+          }
+        }
+        break _L;
+      }
+      children$2 = _M0IP319moonbit_2dcommunity7rabbita4html4HtmlP319moonbit_2dcommunity7rabbita4html10IsChildren12to__children(children);
+    }
+    return { _0: attrs$2, _1: children$2 };
   }
   function _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGsE(attrs, children) {
     let attrs$2;
@@ -6734,6 +6923,19 @@
     const _p$3 = undefined;
     return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
   }
+  function _M0FP319moonbit_2dcommunity7rabbita4html10h2_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, id, class$$, title, hidden, attrs, children) {
+    const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(attrs, children);
+    const _attrs = _bind$3._0;
+    const _children = _bind$3._1;
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__title(title, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html12push__hidden(hidden, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__style(style, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__class(class$$, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html8push__id(id, _attrs);
+    const _p$2 = "h2";
+    const _p$3 = undefined;
+    return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
+  }
   function _M0FP319moonbit_2dcommunity7rabbita4html2h2GsE(style$46$opt, id, class$$, title, hidden, attrs, children) {
     let style;
     if (style$46$opt === undefined) {
@@ -6743,6 +6945,16 @@
       style = _Some;
     }
     return _M0FP319moonbit_2dcommunity7rabbita4html10h2_2einnerGsE(style, id, class$$, title, hidden, attrs, children);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html2h2GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style$46$opt, id, class$$, title, hidden, attrs, children) {
+    let style;
+    if (style$46$opt === undefined) {
+      style = new _M0TPB5ArrayGsE([], 0);
+    } else {
+      const _Some = style$46$opt;
+      style = _Some;
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html10h2_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, id, class$$, title, hidden, attrs, children);
   }
   function _M0FP319moonbit_2dcommunity7rabbita4html10h3_2einnerGsE(style, id, class$$, title, hidden, attrs, children) {
     const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGsE(attrs, children);
@@ -6767,6 +6979,25 @@
     }
     return _M0FP319moonbit_2dcommunity7rabbita4html10h3_2einnerGsE(style, id, class$$, title, hidden, attrs, children);
   }
+  function _M0FP319moonbit_2dcommunity7rabbita4html11div_2einnerGsE(style, id, class$$, title, hidden, on_click, on_mousedown, on_mouseup, on_scroll, on_keydown, on_keyup, attrs, children) {
+    const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGsE(attrs, children);
+    const _attrs = _bind$3._0;
+    const _children = _bind$3._1;
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__title(title, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html12push__hidden(hidden, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__click(on_click, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html15push__mousedown(on_mousedown, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html13push__mouseup(on_mouseup, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html12push__scroll(on_scroll, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html13push__keydown(on_keydown, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__keyup(on_keyup, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__style(style, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__class(class$$, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html8push__id(id, _attrs);
+    const _p$2 = "div";
+    const _p$3 = undefined;
+    return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
+  }
   function _M0FP319moonbit_2dcommunity7rabbita4html11div_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, id, class$$, title, hidden, on_click, on_mousedown, on_mouseup, on_scroll, on_keydown, on_keyup, attrs, children) {
     const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(attrs, children);
     const _attrs = _bind$3._0;
@@ -6785,6 +7016,16 @@
     const _p$2 = "div";
     const _p$3 = undefined;
     return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html3divGsE(style$46$opt, id, class$$, title, hidden, on_click, on_mousedown, on_mouseup, on_scroll, on_keydown, on_keyup, attrs, children) {
+    let style;
+    if (style$46$opt === undefined) {
+      style = new _M0TPB5ArrayGsE([], 0);
+    } else {
+      const _Some = style$46$opt;
+      style = _Some;
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html11div_2einnerGsE(style, id, class$$, title, hidden, on_click, on_mousedown, on_mouseup, on_scroll, on_keydown, on_keyup, attrs, children);
   }
   function _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style$46$opt, id, class$$, title, hidden, on_click, on_mousedown, on_mouseup, on_scroll, on_keydown, on_keyup, attrs, children) {
     let style;
@@ -6818,6 +7059,29 @@
       style = _Some;
     }
     return _M0FP319moonbit_2dcommunity7rabbita4html9p_2einnerGsE(style, id, class$$, title, hidden, attrs, children);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html11pre_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, id, class$$, title, hidden, attrs, children) {
+    const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(attrs, children);
+    const _attrs = _bind$3._0;
+    const _children = _bind$3._1;
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__title(title, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html12push__hidden(hidden, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__style(style, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__class(class$$, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html8push__id(id, _attrs);
+    const _p$2 = "pre";
+    const _p$3 = undefined;
+    return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html3preGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style$46$opt, id, class$$, title, hidden, attrs, children) {
+    let style;
+    if (style$46$opt === undefined) {
+      style = new _M0TPB5ArrayGsE([], 0);
+    } else {
+      const _Some = style$46$opt;
+      style = _Some;
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html11pre_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, id, class$$, title, hidden, attrs, children);
   }
   function _M0FP319moonbit_2dcommunity7rabbita4html15section_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, id, class$$, title, hidden, attrs, children) {
     const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(attrs, children);
@@ -6980,6 +7244,53 @@
     }
     return _M0FP319moonbit_2dcommunity7rabbita4html13aside_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, id, class$$, title, hidden, attrs, children);
   }
+  function _M0FP319moonbit_2dcommunity7rabbita4html15details_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, id, class$$, title, hidden, open, attrs, children) {
+    const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(attrs, children);
+    const _attrs = _bind$3._0;
+    const _children = _bind$3._1;
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__title(title, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html12push__hidden(hidden, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html10push__open(open, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__style(style, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__class(class$$, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html8push__id(id, _attrs);
+    const _p$2 = "details";
+    const _p$3 = undefined;
+    return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html7detailsGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style$46$opt, id, class$$, title, hidden, open, attrs, children) {
+    let style;
+    if (style$46$opt === undefined) {
+      style = new _M0TPB5ArrayGsE([], 0);
+    } else {
+      const _Some = style$46$opt;
+      style = _Some;
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html15details_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, id, class$$, title, hidden, open, attrs, children);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html15summary_2einnerGsE(style, id, class$$, title, hidden, attrs, children) {
+    const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGsE(attrs, children);
+    const _attrs = _bind$3._0;
+    const _children = _bind$3._1;
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__title(title, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html12push__hidden(hidden, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__style(style, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__class(class$$, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html8push__id(id, _attrs);
+    const _p$2 = "summary";
+    const _p$3 = undefined;
+    return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html7summaryGsE(style$46$opt, id, class$$, title, hidden, attrs, children) {
+    let style;
+    if (style$46$opt === undefined) {
+      style = new _M0TPB5ArrayGsE([], 0);
+    } else {
+      const _Some = style$46$opt;
+      style = _Some;
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html15summary_2einnerGsE(style, id, class$$, title, hidden, attrs, children);
+  }
   function _M0FP319moonbit_2dcommunity7rabbita4html12span_2einnerGsE(style, id, class$$, title, hidden, attrs, children) {
     const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGsE(attrs, children);
     const _attrs = _bind$3._0;
@@ -7102,6 +7413,29 @@
     const escape = escape$46$opt === -1 ? false : escape$46$opt;
     return _M0FP319moonbit_2dcommunity7rabbita4html9a_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, id, class$$, title, hidden, href, target, rel, download, attrs, children, escape);
   }
+  function _M0FP319moonbit_2dcommunity7rabbita4html12code_2einnerGsE(style, id, class$$, title, hidden, attrs, children) {
+    const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGsE(attrs, children);
+    const _attrs = _bind$3._0;
+    const _children = _bind$3._1;
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__title(title, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html12push__hidden(hidden, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__style(style, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__class(class$$, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html8push__id(id, _attrs);
+    const _p$2 = "code";
+    const _p$3 = undefined;
+    return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html4codeGsE(style$46$opt, id, class$$, title, hidden, attrs, children) {
+    let style;
+    if (style$46$opt === undefined) {
+      style = new _M0TPB5ArrayGsE([], 0);
+    } else {
+      const _Some = style$46$opt;
+      style = _Some;
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html12code_2einnerGsE(style, id, class$$, title, hidden, attrs, children);
+  }
   function _M0FP319moonbit_2dcommunity7rabbita4html14strong_2einnerGsE(style, id, class$$, title, hidden, attrs, children) {
     const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGsE(attrs, children);
     const _attrs = _bind$3._0;
@@ -7152,6 +7486,46 @@
     }
     return _M0FP319moonbit_2dcommunity7rabbita4html10ul_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, id, class$$, title, hidden, on_click, attrs, children);
   }
+  function _M0FP319moonbit_2dcommunity7rabbita4html10ol_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, reversed, start, id, class$$, title, hidden, attrs, children) {
+    const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(attrs, children);
+    const _attrs = _bind$3._0;
+    const _children = _bind$3._1;
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__title(title, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html12push__hidden(hidden, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html14push__reversed(reversed, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__start(start, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__style(style, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__class(class$$, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html8push__id(id, _attrs);
+    const _p$2 = "ol";
+    const _p$3 = undefined;
+    return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html2olGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style$46$opt, reversed, start, id, class$$, title, hidden, attrs, children) {
+    let style;
+    if (style$46$opt === undefined) {
+      style = new _M0TPB5ArrayGsE([], 0);
+    } else {
+      const _Some = style$46$opt;
+      style = _Some;
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html10ol_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, reversed, start, id, class$$, title, hidden, attrs, children);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html10li_2einnerGRP319moonbit_2dcommunity7rabbita4html4HtmlE(style, value, id, class$$, title, hidden, on_click, attrs, children) {
+    const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGRP319moonbit_2dcommunity7rabbita4html4HtmlE(attrs, children);
+    const _attrs = _bind$3._0;
+    const _children = _bind$3._1;
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__title(title, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html12push__hidden(hidden, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__click(on_click, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html22push__value__attr__int(value, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__style(style, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__class(class$$, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html8push__id(id, _attrs);
+    const _p$2 = "li";
+    const _p$3 = undefined;
+    return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
+  }
   function _M0FP319moonbit_2dcommunity7rabbita4html10li_2einnerGsE(style, value, id, class$$, title, hidden, on_click, attrs, children) {
     const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGsE(attrs, children);
     const _attrs = _bind$3._0;
@@ -7167,6 +7541,31 @@
     const _p$3 = undefined;
     return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
   }
+  function _M0FP319moonbit_2dcommunity7rabbita4html10li_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, value, id, class$$, title, hidden, on_click, attrs, children) {
+    const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(attrs, children);
+    const _attrs = _bind$3._0;
+    const _children = _bind$3._1;
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__title(title, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html12push__hidden(hidden, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__click(on_click, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html22push__value__attr__int(value, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__style(style, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__class(class$$, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html8push__id(id, _attrs);
+    const _p$2 = "li";
+    const _p$3 = undefined;
+    return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html2liGRP319moonbit_2dcommunity7rabbita4html4HtmlE(style$46$opt, value, id, class$$, title, hidden, on_click, attrs, children) {
+    let style;
+    if (style$46$opt === undefined) {
+      style = new _M0TPB5ArrayGsE([], 0);
+    } else {
+      const _Some = style$46$opt;
+      style = _Some;
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html10li_2einnerGRP319moonbit_2dcommunity7rabbita4html4HtmlE(style, value, id, class$$, title, hidden, on_click, attrs, children);
+  }
   function _M0FP319moonbit_2dcommunity7rabbita4html2liGsE(style$46$opt, value, id, class$$, title, hidden, on_click, attrs, children) {
     let style;
     if (style$46$opt === undefined) {
@@ -7176,6 +7575,108 @@
       style = _Some;
     }
     return _M0FP319moonbit_2dcommunity7rabbita4html10li_2einnerGsE(style, value, id, class$$, title, hidden, on_click, attrs, children);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html2liGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style$46$opt, value, id, class$$, title, hidden, on_click, attrs, children) {
+    let style;
+    if (style$46$opt === undefined) {
+      style = new _M0TPB5ArrayGsE([], 0);
+    } else {
+      const _Some = style$46$opt;
+      style = _Some;
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html10li_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, value, id, class$$, title, hidden, on_click, attrs, children);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html10dl_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, id, class$$, title, hidden, attrs, children) {
+    const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(attrs, children);
+    const _attrs = _bind$3._0;
+    const _children = _bind$3._1;
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__title(title, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html12push__hidden(hidden, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__style(style, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__class(class$$, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html8push__id(id, _attrs);
+    const _p$2 = "dl";
+    const _p$3 = undefined;
+    return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html2dlGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style$46$opt, id, class$$, title, hidden, attrs, children) {
+    let style;
+    if (style$46$opt === undefined) {
+      style = new _M0TPB5ArrayGsE([], 0);
+    } else {
+      const _Some = style$46$opt;
+      style = _Some;
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html10dl_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, id, class$$, title, hidden, attrs, children);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html10dt_2einnerGsE(style, id, class$$, title, hidden, attrs, children) {
+    const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGsE(attrs, children);
+    const _attrs = _bind$3._0;
+    const _children = _bind$3._1;
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__title(title, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html12push__hidden(hidden, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__style(style, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__class(class$$, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html8push__id(id, _attrs);
+    const _p$2 = "dt";
+    const _p$3 = undefined;
+    return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html2dtGsE(style$46$opt, id, class$$, title, hidden, attrs, children) {
+    let style;
+    if (style$46$opt === undefined) {
+      style = new _M0TPB5ArrayGsE([], 0);
+    } else {
+      const _Some = style$46$opt;
+      style = _Some;
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html10dt_2einnerGsE(style, id, class$$, title, hidden, attrs, children);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html10dd_2einnerGsE(style, id, class$$, title, hidden, attrs, children) {
+    const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGsE(attrs, children);
+    const _attrs = _bind$3._0;
+    const _children = _bind$3._1;
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__title(title, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html12push__hidden(hidden, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__style(style, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__class(class$$, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html8push__id(id, _attrs);
+    const _p$2 = "dd";
+    const _p$3 = undefined;
+    return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html10dd_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, id, class$$, title, hidden, attrs, children) {
+    const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(attrs, children);
+    const _attrs = _bind$3._0;
+    const _children = _bind$3._1;
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__title(title, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html12push__hidden(hidden, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__style(style, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html11push__class(class$$, _attrs);
+    _M0FP319moonbit_2dcommunity7rabbita4html8push__id(id, _attrs);
+    const _p$2 = "dd";
+    const _p$3 = undefined;
+    return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom5VNode4Elem(_p$2, _attrs, _children, _p$3);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html2ddGsE(style$46$opt, id, class$$, title, hidden, attrs, children) {
+    let style;
+    if (style$46$opt === undefined) {
+      style = new _M0TPB5ArrayGsE([], 0);
+    } else {
+      const _Some = style$46$opt;
+      style = _Some;
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html10dd_2einnerGsE(style, id, class$$, title, hidden, attrs, children);
+  }
+  function _M0FP319moonbit_2dcommunity7rabbita4html2ddGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style$46$opt, id, class$$, title, hidden, attrs, children) {
+    let style;
+    if (style$46$opt === undefined) {
+      style = new _M0TPB5ArrayGsE([], 0);
+    } else {
+      const _Some = style$46$opt;
+      style = _Some;
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html10dd_2einnerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(style, id, class$$, title, hidden, attrs, children);
   }
   function _M0FP319moonbit_2dcommunity7rabbita4html10br_2einner(style, id, class$$, title, hidden, attrs) {
     const _bind$3 = _M0FP319moonbit_2dcommunity7rabbita4html14resolve__attrsGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(attrs, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([], 0));
@@ -7199,6 +7700,9 @@
       style = _Some;
     }
     return _M0FP319moonbit_2dcommunity7rabbita4html10br_2einner(style, id, class$$, title, hidden, attrs);
+  }
+  function _M0IP319moonbit_2dcommunity7rabbita4html4HtmlP319moonbit_2dcommunity7rabbita4html10IsChildren12to__children(html) {
+    return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom8ChildrenGRP419moonbit_2dcommunity7rabbita8internal4vdom5VNodeE5Array(new _M0TPB5ArrayGRP419moonbit_2dcommunity7rabbita8internal4vdom5VNodeE([html], 1));
   }
   function _M0IPC16string6StringP319moonbit_2dcommunity7rabbita4html10IsChildren12to__children(str) {
     return new _M0DTP419moonbit_2dcommunity7rabbita8internal4vdom8ChildrenGRP419moonbit_2dcommunity7rabbita8internal4vdom5VNodeE5Array(new _M0TPB5ArrayGRP419moonbit_2dcommunity7rabbita8internal4vdom5VNodeE([_M0FP319moonbit_2dcommunity7rabbita4html4text(str)], 1));
@@ -7683,7 +8187,7 @@
       }
     }
   }
-  function _M0FP419moonbit_2dcommunity7rabbita8internal6duplix5inputN7_2abindS4138GORP212pixeltessera3web5ModelE() {
+  function _M0FP419moonbit_2dcommunity7rabbita8internal6duplix5inputN7_2abindS4437GORP212pixeltessera3web5ModelE() {
     return new _M0TPB5ArrayGRP419moonbit_2dcommunity7rabbita8internal6duplix10ErasedNodeE([], 0);
   }
   function _M0FP419moonbit_2dcommunity7rabbita8internal6duplix5inputGORP212pixeltessera3web5ModelE(x) {
@@ -7697,7 +8201,7 @@
     _M0FP419moonbit_2dcommunity7rabbita8internal6duplix4uuid.val = _M0FP419moonbit_2dcommunity7rabbita8internal6duplix4uuid.val + 1 | 0;
     const _bind$9 = _M0FP419moonbit_2dcommunity7rabbita8internal6duplix4uuid.val;
     const _bind$10 = new _M0TP419moonbit_2dcommunity7rabbita8internal6duplix9DirtyFlag(_bind$9, true, _bind$8);
-    const node = new _M0TP419moonbit_2dcommunity7rabbita8internal6duplix4NodeGORP212pixeltessera3web5ModelE(_bind$3, _bind$5, _bind$6, 0, 0, _bind$4, _M0FP419moonbit_2dcommunity7rabbita8internal6duplix5inputN7_2abindS4138GORP212pixeltessera3web5ModelE, _bind$10);
+    const node = new _M0TP419moonbit_2dcommunity7rabbita8internal6duplix4NodeGORP212pixeltessera3web5ModelE(_bind$3, _bind$5, _bind$6, 0, 0, _bind$4, _M0FP419moonbit_2dcommunity7rabbita8internal6duplix5inputN7_2abindS4437GORP212pixeltessera3web5ModelE, _bind$10);
     const write = (x$2) => {
       node.compute = () => x$2;
       _M0FP419moonbit_2dcommunity7rabbita8internal6duplix11push__dirty({ self: node, method_table: _M0FP0164moonbit_2dcommunity_2frabbita_2finternal_2fduplix_2fNode_5bpixeltessera_2fweb_2fModel_3f_5d_24as_24_40moonbit_2dcommunity_2frabbita_2finternal_2fduplix_2eErasedNode });
@@ -7938,7 +8442,7 @@
       }
     }
   }
-  function _M0FP419moonbit_2dcommunity7rabbita8internal7runtime22create__state__machineN12handle__subsS4255GRP212pixeltessera3web5ModelRP212pixeltessera3web3MsgE(_env, scheduler, model) {
+  function _M0FP419moonbit_2dcommunity7rabbita8internal7runtime22create__state__machineN12handle__subsS4554GRP212pixeltessera3web5ModelRP212pixeltessera3web3MsgE(_env, scheduler, model) {
     const subscriptions = _env._2;
     const emit = _env._1;
     const sub_map = _env._0;
@@ -7983,7 +8487,7 @@
       const _bind$6 = update(_tmp$2, msg$2, emit);
       const _new_model = _bind$6._0;
       const _cmd = _bind$6._1;
-      _M0FP419moonbit_2dcommunity7rabbita8internal7runtime22create__state__machineN12handle__subsS4255GRP212pixeltessera3web5ModelRP212pixeltessera3web3MsgE(_env, scheduler, _new_model);
+      _M0FP419moonbit_2dcommunity7rabbita8internal7runtime22create__state__machineN12handle__subsS4554GRP212pixeltessera3web5ModelRP212pixeltessera3web3MsgE(_env, scheduler, _new_model);
       _set_model(_new_model);
       return _cmd;
     };
@@ -8001,7 +8505,7 @@
       const _p$3 = _p$2;
       _tmp$3 = _p$3;
     }
-    _M0FP419moonbit_2dcommunity7rabbita8internal7runtime22create__state__machineN12handle__subsS4255GRP212pixeltessera3web5ModelRP212pixeltessera3web3MsgE(_env, _tmp$2, _tmp$3);
+    _M0FP419moonbit_2dcommunity7rabbita8internal7runtime22create__state__machineN12handle__subsS4554GRP212pixeltessera3web5ModelRP212pixeltessera3web3MsgE(_env, _tmp$2, _tmp$3);
     return { _0: _M0MP419moonbit_2dcommunity7rabbita8internal6duplix4Node3mapGORP212pixeltessera3web5ModelRP212pixeltessera3web5ModelE(_model, (x) => {
       if (x === undefined) {
         return $panic();
@@ -8133,7 +8637,7 @@
       return;
     }
   }
-  function _M0MP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHost13request__taskN16_2aasync__driverS4353(_state) {
+  function _M0MP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHost13request__taskN16_2aasync__driverS4652(_state) {
     const _State_0 = _state;
     const self = _State_0._1;
     const _cont_param = _State_0._0;
@@ -8185,7 +8689,7 @@
                       const _bind$6 = _f((_cont_param) => {
                         let _err;
                         _L$3: {
-                          const _bind$7 = _M0MP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHost13request__taskN16_2aasync__driverS4353(new _M0DTP419moonbit_2dcommunity7rabbita8internal7runtime95_40moonbit_2dcommunity_2frabbita_2finternal_2fruntime_2eBrowserHost_3a_3arequest__task_2e_2atryL5StateS4648State__0(_cont_param, self));
+                          const _bind$7 = _M0MP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHost13request__taskN16_2aasync__driverS4652(new _M0DTP419moonbit_2dcommunity7rabbita8internal7runtime95_40moonbit_2dcommunity_2frabbita_2finternal_2fruntime_2eBrowserHost_3a_3arequest__task_2e_2atryL5StateS4648State__0(_cont_param, self));
                           let _bind$8;
                           if (_bind$7.$tag === 1) {
                             const _ok = _bind$7;
@@ -8218,7 +8722,7 @@
                       } else {
                         const _Some$2 = _bind$7;
                         const _payload = _Some$2;
-                        return _M0MP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHost13request__taskN16_2aasync__driverS4353(new _M0DTP419moonbit_2dcommunity7rabbita8internal7runtime95_40moonbit_2dcommunity_2frabbita_2finternal_2fruntime_2eBrowserHost_3a_3arequest__task_2e_2atryL5StateS4648State__0(_payload, self));
+                        return _M0MP419moonbit_2dcommunity7rabbita8internal7runtime11BrowserHost13request__taskN16_2aasync__driverS4652(new _M0DTP419moonbit_2dcommunity7rabbita8internal7runtime95_40moonbit_2dcommunity_2frabbita_2finternal_2fruntime_2eBrowserHost_3a_3arequest__task_2e_2atryL5StateS4648State__0(_payload, self));
                       }
                     }, _M0DTPC16option6OptionGRPC25async9js__async11AbortSignalE4None__);
                     break;
@@ -8325,8 +8829,397 @@
     const _emit = _bind$3._1;
     return { _0: _node, _1: _emit };
   }
-  function _M0IP212pixeltessera3web5ModelPB2Eq5equal(_x_67, _x_68) {
-    return _M0IPC15array5ArrayPB2Eq5equalGiE(_x_67.grid, _x_68.grid) && _x_67.selected_tile === _x_68.selected_tile && _M0IPC15array5ArrayPB2Eq5equalGRPB5ArrayGiEE(_x_67.undo_stack, _x_68.undo_stack) && _M0IPC15array5ArrayPB2Eq5equalGRPB5ArrayGiEE(_x_67.redo_stack, _x_68.redo_stack) && _x_67.show_grid === _x_68.show_grid && _x_67.last_action === _x_68.last_action;
+  function _M0IP212pixeltessera3web5ModelPB2Eq5equal(_x_101, _x_102) {
+    return _M0IPC15array5ArrayPB2Eq5equalGiE(_x_101.grid, _x_102.grid) && _x_101.selected_tile === _x_102.selected_tile && _M0IPC15array5ArrayPB2Eq5equalGRPB5ArrayGiEE(_x_101.undo_stack, _x_102.undo_stack) && _M0IPC15array5ArrayPB2Eq5equalGRPB5ArrayGiEE(_x_101.redo_stack, _x_102.redo_stack) && _x_101.show_grid === _x_102.show_grid && _x_101.last_action === _x_102.last_action;
+  }
+  function _M0FP212pixeltessera3web10mark__text(text) {
+    return _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web10mark__textN6constrS4730, undefined, -1, undefined, text);
+  }
+  function _M0FP212pixeltessera3web11check__icon() {
+    return _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web11check__iconN6constrS4732, undefined, -1, undefined, "✓");
+  }
+  function _M0FP212pixeltessera3web5brand() {
+    return _M0FP319moonbit_2dcommunity7rabbita4html1aGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4733, undefined, -1, "#top", undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4734, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4735, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4736, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4737, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4738, undefined, -1, undefined, "")], 4)), _M0FP319moonbit_2dcommunity7rabbita4html4spanGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4739, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4740, undefined, -1, undefined, "PixelTessera"), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4741, undefined, -1, undefined, "MOONBIT WEB")], 2))], 2), -1);
+  }
+  function _M0FP212pixeltessera3web23page__marketing__header() {
+    return _M0FP319moonbit_2dcommunity7rabbita4html6headerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web23page__marketing__headerN6constrS4742, _M0FP212pixeltessera3web23page__marketing__headerN6constrS4743, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web23page__marketing__headerN6constrS4744, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web5brand(), _M0FP319moonbit_2dcommunity7rabbita4html3navGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web23page__marketing__headerN6constrS4745, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, undefined, undefined, -1, "#stage", undefined, undefined, undefined, undefined, "功能", -1), _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, undefined, undefined, -1, "#details", undefined, undefined, undefined, undefined, "细节", -1), _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, undefined, undefined, -1, "#how", undefined, undefined, undefined, undefined, "工作流", -1), _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, undefined, undefined, -1, "#modules", undefined, undefined, undefined, undefined, "模块", -1), _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, undefined, undefined, -1, "#faq", undefined, undefined, undefined, undefined, "常见问题", -1)], 5)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web23page__marketing__headerN6constrS4746, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, _M0FP212pixeltessera3web23page__marketing__headerN6constrS4747, undefined, -1, "https://github.com/moonbit-community/rabbita", _M0FP212pixeltessera3web23page__marketing__headerN6constrS4748, _M0FP212pixeltessera3web23page__marketing__headerN6constrS4749, undefined, undefined, "Rabbita 0.20", -1), _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, _M0FP212pixeltessera3web23page__marketing__headerN6constrS4750, undefined, -1, "../index.html", undefined, undefined, undefined, undefined, "打开 PixelTessera", -1)], 2))], 3))], 1));
+  }
+  function _M0FP212pixeltessera3web21page__marketing__hero() {
+    return _M0FP319moonbit_2dcommunity7rabbita4html7sectionGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web21page__marketing__heroN6constrS4751, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3navGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web21page__marketing__heroN6constrS4752, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web21page__marketing__heroN6constrS4753, undefined, -1, undefined, "功能"), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web21page__marketing__heroN6constrS4754, undefined, -1, undefined, "/"), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "关卡草稿工作台")], 3)), _M0FP319moonbit_2dcommunity7rabbita4html2h1GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web21page__marketing__heroN6constrS4755, undefined, -1, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4text("这张 8×5 像素草稿，"), _M0FP319moonbit_2dcommunity7rabbita4html2br(undefined, undefined, undefined, undefined, -1, undefined), _M0FP212pixeltessera3web10mark__text("点一下就能改"), _M0FP319moonbit_2dcommunity7rabbita4html4text("。")], 4)), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web21page__marketing__heroN6constrS4756, undefined, -1, undefined, "选图块、点格子、撤销重做，状态一直留在同一个 Model 里。它是一个由 MoonBit 编写的真实小页面：Rabbita 负责声明式视图和增量更新，编译成单个 JavaScript 文件后直接打开就能用。"), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web21page__marketing__heroN6constrS4757, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, _M0FP212pixeltessera3web21page__marketing__heroN6constrS4758, undefined, -1, "#stage", undefined, undefined, undefined, undefined, "开始编辑", -1), _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, _M0FP212pixeltessera3web21page__marketing__heroN6constrS4759, undefined, -1, "#how", undefined, undefined, undefined, undefined, "看看怎么实现", -1)], 2)), _M0FP319moonbit_2dcommunity7rabbita4html2ulGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web21page__marketing__heroN6constrS4760, undefined, -1, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2liGsE(undefined, undefined, undefined, undefined, undefined, -1, undefined, undefined, "纯 MoonBit 状态与视图"), _M0FP319moonbit_2dcommunity7rabbita4html2liGsE(undefined, undefined, undefined, undefined, undefined, -1, undefined, undefined, "类型化消息更新"), _M0FP319moonbit_2dcommunity7rabbita4html2liGsE(undefined, undefined, undefined, undefined, undefined, -1, undefined, undefined, "可离线打开的静态页面")], 3))], 5));
+  }
+  function _M0FP212pixeltessera3web10tile__name(tile) {
+    switch (tile) {
+      case 0: {
+        return "空地 / 橡皮";
+      }
+      case 1: {
+        return "草地";
+      }
+      case 2: {
+        return "泥土";
+      }
+      case 3: {
+        return "石块";
+      }
+      case 4: {
+        return "水面";
+      }
+      default: {
+        return "未知";
+      }
+    }
+  }
+  function _M0FP212pixeltessera3web20page__palette__panel(model, emit) {
+    const items = new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([], 0);
+    let _tmp$2 = 0;
+    while (true) {
+      const tile = _tmp$2;
+      if (tile < 5) {
+        const active = tile === model.selected_tile;
+        const _tmp$3 = `palette-item${active ? " active" : ""}`;
+        const _func = emit;
+        const _tmp$4 = _func(new _M0DTP212pixeltessera3web3Msg10SelectTile(tile));
+        const _tmp$5 = _M0MP319moonbit_2dcommunity7rabbita4html5Attrs5build();
+        const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+        const _p$2 = "选择图块：";
+        _string_builder.val = `${_string_builder.val}${_p$2}`;
+        _M0MPB13StringBuilder13write__objectGsE(_string_builder, _M0FP212pixeltessera3web10tile__name(tile));
+        const _tmp$6 = _M0MP319moonbit_2dcommunity7rabbita4html5Attrs11aria__label(_tmp$5, _string_builder.val);
+        const _string_builder$2 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+        const _p$3 = "swatch tile-";
+        _string_builder$2.val = `${_string_builder$2.val}${_p$3}`;
+        _M0MPB13StringBuilder13write__objectGiE(_string_builder$2, tile);
+        const _tmp$7 = _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _string_builder$2.val, undefined, -1, undefined, "");
+        const _tmp$8 = _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web20page__palette__panelN6constrS4764, undefined, -1, undefined, _M0FP212pixeltessera3web10tile__name(tile));
+        let _tmp$9;
+        if (tile === 0) {
+          _tmp$9 = "ERASE";
+        } else {
+          const _string_builder$3 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+          const _p$4 = "TILE 0";
+          _string_builder$3.val = `${_string_builder$3.val}${_p$4}`;
+          _M0MPB13StringBuilder13write__objectGiE(_string_builder$3, tile);
+          _tmp$9 = _string_builder$3.val;
+        }
+        _M0MPC15array5Array4pushGUsRP419moonbit_2dcommunity7rabbita8internal4vdom5INodeEE(items, _M0FP319moonbit_2dcommunity7rabbita4html6buttonGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _tmp$3, undefined, -1, _M0FP212pixeltessera3web20page__palette__panelN6constrS4762, -1, undefined, undefined, -1, _tmp$4, _tmp$6, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$7, _M0FP319moonbit_2dcommunity7rabbita4html4spanGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web20page__palette__panelN6constrS4763, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$8, _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web20page__palette__panelN6constrS4765, undefined, -1, undefined, _tmp$9)], 2)), active ? _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web20page__palette__panelN6constrS4766, undefined, -1, undefined, "已选") : _M0FP319moonbit_2dcommunity7rabbita4html7nothing], 3)));
+        _tmp$2 = tile + 1 | 0;
+        continue;
+      } else {
+        break;
+      }
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html5asideGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web20page__palette__panelN6constrS4767, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web20page__palette__panelN6constrS4768, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web20page__palette__panelN6constrS4769, undefined, -1, undefined, "PALETTE"), _M0FP319moonbit_2dcommunity7rabbita4html6strongGsE(undefined, undefined, undefined, undefined, -1, undefined, "图块")], 2)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web20page__palette__panelN6constrS4770, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, items), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web20page__palette__panelN6constrS4771, undefined, -1, undefined, "先选图块，再点画布格子；空地 / 橡皮可擦除。")], 3));
+  }
+  function _M0FP212pixeltessera3web19page__canvas__panel(model, emit) {
+    const cells = new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([], 0);
+    let _tmp$2 = 0;
+    while (true) {
+      const row = _tmp$2;
+      if (row < 5) {
+        let _tmp$3 = 0;
+        while (true) {
+          const col = _tmp$3;
+          if (col < 8) {
+            const index = (Math.imul(row, 8) | 0) + col | 0;
+            const _bind$3 = model.grid;
+            if (index < 0 || index >= _bind$3.len) {
+              $panic();
+            }
+            const tile = _bind$3.buf[index];
+            const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+            const _p$2 = "tile-cell tile-";
+            _string_builder.val = `${_string_builder.val}${_p$2}`;
+            _M0MPB13StringBuilder13write__objectGiE(_string_builder, tile);
+            const _tmp$4 = _string_builder.val;
+            const _func = emit;
+            const _tmp$5 = _func(new _M0DTP212pixeltessera3web3Msg5Paint(row, col));
+            const _tmp$6 = _M0MP319moonbit_2dcommunity7rabbita4html5Attrs5build();
+            const _string_builder$2 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+            const _p$3 = "第 ";
+            _string_builder$2.val = `${_string_builder$2.val}${_p$3}`;
+            _M0MPB13StringBuilder13write__objectGiE(_string_builder$2, row + 1 | 0);
+            const _p$4 = " 行第 ";
+            _string_builder$2.val = `${_string_builder$2.val}${_p$4}`;
+            _M0MPB13StringBuilder13write__objectGiE(_string_builder$2, col + 1 | 0);
+            const _p$5 = " 列：";
+            _string_builder$2.val = `${_string_builder$2.val}${_p$5}`;
+            _M0MPB13StringBuilder13write__objectGsE(_string_builder$2, _M0FP212pixeltessera3web10tile__name(tile));
+            _M0MPC15array5Array4pushGUsRP419moonbit_2dcommunity7rabbita8internal4vdom5INodeEE(cells, _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _tmp$4, undefined, -1, _M0FP212pixeltessera3web19page__canvas__panelN6constrS4782, -1, undefined, undefined, -1, _tmp$5, _M0MP319moonbit_2dcommunity7rabbita4html5Attrs11aria__label(_tmp$6, _string_builder$2.val), ""));
+            _tmp$3 = col + 1 | 0;
+            continue;
+          } else {
+            break;
+          }
+        }
+        _tmp$2 = row + 1 | 0;
+        continue;
+      } else {
+        break;
+      }
+    }
+    const _tmp$3 = _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web19page__canvas__panelN6constrS4785, undefined, -1, undefined, "CANVAS"), _M0FP319moonbit_2dcommunity7rabbita4html6strongGsE(undefined, undefined, undefined, undefined, -1, undefined, "迷你关卡 8 × 5")], 2));
+    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    const _p$2 = "当前：";
+    _string_builder.val = `${_string_builder.val}${_p$2}`;
+    _M0MPB13StringBuilder13write__objectGsE(_string_builder, _M0FP212pixeltessera3web10tile__name(model.selected_tile));
+    const _tmp$4 = _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web19page__canvas__panelN6constrS4787, undefined, -1, undefined, _string_builder.val);
+    const _func = emit;
+    return _M0FP319moonbit_2dcommunity7rabbita4html7sectionGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web19page__canvas__panelN6constrS4783, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web19page__canvas__panelN6constrS4784, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$3, _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web19page__canvas__panelN6constrS4786, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$4, _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _M0FP212pixeltessera3web19page__canvas__panelN6constrS4788, undefined, -1, _M0FP212pixeltessera3web19page__canvas__panelN6constrS4789, -1, undefined, undefined, -1, _func(_M0DTP212pixeltessera3web3Msg10ToggleGrid__), undefined, model.show_grid ? "网格：开" : "网格：关")], 2))], 2)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, `tile-grid${model.show_grid ? " show-grid" : ""}`, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, cells), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web19page__canvas__panelN6constrS4790, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web19page__canvas__panelN6constrS4791, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web19page__canvas__panelN6constrS4792, undefined, -1, undefined, "最近操作"), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web19page__canvas__panelN6constrS4793, undefined, -1, undefined, model.last_action)], 3))], 3));
+  }
+  function _M0FP212pixeltessera3web10stat__line(label, value, tile) {
+    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    const _p$2 = "swatch swatch-sm tile-";
+    _string_builder.val = `${_string_builder.val}${_p$2}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, tile);
+    return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web10stat__lineN6constrS4809, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _string_builder.val, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web10stat__lineN6constrS4810, undefined, -1, undefined, label), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web10stat__lineN6constrS4811, undefined, -1, undefined, value)], 3));
+  }
+  function _M0FP212pixeltessera3web11count__tile(grid, tile) {
+    let total = 0;
+    const _bind$3 = grid.len;
+    const _bind$4 = grid.buf;
+    let _tmp$2 = 0;
+    while (true) {
+      const _ = _tmp$2;
+      if (_ < _bind$3) {
+        const value = _bind$4[_];
+        if (value === tile) {
+          total = total + 1 | 0;
+        }
+        _tmp$2 = _ + 1 | 0;
+        continue;
+      } else {
+        break;
+      }
+    }
+    return total;
+  }
+  function _M0FP212pixeltessera3web12count__tiles(grid) {
+    let total = 0;
+    const _bind$3 = grid.len;
+    const _bind$4 = grid.buf;
+    let _tmp$2 = 0;
+    while (true) {
+      const _ = _tmp$2;
+      if (_ < _bind$3) {
+        const value = _bind$4[_];
+        if (value !== 0) {
+          total = total + 1 | 0;
+        }
+        _tmp$2 = _ + 1 | 0;
+        continue;
+      } else {
+        break;
+      }
+    }
+    return total;
+  }
+  function _M0FP212pixeltessera3web22page__inspector__panel(model, emit) {
+    const _tmp$2 = _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4832, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4833, undefined, -1, undefined, "INSPECTOR"), _M0FP319moonbit_2dcommunity7rabbita4html6strongGsE(undefined, undefined, undefined, undefined, -1, undefined, "当前状态")], 2));
+    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    const _p$2 = "swatch swatch-lg tile-";
+    _string_builder.val = `${_string_builder.val}${_p$2}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, model.selected_tile);
+    const _tmp$3 = _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4834, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _string_builder.val, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4835, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4836, undefined, -1, undefined, "当前图块"), _M0FP319moonbit_2dcommunity7rabbita4html6strongGsE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4837, undefined, -1, undefined, _M0FP212pixeltessera3web10tile__name(model.selected_tile))], 2))], 2));
+    const _tmp$4 = _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4840, undefined, -1, undefined, "已绘制");
+    const _string_builder$2 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder$2, _M0FP212pixeltessera3web12count__tiles(model.grid));
+    const _p$3 = " / ";
+    _string_builder$2.val = `${_string_builder$2.val}${_p$3}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder$2, 40);
+    const _tmp$5 = _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4839, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$4, _M0FP319moonbit_2dcommunity7rabbita4html6strongGsE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4841, undefined, -1, undefined, _string_builder$2.val)], 2));
+    const _tmp$6 = _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4843, undefined, -1, undefined, "可撤销");
+    const _string_builder$3 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder$3, model.undo_stack.len);
+    const _p$4 = " 步";
+    _string_builder$3.val = `${_string_builder$3.val}${_p$4}`;
+    const _tmp$7 = _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4838, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$5, _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4842, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$6, _M0FP319moonbit_2dcommunity7rabbita4html6strongGsE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4844, undefined, -1, undefined, _string_builder$3.val)], 2))], 2));
+    const _string_builder$4 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder$4, _M0FP212pixeltessera3web11count__tile(model.grid, 1));
+    const _p$5 = " 格";
+    _string_builder$4.val = `${_string_builder$4.val}${_p$5}`;
+    const _tmp$8 = _M0FP212pixeltessera3web10stat__line("草地", _string_builder$4.val, 1);
+    const _string_builder$5 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder$5, _M0FP212pixeltessera3web11count__tile(model.grid, 2));
+    const _p$6 = " 格";
+    _string_builder$5.val = `${_string_builder$5.val}${_p$6}`;
+    const _tmp$9 = _M0FP212pixeltessera3web10stat__line("泥土", _string_builder$5.val, 2);
+    const _string_builder$6 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder$6, _M0FP212pixeltessera3web11count__tile(model.grid, 3));
+    const _p$7 = " 格";
+    _string_builder$6.val = `${_string_builder$6.val}${_p$7}`;
+    const _tmp$10 = _M0FP212pixeltessera3web10stat__line("石块", _string_builder$6.val, 3);
+    const _string_builder$7 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder$7, _M0FP212pixeltessera3web11count__tile(model.grid, 4));
+    const _p$8 = " 格";
+    _string_builder$7.val = `${_string_builder$7.val}${_p$8}`;
+    const _tmp$11 = _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4845, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$8, _tmp$9, _tmp$10, _M0FP212pixeltessera3web10stat__line("水面", _string_builder$7.val, 4)], 4));
+    const _tmp$12 = model.undo_stack.len === 0;
+    const _func = emit;
+    const _tmp$13 = _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4847, undefined, -1, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4848, _tmp$12, undefined, undefined, -1, _func(_M0DTP212pixeltessera3web3Msg4Undo__), undefined, "撤销");
+    const _tmp$14 = model.redo_stack.len === 0;
+    const _func$2 = emit;
+    const _tmp$15 = _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4849, undefined, -1, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4850, _tmp$14, undefined, undefined, -1, _func$2(_M0DTP212pixeltessera3web3Msg4Redo__), undefined, "重做");
+    const _func$3 = emit;
+    const _tmp$16 = _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4851, undefined, -1, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4852, -1, undefined, undefined, -1, _func$3(_M0DTP212pixeltessera3web3Msg5Clear__), undefined, "清空画布");
+    const _func$4 = emit;
+    return _M0FP319moonbit_2dcommunity7rabbita4html5asideGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4831, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$2, _tmp$3, _tmp$7, _tmp$11, _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4846, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$13, _tmp$15, _tmp$16, _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4853, undefined, -1, _M0FP212pixeltessera3web22page__inspector__panelN6constrS4854, -1, undefined, undefined, -1, _func$4(_M0DTP212pixeltessera3web3Msg10LoadSample__), undefined, "载入示例")], 4))], 5));
+  }
+  function _M0FP212pixeltessera3web11page__stage(model, emit) {
+    const _tmp$2 = _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web11page__stageN6constrS4873, undefined, -1, undefined, "");
+    const _tmp$3 = _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web11page__stageN6constrS4874, undefined, -1, undefined, "苔原小径 · 迷你草稿");
+    const _tmp$4 = _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web11page__stageN6constrS4875, undefined, -1, undefined, "实时演示");
+    const _func = emit;
+    return _M0FP319moonbit_2dcommunity7rabbita4html7sectionGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web11page__stageN6constrS4868, _M0FP212pixeltessera3web11page__stageN6constrS4869, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11page__stageN6constrS4870, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11page__stageN6constrS4871, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11page__stageN6constrS4872, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$2, _tmp$3, _tmp$4, _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _M0FP212pixeltessera3web11page__stageN6constrS4876, undefined, -1, _M0FP212pixeltessera3web11page__stageN6constrS4877, -1, undefined, undefined, -1, _func(_M0DTP212pixeltessera3web3Msg10LoadSample__), undefined, "重置示例")], 4)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11page__stageN6constrS4878, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11page__stageN6constrS4879, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web20page__palette__panel(model, emit), _M0FP212pixeltessera3web19page__canvas__panel(model, emit), _M0FP212pixeltessera3web22page__inspector__panel(model, emit)], 3))], 1))], 2))], 1))], 1));
+  }
+  function _M0FP212pixeltessera3web10stat__item(value, label) {
+    return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web10stat__itemN6constrS4883, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2dtGsE(undefined, undefined, _M0FP212pixeltessera3web10stat__itemN6constrS4884, undefined, -1, undefined, label), _M0FP319moonbit_2dcommunity7rabbita4html2ddGsE(undefined, undefined, _M0FP212pixeltessera3web10stat__itemN6constrS4885, undefined, -1, undefined, value)], 2));
+  }
+  function _M0FP212pixeltessera3web11page__stats() {
+    return _M0FP319moonbit_2dcommunity7rabbita4html7sectionGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11page__statsN6constrS4888, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2dlGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11page__statsN6constrS4889, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web10stat__item("40", "个可编辑格，8 × 5 迷你画布"), _M0FP212pixeltessera3web10stat__item("5", "个图块选项，包含空地 / 橡皮"), _M0FP212pixeltessera3web10stat__item("2", "条历史栈：撤销与重做"), _M0FP212pixeltessera3web10stat__item("1", "个 IIFE 脚本，离线直接打开")], 4))], 1));
+  }
+  function _M0FP212pixeltessera3web9pain__row(left, right) {
+    return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web9pain__rowN6constrS4890, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2dtGsE(undefined, undefined, _M0FP212pixeltessera3web9pain__rowN6constrS4891, undefined, -1, undefined, left), _M0FP319moonbit_2dcommunity7rabbita4html2ddGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web9pain__rowN6constrS4892, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web11check__icon(), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, right)], 2))], 2));
+  }
+  function _M0FP212pixeltessera3web11page__pains() {
+    return _M0FP319moonbit_2dcommunity7rabbita4html7sectionGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web11page__painsN6constrS4895, _M0FP212pixeltessera3web11page__painsN6constrS4896, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html6headerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11page__painsN6constrS4897, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2h2GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11page__painsN6constrS4898, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4text("这些"), _M0FP212pixeltessera3web10mark__text("是不是很熟悉"), _M0FP319moonbit_2dcommunity7rabbita4html4text("？")], 3))], 1)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11page__painsN6constrS4899, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11page__painsN6constrS4900, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "一般的前端做法"), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "在这张 MoonBit 页面里")], 2)), _M0FP319moonbit_2dcommunity7rabbita4html2dlGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11page__painsN6constrS4901, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web9pain__row("状态散落在各个 DOM 节点里，改一处要到处同步。", "Model 集中保存页面状态，每次交互只返回新的 Model。"), _M0FP212pixeltessera3web9pain__row("事件监听和手工 DOM 操作越写越多，行为难以追踪。", "按钮通过 emit(Msg) 发出类型化消息，纯函数 step 统一处理。"), _M0FP212pixeltessera3web9pain__row("想做像素风格页面，只能逐页拼样式，细节很难统一。", "共享 CSS 变量、像素描边、点阵画布与 Fusion Pixel 字体。"), _M0FP212pixeltessera3web9pain__row("前端项目往往要装 Node 和一长串构建依赖才能跑。", "MoonBit 编译成单个 IIFE 脚本，打开 index.html 即可运行。")], 4))], 2))], 2));
+  }
+  function _M0FP212pixeltessera3web16page__parts__nav() {
+    return _M0FP319moonbit_2dcommunity7rabbita4html3navGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web16page__parts__navN6constrS4902, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2olGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, -1, undefined, undefined, _M0FP212pixeltessera3web16page__parts__navN6constrS4903, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2liGRP319moonbit_2dcommunity7rabbita4html4HtmlE(undefined, undefined, undefined, undefined, undefined, -1, undefined, undefined, _M0FP319moonbit_2dcommunity7rabbita4html1aGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, undefined, -1, "#part-1", undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web16page__parts__navN6constrS4904, undefined, -1, undefined, "01"), _M0FP319moonbit_2dcommunity7rabbita4html4text("状态模型")], 2), -1)), _M0FP319moonbit_2dcommunity7rabbita4html2liGRP319moonbit_2dcommunity7rabbita4html4HtmlE(undefined, undefined, undefined, undefined, undefined, -1, undefined, undefined, _M0FP319moonbit_2dcommunity7rabbita4html1aGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, undefined, -1, "#part-2", undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web16page__parts__navN6constrS4905, undefined, -1, undefined, "02"), _M0FP319moonbit_2dcommunity7rabbita4html4text("交互预览")], 2), -1)), _M0FP319moonbit_2dcommunity7rabbita4html2liGRP319moonbit_2dcommunity7rabbita4html4HtmlE(undefined, undefined, undefined, undefined, undefined, -1, undefined, undefined, _M0FP319moonbit_2dcommunity7rabbita4html1aGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, undefined, -1, "#part-3", undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web16page__parts__navN6constrS4906, undefined, -1, undefined, "03"), _M0FP319moonbit_2dcommunity7rabbita4html4text("消息更新")], 2), -1)), _M0FP319moonbit_2dcommunity7rabbita4html2liGRP319moonbit_2dcommunity7rabbita4html4HtmlE(undefined, undefined, undefined, undefined, undefined, -1, undefined, undefined, _M0FP319moonbit_2dcommunity7rabbita4html1aGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, undefined, -1, "#part-4", undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web16page__parts__navN6constrS4907, undefined, -1, undefined, "04"), _M0FP319moonbit_2dcommunity7rabbita4html4text("统一样式")], 2), -1)), _M0FP319moonbit_2dcommunity7rabbita4html2liGRP319moonbit_2dcommunity7rabbita4html4HtmlE(undefined, undefined, undefined, undefined, undefined, -1, undefined, undefined, _M0FP319moonbit_2dcommunity7rabbita4html1aGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, undefined, -1, "#part-5", undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web16page__parts__navN6constrS4908, undefined, -1, undefined, "05"), _M0FP319moonbit_2dcommunity7rabbita4html4text("编译运行")], 2), -1))], 5))], 1));
+  }
+  function _M0FP212pixeltessera3web8how__box(label, steps) {
+    const items = new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([], 0);
+    const _bind$3 = steps.len;
+    const _bind$4 = steps.buf;
+    let _tmp$2 = 0;
+    while (true) {
+      const _ = _tmp$2;
+      if (_ < _bind$3) {
+        const s = _bind$4[_];
+        _M0MPC15array5Array4pushGUsRP419moonbit_2dcommunity7rabbita8internal4vdom5INodeEE(items, _M0FP319moonbit_2dcommunity7rabbita4html2liGsE(undefined, undefined, undefined, undefined, undefined, -1, undefined, undefined, s));
+        _tmp$2 = _ + 1 | 0;
+        continue;
+      } else {
+        break;
+      }
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web8how__boxN6constrS4909, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web8how__boxN6constrS4910, undefined, -1, undefined, label), _M0FP319moonbit_2dcommunity7rabbita4html2olGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, -1, undefined, undefined, _M0FP212pixeltessera3web8how__boxN6constrS4911, undefined, -1, undefined, items)], 2));
+  }
+  function _M0FP212pixeltessera3web15preview__visual() {
+    let scene_buf = [0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0, 0, 1, 1, 2, 2, 4, 4, 2, 2];
+    let scene_len = 30;
+    const cells = new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([], 0);
+    const _bind$3 = scene_len;
+    const _bind$4 = scene_buf;
+    let _tmp$2 = 0;
+    while (true) {
+      const _ = _tmp$2;
+      if (_ < _bind$3) {
+        const tile = _bind$4[_];
+        const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+        const _p$2 = "scene-cell tile-";
+        _string_builder.val = `${_string_builder.val}${_p$2}`;
+        _M0MPB13StringBuilder13write__objectGiE(_string_builder, tile);
+        _M0MPC15array5Array4pushGUsRP419moonbit_2dcommunity7rabbita8internal4vdom5INodeEE(cells, _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _string_builder.val, undefined, -1, undefined, ""));
+        _tmp$2 = _ + 1 | 0;
+        continue;
+      } else {
+        break;
+      }
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web15preview__visualN6constrS4920, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web15preview__visualN6constrS4921, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web15preview__visualN6constrS4922, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web15preview__visualN6constrS4923, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "playtest / preview"), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web15preview__visualN6constrS4924, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "MoonBit UI")], 4)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web15preview__visualN6constrS4925, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web15preview__visualN6constrS4926, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, cells), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web15preview__visualN6constrS4927, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web15preview__visualN6constrS4928, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web15preview__visualN6constrS4929, undefined, -1, undefined, "实时预览"), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "← → 移动 · 空格 跳跃")], 2))], 3)), _M0FP319moonbit_2dcommunity7rabbita4html3divGsE(undefined, undefined, _M0FP212pixeltessera3web15preview__visualN6constrS4930, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, "画完直接预览，不用导出、也不用写控制器。")], 3))], 1));
+  }
+  function _M0FP212pixeltessera3web15palette__visual() {
+    let names_buf = ["草地", "泥土", "石块", "水面", "橡皮"];
+    let names_len = 5;
+    const cards = new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([], 0);
+    let _tmp$2 = 0;
+    while (true) {
+      const i = _tmp$2;
+      if (i < 5) {
+        const tile = i === 4 ? 0 : i + 1 | 0;
+        const _tmp$3 = `showcase-card${i === 1 ? " active" : ""}`;
+        const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+        const _p$2 = "swatch swatch-lg tile-";
+        _string_builder.val = `${_string_builder.val}${_p$2}`;
+        _M0MPB13StringBuilder13write__objectGiE(_string_builder, tile);
+        const _tmp$4 = _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _string_builder.val, undefined, -1, undefined, "");
+        if (i < 0 || i >= names_len) {
+          $panic();
+        }
+        _M0MPC15array5Array4pushGUsRP419moonbit_2dcommunity7rabbita8internal4vdom5INodeEE(cards, _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _tmp$3, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$4, _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web15palette__visualN6constrS4940, undefined, -1, undefined, names_buf[i])], 2)));
+        _tmp$2 = i + 1 | 0;
+        continue;
+      } else {
+        break;
+      }
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web15palette__visualN6constrS4941, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web15palette__visualN6constrS4942, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web15palette__visualN6constrS4943, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web15palette__visualN6constrS4944, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "tile palette / css"), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web15palette__visualN6constrS4945, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "5 tiles")], 4)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web15palette__visualN6constrS4946, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, cards), _M0FP319moonbit_2dcommunity7rabbita4html3divGsE(undefined, undefined, _M0FP212pixeltessera3web15palette__visualN6constrS4947, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, "每个图块是独立 CSS 类，与 MoonBit 状态解耦。")], 3))], 1));
+  }
+  function _M0FP212pixeltessera3web14page__features() {
+    return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4955, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html7articleGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4956, _M0FP212pixeltessera3web14page__featuresN6constrS4957, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4958, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4959, undefined, -1, undefined, "01 / 状态模型"), _M0FP319moonbit_2dcommunity7rabbita4html2h2GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4960, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4text("把状态、视图与交互，"), _M0FP319moonbit_2dcommunity7rabbita4html2br(undefined, undefined, undefined, undefined, -1, undefined), _M0FP212pixeltessera3web10mark__text("放进同一个模型"), _M0FP319moonbit_2dcommunity7rabbita4html4text("。")], 4)), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4961, undefined, -1, undefined, "页面只维护一个 Model：8×5 的格子数组、当前图块、撤销与重做栈、网格开关和最近操作。视图从 Model 推导，任何按钮都只发出一个 Msg。"), _M0FP212pixeltessera3web8how__box("状态长这样", new _M0TPB5ArrayGsE(["Model：grid · selected_tile · undo_stack · redo_stack", "Msg：SelectTile / Paint / Undo / Redo / Clear / ToggleGrid", "step：纯函数，输入旧 Model 与 Msg，返回新 Model"], 3))], 4))], 1)), _M0FP319moonbit_2dcommunity7rabbita4html7articleGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4962, _M0FP212pixeltessera3web14page__featuresN6constrS4963, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web15preview__visual(), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4964, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4965, undefined, -1, undefined, "02 / 交互预览"), _M0FP319moonbit_2dcommunity7rabbita4html2h2GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4966, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4text("点一下格子，"), _M0FP212pixeltessera3web10mark__text("马上看到变化"), _M0FP319moonbit_2dcommunity7rabbita4html4text("。")], 3)), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4967, undefined, -1, undefined, "选择图块后点击画布格子，Rabbita 会发出 Paint(row, col) 消息；纯函数 step 生成新 Model，框架只更新发生变化的 DOM 节点。"), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4968, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web11check__icon(), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "5 个图块选项，包含空地 / 橡皮")], 2)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web11check__icon(), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "点击即可绘制，状态实时反映到统计面板")], 2)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web11check__icon(), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "桌面与窄屏布局都能操作")], 2))], 3)), _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4969, undefined, -1, "#stage", undefined, undefined, undefined, undefined, "回到工作台 ↗", -1)], 5))], 2)), _M0FP319moonbit_2dcommunity7rabbita4html7articleGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4970, _M0FP212pixeltessera3web14page__featuresN6constrS4971, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4972, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4973, undefined, -1, undefined, "03 / 消息更新"), _M0FP319moonbit_2dcommunity7rabbita4html2h2GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4974, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4text("每个操作，都是"), _M0FP319moonbit_2dcommunity7rabbita4html2br(undefined, undefined, undefined, undefined, -1, undefined), _M0FP212pixeltessera3web10mark__text("一条可追踪的消息"), _M0FP319moonbit_2dcommunity7rabbita4html4text("。")], 4)), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4975, undefined, -1, undefined, "撤销、重做、清空、重载示例与网格开关全部走同一条更新路径；历史栈只保存格子快照，行为可预测、也方便在 MoonBit 里单独测试。"), _M0FP212pixeltessera3web8how__box("交互路径", new _M0TPB5ArrayGsE(["点击 → emit(Msg) → Rabbita 调度 → step(model, msg)", "修改格子时先把当前 grid 压入 undo_stack，再清空 redo_stack", "撤销 / 重做只交换两条栈顶快照，不触碰任何 DOM"], 3))], 4))], 1)), _M0FP319moonbit_2dcommunity7rabbita4html7articleGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4976, _M0FP212pixeltessera3web14page__featuresN6constrS4977, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web15palette__visual(), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4978, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4979, undefined, -1, undefined, "04 / 统一样式"), _M0FP319moonbit_2dcommunity7rabbita4html2h2GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4980, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4text("五块图块，"), _M0FP212pixeltessera3web10mark__text("一套统一的视觉语言"), _M0FP319moonbit_2dcommunity7rabbita4html4text("。")], 3)), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4981, undefined, -1, undefined, "纸张底色、1.5px 描边、黄色强调与 Fusion Pixel 字体都来自同一组 CSS 变量；图块图案用纯 CSS 渐变绘制，不引入外部图片资源。"), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4982, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web11check__icon(), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "点阵背景、像素描边卡片与纸质面板")], 2)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web11check__icon(), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "字体随页面本地打包，保留 OFL 许可")], 2)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web11check__icon(), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "MIT 许可与版权声明完整保留")], 2))], 3))], 4))], 2)), _M0FP319moonbit_2dcommunity7rabbita4html7articleGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4983, _M0FP212pixeltessera3web14page__featuresN6constrS4984, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4985, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4986, undefined, -1, undefined, "05 / 编译运行"), _M0FP319moonbit_2dcommunity7rabbita4html2h2GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4987, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4text("从 MoonBit 源码，到一个"), _M0FP319moonbit_2dcommunity7rabbita4html2br(undefined, undefined, undefined, undefined, -1, undefined), _M0FP212pixeltessera3web10mark__text("可离线打开的单页"), _M0FP319moonbit_2dcommunity7rabbita4html4text("。")], 4)), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4988, undefined, -1, undefined, "页面使用 MoonBit 的声明式前端框架 Rabbita 构建：moonbit-community/rabbita@0.20.0。视图由 @html 构造，状态由 @rabbita.create_pure_state 管理。"), _M0FP319moonbit_2dcommunity7rabbita4html3preGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14page__featuresN6constrS4989, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4codeGsE(undefined, undefined, undefined, undefined, -1, undefined, "cd moonbit-web\nmoon check --target js\nmoon build --target js --release\ncp _build/js/release/build/web.js app.js")], 1))], 4))], 1))], 5));
+  }
+  function _M0FP212pixeltessera3web12detail__item(title, body) {
+    return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web12detail__itemN6constrS4990, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2dtGsE(undefined, undefined, undefined, undefined, -1, undefined, title), _M0FP319moonbit_2dcommunity7rabbita4html2ddGsE(undefined, undefined, undefined, undefined, -1, undefined, body)], 2));
+  }
+  function _M0FP212pixeltessera3web13page__details() {
+    return _M0FP319moonbit_2dcommunity7rabbita4html7sectionGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web13page__detailsN6constrS4993, _M0FP212pixeltessera3web13page__detailsN6constrS4994, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html6headerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web13page__detailsN6constrS4995, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2h2GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web13page__detailsN6constrS4996, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4text("小地方，"), _M0FP212pixeltessera3web10mark__text("也做到位"), _M0FP319moonbit_2dcommunity7rabbita4html4text("。")], 3))], 1)), _M0FP319moonbit_2dcommunity7rabbita4html2dlGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web13page__detailsN6constrS4997, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web12detail__item("纯 MoonBit 状态", "一个 Model 包含网格、当前图块、撤销与重做栈，交互逻辑集中在 step 中。"), _M0FP212pixeltessera3web12detail__item("声明式视图", "所有元素由 Rabbita 的 @html 构造器生成，不需要手写 DOM 操作。"), _M0FP212pixeltessera3web12detail__item("单文件产物", "编译结果是一个 IIFE JavaScript 文件，直接挂到页面上的 #app 节点。"), _M0FP212pixeltessera3web12detail__item("离线可用", "字体、样式与脚本都随目录提供，不需要 Node 或在线服务即可打开。"), _M0FP212pixeltessera3web12detail__item("可撤销历史", "每次绘制前保存快照，撤销与重做互不干扰，状态面板显示剩余步数。"), _M0FP212pixeltessera3web12detail__item("图块统计", "草地、泥土、石块、水面与已绘制数量实时从 Model 推导。"), _M0FP212pixeltessera3web12detail__item("响应式布局", "桌面、平板与移动端都有对应断点，不出现横向溢出。"), _M0FP212pixeltessera3web12detail__item("许可合规", "代码采用 MIT License；Fusion Pixel 字体采用 SIL OFL 1.1 并附带许可文本。")], 8))], 2));
+  }
+  function _M0FP212pixeltessera3web10step__card(num, title, body) {
+    return _M0FP319moonbit_2dcommunity7rabbita4html2liGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, _M0FP212pixeltessera3web10step__cardN6constrS4998, undefined, -1, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web10step__cardN6constrS4999, undefined, -1, undefined, num), _M0FP319moonbit_2dcommunity7rabbita4html2h3GsE(undefined, undefined, _M0FP212pixeltessera3web10step__cardN6constrS5000, undefined, -1, undefined, title), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web10step__cardN6constrS5001, undefined, -1, undefined, body)], 3));
+  }
+  function _M0FP212pixeltessera3web9page__how() {
+    return _M0FP319moonbit_2dcommunity7rabbita4html7sectionGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web9page__howN6constrS5005, _M0FP212pixeltessera3web9page__howN6constrS5006, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html6headerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web9page__howN6constrS5007, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2h2GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web9page__howN6constrS5008, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4text("从空白画布到"), _M0FP212pixeltessera3web10mark__text("你的小关卡"), _M0FP319moonbit_2dcommunity7rabbita4html4text("。")], 3))], 1)), _M0FP319moonbit_2dcommunity7rabbita4html2olGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, -1, undefined, undefined, _M0FP212pixeltessera3web9page__howN6constrS5009, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web10step__card("01", "选一个图块", "在左侧图块面板选择草地、泥土、石块、水面或空地 / 橡皮。"), _M0FP212pixeltessera3web10step__card("02", "点一下格子", "点击画布里的任意格子，发出 Paint(row, col) 消息更新 Model。"), _M0FP212pixeltessera3web10step__card("03", "撤销或重做", "用右侧操作按钮回退与重放；历史栈会记录每一步。"), _M0FP212pixeltessera3web10step__card("04", "重载示例", "随时回到初始的 8×5 示例关卡，继续下一轮尝试。")], 4))], 2));
+  }
+  function _M0FP212pixeltessera3web8key__row(label, keys) {
+    const badges = new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([], 0);
+    const _bind$3 = keys.len;
+    const _bind$4 = keys.buf;
+    let _tmp$2 = 0;
+    while (true) {
+      const _ = _tmp$2;
+      if (_ < _bind$3) {
+        const k = _bind$4[_];
+        _M0MPC15array5Array4pushGUsRP419moonbit_2dcommunity7rabbita8internal4vdom5INodeEE(badges, _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web8key__rowN6constrS5010, undefined, -1, undefined, k));
+        _tmp$2 = _ + 1 | 0;
+        continue;
+      } else {
+        break;
+      }
+    }
+    return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web8key__rowN6constrS5011, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web8key__rowN6constrS5012, undefined, -1, undefined, label), _M0FP319moonbit_2dcommunity7rabbita4html4spanGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web8key__rowN6constrS5013, undefined, -1, undefined, badges)], 2));
+  }
+  function _M0FP212pixeltessera3web10page__keys() {
+    return _M0FP319moonbit_2dcommunity7rabbita4html7sectionGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web10page__keysN6constrS5022, _M0FP212pixeltessera3web10page__keysN6constrS5023, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html6headerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web10page__keysN6constrS5024, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2h2GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web10page__keysN6constrS5025, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4text("几个动作，"), _M0FP212pixeltessera3web10mark__text("一眼就懂"), _M0FP319moonbit_2dcommunity7rabbita4html4text("。")], 3))], 1)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web10page__keysN6constrS5026, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web10page__keysN6constrS5027, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web8key__row("选择图块", new _M0TPB5ArrayGsE(["Click"], 1)), _M0FP212pixeltessera3web8key__row("绘制格子", new _M0TPB5ArrayGsE(["Click"], 1)), _M0FP212pixeltessera3web8key__row("撤销", new _M0TPB5ArrayGsE(["Button"], 1)), _M0FP212pixeltessera3web8key__row("重做", new _M0TPB5ArrayGsE(["Button"], 1)), _M0FP212pixeltessera3web8key__row("清空 / 载入示例", new _M0TPB5ArrayGsE(["Button"], 1)), _M0FP212pixeltessera3web8key__row("显示 / 隐藏网格", new _M0TPB5ArrayGsE(["Button"], 1))], 6))], 1)), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web10page__keysN6constrS5028, undefined, -1, undefined, "当前页面只依赖鼠标与触控；所有操作都会即时更新右侧统计与最近操作日志。")], 3));
+  }
+  function _M0FP212pixeltessera3web12module__card(icon, title, code, body) {
+    return _M0FP319moonbit_2dcommunity7rabbita4html7articleGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web12module__cardN6constrS5029, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web12module__cardN6constrS5030, undefined, -1, undefined, icon), _M0FP319moonbit_2dcommunity7rabbita4html2h3GsE(undefined, undefined, undefined, undefined, -1, undefined, title), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web12module__cardN6constrS5031, undefined, -1, undefined, code), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, undefined, undefined, -1, undefined, body)], 4));
+  }
+  function _M0FP212pixeltessera3web13page__modules() {
+    return _M0FP319moonbit_2dcommunity7rabbita4html7sectionGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web13page__modulesN6constrS5036, _M0FP212pixeltessera3web13page__modulesN6constrS5037, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html6headerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web13page__modulesN6constrS5038, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2h2GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web13page__modulesN6constrS5039, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4text("小模块，"), _M0FP212pixeltessera3web10mark__text("拼成完整页面"), _M0FP319moonbit_2dcommunity7rabbita4html4text("。")], 3))], 1)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web13page__modulesN6constrS5040, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web12module__card("R", "Rabbita", "moonbit-community/rabbita", "声明式 Web UI 框架，提供组件状态、命令和增量 DOM 更新。"), _M0FP212pixeltessera3web12module__card("H", "@html 视图", "rabbita/html", "用 MoonBit 函数构造 HTML 元素与属性，不需要拼接模板字符串。"), _M0FP212pixeltessera3web12module__card("M", "Model", "grid · selected_tile · stacks", "页面的唯一事实来源，包含格子、当前图块和历史栈。"), _M0FP212pixeltessera3web12module__card("G", "Msg", "enum Msg", "描述用户意图的类型化消息：选择、绘制、撤销、重做、清空、切换网格。"), _M0FP212pixeltessera3web12module__card("S", "step", "step(model, msg) -> Model", "纯函数更新逻辑，收到旧状态和消息后返回新状态。"), _M0FP212pixeltessera3web12module__card("J", "app.js", "moon build --target js", "编译产物，单个 IIFE 脚本挂载到 index.html 的 #app 节点。")], 6))], 2));
+  }
+  function _M0FP212pixeltessera3web9faq__item(question, answer, open) {
+    return _M0FP319moonbit_2dcommunity7rabbita4html7detailsGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web9faq__itemN6constrS5041, undefined, -1, open, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html7summaryGsE(undefined, undefined, undefined, undefined, -1, undefined, question), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web9faq__itemN6constrS5042, undefined, -1, undefined, answer)], 2));
+  }
+  function _M0FP212pixeltessera3web9page__faq() {
+    return _M0FP319moonbit_2dcommunity7rabbita4html7sectionGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web9page__faqN6constrS5046, _M0FP212pixeltessera3web9page__faqN6constrS5047, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html6headerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web9page__faqN6constrS5048, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2h2GsE(undefined, undefined, _M0FP212pixeltessera3web9page__faqN6constrS5049, undefined, -1, undefined, "你可能想问。")], 1)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web9page__faqN6constrS5050, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web9faq__item("这个页面用了什么 MoonBit 库？", "使用 moonbit-community/rabbita@0.20.0，通过 @html 构造视图、create_pure_state 管理状态；API 均通过 moon ide doc 查询并由编译器验证。", true), _M0FP212pixeltessera3web9faq__item("怎么运行这个页面？", "直接打开 moonbit-web/index.html 即可。它加载同目录的 app.js，不需要服务器，也不需要安装 Node。", false), _M0FP212pixeltessera3web9faq__item("如何修改页面内容？", "编辑 moonbit-web/main.mbt 与 page.mbt，然后执行 moon build --target js --release，并把 _build/js/release/build/web.js 复制为 app.js。", false), _M0FP212pixeltessera3web9faq__item("数据会保存到服务器吗？", "不会。这个示例的所有状态都在浏览器内存里，刷新页面会回到初始的 8×5 示例关卡。", false), _M0FP212pixeltessera3web9faq__item("为什么页面只有一个 app.js？", "MoonBit 的 JS 后端把整个程序编译成一个 IIFE 脚本，适合直接放进静态页面或 GitHub Pages。", false), _M0FP212pixeltessera3web9faq__item("许可证是什么？", "代码采用 MIT License，版权声明保留在仓库 LICENSE 与源文件头部；Fusion Pixel 字体使用 SIL OFL 1.1，许可文本位于 assets/fonts/OFL.txt。", false)], 6))], 2));
+  }
+  function _M0FP212pixeltessera3web12page__finale() {
+    return _M0FP319moonbit_2dcommunity7rabbita4html7sectionGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web12page__finaleN6constrS5051, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web12page__finaleN6constrS5052, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2h2GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web12page__finaleN6constrS5053, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4text("你的 MoonBit 页面，值得"), _M0FP319moonbit_2dcommunity7rabbita4html2br(undefined, undefined, undefined, undefined, -1, undefined), _M0FP212pixeltessera3web10mark__text("亲手点一下"), _M0FP319moonbit_2dcommunity7rabbita4html4text("。")], 4)), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, undefined, undefined, -1, undefined, "回到工作台，选一块图块，点一下格子；然后看看它是怎么由 Model、Msg 和 step 驱动起来的。"), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web12page__finaleN6constrS5054, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, _M0FP212pixeltessera3web12page__finaleN6constrS5055, undefined, -1, "#stage", undefined, undefined, undefined, undefined, "回到工作台", -1), _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, _M0FP212pixeltessera3web12page__finaleN6constrS5056, undefined, -1, "https://github.com/PingGuoMiaoMiao/PixelTessera/tree/main/moonbit-web", _M0FP212pixeltessera3web12page__finaleN6constrS5057, _M0FP212pixeltessera3web12page__finaleN6constrS5058, undefined, undefined, "查看源码", -1)], 2))], 3))], 1));
+  }
+  function _M0FP212pixeltessera3web11footer__col(title, links) {
+    return _M0FP319moonbit_2dcommunity7rabbita4html3navGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11footer__colN6constrS5059, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2h3GsE(undefined, undefined, undefined, undefined, -1, undefined, title), _M0FP319moonbit_2dcommunity7rabbita4html2ulGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, undefined, -1, undefined, undefined, links)], 2));
+  }
+  function _M0FP212pixeltessera3web12footer__link(href, label) {
+    return _M0FP319moonbit_2dcommunity7rabbita4html2liGRP319moonbit_2dcommunity7rabbita4html4HtmlE(undefined, undefined, undefined, undefined, undefined, -1, undefined, undefined, _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, undefined, undefined, -1, href, undefined, undefined, undefined, undefined, label, -1));
+  }
+  function _M0FP212pixeltessera3web12footer__text(label) {
+    return _M0FP319moonbit_2dcommunity7rabbita4html2liGRP319moonbit_2dcommunity7rabbita4html4HtmlE(undefined, undefined, undefined, undefined, undefined, -1, undefined, undefined, _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, label));
+  }
+  function _M0FP212pixeltessera3web23page__marketing__footer() {
+    return _M0FP319moonbit_2dcommunity7rabbita4html6footerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web23page__marketing__footerN6constrS5065, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web23page__marketing__footerN6constrS5066, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web23page__marketing__footerN6constrS5067, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web23page__marketing__footerN6constrS5068, undefined, -1, undefined, "PixelTessera"), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, undefined, undefined, -1, undefined, "MoonBit × Rabbita 迷你网页示例：纯 MoonBit 状态与视图、类型化交互、离线可运行。")], 2)), _M0FP212pixeltessera3web11footer__col("页面", new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web12footer__link("#stage", "迷你工作台"), _M0FP212pixeltessera3web12footer__link("#details", "细节"), _M0FP212pixeltessera3web12footer__link("#how", "工作流"), _M0FP212pixeltessera3web12footer__link("#faq", "常见问题")], 4)), _M0FP212pixeltessera3web11footer__col("技术", new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web12footer__link("https://github.com/moonbit-community/rabbita", "Rabbita"), _M0FP212pixeltessera3web12footer__link("https://moonbitlang.com/", "MoonBit"), _M0FP212pixeltessera3web12footer__link("../index.html", "PixelTessera 主页"), _M0FP212pixeltessera3web12footer__link("../editor.html", "PixelTessera 编辑器")], 4)), _M0FP212pixeltessera3web11footer__col("许可", new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web12footer__link("../LICENSE", "MIT License"), _M0FP212pixeltessera3web12footer__link("../assets/fonts/OFL.txt", "字体许可 OFL"), _M0FP212pixeltessera3web12footer__text("Copyright (c) 2026 苹果喵喵")], 3))], 4)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web23page__marketing__footerN6constrS5069, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web23page__marketing__footerN6constrS5070, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "MIT License · Copyright (c) 2026 苹果喵喵"), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "由 MoonBit + Rabbita 编译生成 · 单页静态站点")], 2))], 1))], 2));
+  }
+  function _M0FP212pixeltessera3web10page__view(model, emit) {
+    return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web10page__viewN6constrS5071, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web23page__marketing__header(), _M0FP319moonbit_2dcommunity7rabbita4html6main__GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web10page__viewN6constrS5072, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web21page__marketing__hero(), _M0FP212pixeltessera3web11page__stage(model, emit), _M0FP212pixeltessera3web11page__stats(), _M0FP212pixeltessera3web11page__pains(), _M0FP212pixeltessera3web16page__parts__nav(), _M0FP212pixeltessera3web14page__features(), _M0FP212pixeltessera3web13page__details(), _M0FP212pixeltessera3web9page__how(), _M0FP212pixeltessera3web10page__keys(), _M0FP212pixeltessera3web13page__modules(), _M0FP212pixeltessera3web9page__faq(), _M0FP212pixeltessera3web12page__finale()], 12)), _M0FP212pixeltessera3web23page__marketing__footer()], 3));
   }
   function _M0FP212pixeltessera3web15initial__sample() {
     return new _M0TPB5ArrayGiE([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 1, 1, 0, 3, 3, 0, 0, 1, 1, 2, 2, 2, 2, 4, 4, 2, 2, 2, 2], 40);
@@ -8384,68 +9277,6 @@
       }
     }
     return out;
-  }
-  function _M0FP212pixeltessera3web10tile__name(tile) {
-    switch (tile) {
-      case 0: {
-        return "空地 / 橡皮";
-      }
-      case 1: {
-        return "草地";
-      }
-      case 2: {
-        return "泥土";
-      }
-      case 3: {
-        return "石块";
-      }
-      case 4: {
-        return "水面";
-      }
-      default: {
-        return "未知";
-      }
-    }
-  }
-  function _M0FP212pixeltessera3web11count__tile(grid, tile) {
-    let total = 0;
-    const _bind$3 = grid.len;
-    const _bind$4 = grid.buf;
-    let _tmp$2 = 0;
-    while (true) {
-      const _ = _tmp$2;
-      if (_ < _bind$3) {
-        const value = _bind$4[_];
-        if (value === tile) {
-          total = total + 1 | 0;
-        }
-        _tmp$2 = _ + 1 | 0;
-        continue;
-      } else {
-        break;
-      }
-    }
-    return total;
-  }
-  function _M0FP212pixeltessera3web12count__tiles(grid) {
-    let total = 0;
-    const _bind$3 = grid.len;
-    const _bind$4 = grid.buf;
-    let _tmp$2 = 0;
-    while (true) {
-      const _ = _tmp$2;
-      if (_ < _bind$3) {
-        const value = _bind$4[_];
-        if (value !== 0) {
-          total = total + 1 | 0;
-        }
-        _tmp$2 = _ + 1 | 0;
-        continue;
-      } else {
-        break;
-      }
-    }
-    return total;
   }
   function _M0FP212pixeltessera3web4step(model, msg) {
     switch (msg.$tag) {
@@ -8574,193 +9405,8 @@
       }
     }
   }
-  function _M0FP212pixeltessera3web5brand() {
-    return _M0FP319moonbit_2dcommunity7rabbita4html1aGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4499, undefined, -1, "#top", undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4500, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4501, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4502, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4503, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4504, undefined, -1, undefined, "")], 4)), _M0FP319moonbit_2dcommunity7rabbita4html4spanGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4505, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4506, undefined, -1, undefined, "PixelTessera"), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web5brandN6constrS4507, undefined, -1, undefined, "MOONBIT WEB")], 2))], 2), -1);
-  }
-  function _M0FP212pixeltessera3web6header(emit) {
-    const _tmp$2 = _M0FP212pixeltessera3web5brand();
-    const _tmp$3 = _M0FP319moonbit_2dcommunity7rabbita4html3navGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web6headerN6constrS4511, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, undefined, undefined, -1, "#workbench", undefined, undefined, undefined, undefined, "迷你工作台", -1), _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, undefined, undefined, -1, "#how", undefined, undefined, undefined, undefined, "实现说明", -1), _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, undefined, undefined, -1, "https://github.com/moonbit-community/rabbita", _M0FP212pixeltessera3web6headerN6constrS4512, _M0FP212pixeltessera3web6headerN6constrS4513, undefined, undefined, "Rabbita", -1)], 3));
-    const _tmp$4 = _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, _M0FP212pixeltessera3web6headerN6constrS4515, undefined, -1, "../index.html", undefined, undefined, undefined, undefined, "返回 PixelTessera", -1);
-    const _func = emit;
-    return _M0FP319moonbit_2dcommunity7rabbita4html6headerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web6headerN6constrS4508, _M0FP212pixeltessera3web6headerN6constrS4509, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web6headerN6constrS4510, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$2, _tmp$3, _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web6headerN6constrS4514, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$4, _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _M0FP212pixeltessera3web6headerN6constrS4516, undefined, -1, _M0FP212pixeltessera3web6headerN6constrS4517, -1, undefined, undefined, -1, _func(_M0DTP212pixeltessera3web3Msg10LoadSample__), undefined, "重载示例")], 2))], 3))], 1));
-  }
-  function _M0FP212pixeltessera3web4hero(emit) {
-    const _tmp$2 = _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web4heroN6constrS4521, undefined, -1, undefined, "MoonBit Native Web · Rabbita 0.20");
-    const _tmp$3 = _M0FP319moonbit_2dcommunity7rabbita4html2h1GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web4heroN6constrS4522, undefined, -1, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4text("用 MoonBit 编排一张"), _M0FP319moonbit_2dcommunity7rabbita4html2br(undefined, undefined, undefined, undefined, -1, undefined), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web4heroN6constrS4523, undefined, -1, undefined, "像素关卡草稿。")], 3));
-    const _tmp$4 = _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web4heroN6constrS4524, undefined, -1, undefined, "这是一个完全由 MoonBit 编写的网页示例：视图由 Rabbita 的 @html 构造，交互通过类型化 Msg 进入纯函数 update，再由增量渲染更新界面。选择图块、点击格子、撤销或重做，所有状态变化都走同一条可预测的路径。");
-    const _tmp$5 = _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, _M0FP212pixeltessera3web4heroN6constrS4526, undefined, -1, "#workbench", undefined, undefined, undefined, undefined, "开始编辑", -1);
-    const _func = emit;
-    return _M0FP319moonbit_2dcommunity7rabbita4html7sectionGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web4heroN6constrS4520, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$2, _tmp$3, _tmp$4, _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web4heroN6constrS4525, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$5, _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _M0FP212pixeltessera3web4heroN6constrS4527, undefined, -1, _M0FP212pixeltessera3web4heroN6constrS4528, -1, undefined, undefined, -1, _func(_M0DTP212pixeltessera3web3Msg5Clear__), undefined, "清空画布")], 2)), _M0FP319moonbit_2dcommunity7rabbita4html2ulGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web4heroN6constrS4529, undefined, -1, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html2liGsE(undefined, undefined, undefined, undefined, undefined, -1, undefined, undefined, "纯 MoonBit 状态与视图"), _M0FP319moonbit_2dcommunity7rabbita4html2liGsE(undefined, undefined, undefined, undefined, undefined, -1, undefined, undefined, "类型化消息更新"), _M0FP319moonbit_2dcommunity7rabbita4html2liGsE(undefined, undefined, undefined, undefined, undefined, -1, undefined, undefined, "可离线打开的单页应用")], 3))], 5));
-  }
-  function _M0FP212pixeltessera3web14palette__panel(model, emit) {
-    const items = new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([], 0);
-    let _tmp$2 = 0;
-    while (true) {
-      const tile = _tmp$2;
-      if (tile < 5) {
-        const active = tile === model.selected_tile;
-        const _tmp$3 = `palette-item${active ? " active" : ""}`;
-        const _func = emit;
-        const _tmp$4 = _func(new _M0DTP212pixeltessera3web3Msg10SelectTile(tile));
-        const _tmp$5 = _M0MP319moonbit_2dcommunity7rabbita4html5Attrs5build();
-        const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-        const _p$2 = "选择图块：";
-        _string_builder.val = `${_string_builder.val}${_p$2}`;
-        _M0MPB13StringBuilder13write__objectGsE(_string_builder, _M0FP212pixeltessera3web10tile__name(tile));
-        const _tmp$6 = _M0MP319moonbit_2dcommunity7rabbita4html5Attrs11aria__label(_tmp$5, _string_builder.val);
-        const _string_builder$2 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-        const _p$3 = "swatch tile-";
-        _string_builder$2.val = `${_string_builder$2.val}${_p$3}`;
-        _M0MPB13StringBuilder13write__objectGiE(_string_builder$2, tile);
-        const _tmp$7 = _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _string_builder$2.val, undefined, -1, undefined, "");
-        const _tmp$8 = _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web14palette__panelN6constrS4534, undefined, -1, undefined, _M0FP212pixeltessera3web10tile__name(tile));
-        let _tmp$9;
-        if (tile === 0) {
-          _tmp$9 = "ERASE";
-        } else {
-          const _string_builder$3 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-          const _p$4 = "TILE 0";
-          _string_builder$3.val = `${_string_builder$3.val}${_p$4}`;
-          _M0MPB13StringBuilder13write__objectGiE(_string_builder$3, tile);
-          _tmp$9 = _string_builder$3.val;
-        }
-        _M0MPC15array5Array4pushGUsRP419moonbit_2dcommunity7rabbita8internal4vdom5INodeEE(items, _M0FP319moonbit_2dcommunity7rabbita4html6buttonGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _tmp$3, undefined, -1, _M0FP212pixeltessera3web14palette__panelN6constrS4532, -1, undefined, undefined, -1, _tmp$4, _tmp$6, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$7, _M0FP319moonbit_2dcommunity7rabbita4html4spanGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14palette__panelN6constrS4533, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$8, _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web14palette__panelN6constrS4535, undefined, -1, undefined, _tmp$9)], 2)), active ? _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web14palette__panelN6constrS4536, undefined, -1, undefined, "已选") : _M0FP319moonbit_2dcommunity7rabbita4html7nothing], 3)));
-        _tmp$2 = tile + 1 | 0;
-        continue;
-      } else {
-        break;
-      }
-    }
-    return _M0FP319moonbit_2dcommunity7rabbita4html5asideGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14palette__panelN6constrS4537, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14palette__panelN6constrS4538, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web14palette__panelN6constrS4539, undefined, -1, undefined, "Palette"), _M0FP319moonbit_2dcommunity7rabbita4html2h2GsE(undefined, undefined, undefined, undefined, -1, undefined, "图块")], 2)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14palette__panelN6constrS4540, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, items), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web14palette__panelN6constrS4541, undefined, -1, undefined, "点击图块后，再点右侧网格即可放置；选择“空地 / 橡皮”可擦除。")], 3));
-  }
-  function _M0FP212pixeltessera3web11grid__panel(model, emit) {
-    const cells = new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([], 0);
-    let _tmp$2 = 0;
-    while (true) {
-      const row = _tmp$2;
-      if (row < 5) {
-        let _tmp$3 = 0;
-        while (true) {
-          const col = _tmp$3;
-          if (col < 8) {
-            const index = (Math.imul(row, 8) | 0) + col | 0;
-            const _bind$3 = model.grid;
-            if (index < 0 || index >= _bind$3.len) {
-              $panic();
-            }
-            const tile = _bind$3.buf[index];
-            const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-            const _p$2 = "tile-cell tile-";
-            _string_builder.val = `${_string_builder.val}${_p$2}`;
-            _M0MPB13StringBuilder13write__objectGiE(_string_builder, tile);
-            const _tmp$4 = _string_builder.val;
-            const _func = emit;
-            const _tmp$5 = _func(new _M0DTP212pixeltessera3web3Msg5Paint(row, col));
-            const _tmp$6 = _M0MP319moonbit_2dcommunity7rabbita4html5Attrs5build();
-            const _string_builder$2 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-            const _p$3 = "第 ";
-            _string_builder$2.val = `${_string_builder$2.val}${_p$3}`;
-            _M0MPB13StringBuilder13write__objectGiE(_string_builder$2, row + 1 | 0);
-            const _p$4 = " 行第 ";
-            _string_builder$2.val = `${_string_builder$2.val}${_p$4}`;
-            _M0MPB13StringBuilder13write__objectGiE(_string_builder$2, col + 1 | 0);
-            const _p$5 = " 列：";
-            _string_builder$2.val = `${_string_builder$2.val}${_p$5}`;
-            _M0MPB13StringBuilder13write__objectGsE(_string_builder$2, _M0FP212pixeltessera3web10tile__name(tile));
-            _M0MPC15array5Array4pushGUsRP419moonbit_2dcommunity7rabbita8internal4vdom5INodeEE(cells, _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _tmp$4, undefined, -1, _M0FP212pixeltessera3web11grid__panelN6constrS4552, -1, undefined, undefined, -1, _tmp$5, _M0MP319moonbit_2dcommunity7rabbita4html5Attrs11aria__label(_tmp$6, _string_builder$2.val), ""));
-            _tmp$3 = col + 1 | 0;
-            continue;
-          } else {
-            break;
-          }
-        }
-        _tmp$2 = row + 1 | 0;
-        continue;
-      } else {
-        break;
-      }
-    }
-    const _tmp$3 = _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web11grid__panelN6constrS4555, undefined, -1, undefined, "Canvas"), _M0FP319moonbit_2dcommunity7rabbita4html2h2GsE(undefined, undefined, undefined, undefined, -1, undefined, "迷你关卡 8 × 5")], 2));
-    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-    const _p$2 = "当前：";
-    _string_builder.val = `${_string_builder.val}${_p$2}`;
-    _M0MPB13StringBuilder13write__objectGsE(_string_builder, _M0FP212pixeltessera3web10tile__name(model.selected_tile));
-    const _tmp$4 = _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web11grid__panelN6constrS4557, undefined, -1, undefined, _string_builder.val);
-    const _func = emit;
-    return _M0FP319moonbit_2dcommunity7rabbita4html7sectionGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11grid__panelN6constrS4553, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11grid__panelN6constrS4554, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$3, _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11grid__panelN6constrS4556, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$4, _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _M0FP212pixeltessera3web11grid__panelN6constrS4558, undefined, -1, _M0FP212pixeltessera3web11grid__panelN6constrS4559, -1, undefined, undefined, -1, _func(_M0DTP212pixeltessera3web3Msg10ToggleGrid__), undefined, model.show_grid ? "网格：开" : "网格：关")], 2))], 2)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, `tile-grid${model.show_grid ? " show-grid" : ""}`, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, cells), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web11grid__panelN6constrS4560, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web11grid__panelN6constrS4561, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web11grid__panelN6constrS4562, undefined, -1, undefined, "最近操作"), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web11grid__panelN6constrS4563, undefined, -1, undefined, model.last_action)], 3))], 3));
-  }
-  function _M0FP212pixeltessera3web10stat__line(label, value, tile) {
-    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-    const _p$2 = "swatch swatch-sm tile-";
-    _string_builder.val = `${_string_builder.val}${_p$2}`;
-    _M0MPB13StringBuilder13write__objectGiE(_string_builder, tile);
-    return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web10stat__lineN6constrS4579, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _string_builder.val, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web10stat__lineN6constrS4580, undefined, -1, undefined, label), _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web10stat__lineN6constrS4581, undefined, -1, undefined, value)], 3));
-  }
-  function _M0FP212pixeltessera3web16inspector__panel(model, emit) {
-    const _tmp$2 = _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4587, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4588, undefined, -1, undefined, "Inspector"), _M0FP319moonbit_2dcommunity7rabbita4html2h2GsE(undefined, undefined, undefined, undefined, -1, undefined, "当前状态")], 2));
-    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-    const _p$2 = "swatch swatch-lg tile-";
-    _string_builder.val = `${_string_builder.val}${_p$2}`;
-    _M0MPB13StringBuilder13write__objectGiE(_string_builder, model.selected_tile);
-    const _tmp$3 = _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4589, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _string_builder.val, undefined, -1, undefined, ""), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4590, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4591, undefined, -1, undefined, "当前图块"), _M0FP319moonbit_2dcommunity7rabbita4html6strongGsE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4592, undefined, -1, undefined, _M0FP212pixeltessera3web10tile__name(model.selected_tile))], 2))], 2));
-    const _tmp$4 = _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4595, undefined, -1, undefined, "已绘制");
-    const _string_builder$2 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-    _M0MPB13StringBuilder13write__objectGiE(_string_builder$2, _M0FP212pixeltessera3web12count__tiles(model.grid));
-    const _p$3 = " / ";
-    _string_builder$2.val = `${_string_builder$2.val}${_p$3}`;
-    _M0MPB13StringBuilder13write__objectGiE(_string_builder$2, 40);
-    const _tmp$5 = _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4594, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$4, _M0FP319moonbit_2dcommunity7rabbita4html6strongGsE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4596, undefined, -1, undefined, _string_builder$2.val)], 2));
-    const _tmp$6 = _M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4598, undefined, -1, undefined, "可撤销");
-    const _string_builder$3 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-    _M0MPB13StringBuilder13write__objectGiE(_string_builder$3, model.undo_stack.len);
-    const _p$4 = " 步";
-    _string_builder$3.val = `${_string_builder$3.val}${_p$4}`;
-    const _tmp$7 = _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4593, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$5, _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4597, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$6, _M0FP319moonbit_2dcommunity7rabbita4html6strongGsE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4599, undefined, -1, undefined, _string_builder$3.val)], 2))], 2));
-    const _string_builder$4 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-    _M0MPB13StringBuilder13write__objectGiE(_string_builder$4, _M0FP212pixeltessera3web11count__tile(model.grid, 1));
-    const _p$5 = " 格";
-    _string_builder$4.val = `${_string_builder$4.val}${_p$5}`;
-    const _tmp$8 = _M0FP212pixeltessera3web10stat__line("草地", _string_builder$4.val, 1);
-    const _string_builder$5 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-    _M0MPB13StringBuilder13write__objectGiE(_string_builder$5, _M0FP212pixeltessera3web11count__tile(model.grid, 2));
-    const _p$6 = " 格";
-    _string_builder$5.val = `${_string_builder$5.val}${_p$6}`;
-    const _tmp$9 = _M0FP212pixeltessera3web10stat__line("泥土", _string_builder$5.val, 2);
-    const _string_builder$6 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-    _M0MPB13StringBuilder13write__objectGiE(_string_builder$6, _M0FP212pixeltessera3web11count__tile(model.grid, 3));
-    const _p$7 = " 格";
-    _string_builder$6.val = `${_string_builder$6.val}${_p$7}`;
-    const _tmp$10 = _M0FP212pixeltessera3web10stat__line("石块", _string_builder$6.val, 3);
-    const _string_builder$7 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-    _M0MPB13StringBuilder13write__objectGiE(_string_builder$7, _M0FP212pixeltessera3web11count__tile(model.grid, 4));
-    const _p$8 = " 格";
-    _string_builder$7.val = `${_string_builder$7.val}${_p$8}`;
-    const _tmp$11 = _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4600, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$8, _tmp$9, _tmp$10, _M0FP212pixeltessera3web10stat__line("水面", _string_builder$7.val, 4)], 4));
-    const _tmp$12 = model.undo_stack.len === 0;
-    const _func = emit;
-    const _tmp$13 = _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4602, undefined, -1, _M0FP212pixeltessera3web16inspector__panelN6constrS4603, _tmp$12, undefined, undefined, -1, _func(_M0DTP212pixeltessera3web3Msg4Undo__), undefined, "撤销");
-    const _tmp$14 = model.redo_stack.len === 0;
-    const _func$2 = emit;
-    const _tmp$15 = _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4604, undefined, -1, _M0FP212pixeltessera3web16inspector__panelN6constrS4605, _tmp$14, undefined, undefined, -1, _func$2(_M0DTP212pixeltessera3web3Msg4Redo__), undefined, "重做");
-    const _func$3 = emit;
-    const _tmp$16 = _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4606, undefined, -1, _M0FP212pixeltessera3web16inspector__panelN6constrS4607, -1, undefined, undefined, -1, _func$3(_M0DTP212pixeltessera3web3Msg5Clear__), undefined, "清空画布");
-    const _func$4 = emit;
-    return _M0FP319moonbit_2dcommunity7rabbita4html5asideGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4586, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$2, _tmp$3, _tmp$7, _tmp$11, _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4601, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_tmp$13, _tmp$15, _tmp$16, _M0FP319moonbit_2dcommunity7rabbita4html6buttonGsE(undefined, undefined, _M0FP212pixeltessera3web16inspector__panelN6constrS4608, undefined, -1, _M0FP212pixeltessera3web16inspector__panelN6constrS4609, -1, undefined, undefined, -1, _func$4(_M0DTP212pixeltessera3web3Msg10LoadSample__), undefined, "载入示例")], 4))], 5));
-  }
-  function _M0FP212pixeltessera3web9workbench(model, emit) {
-    return _M0FP319moonbit_2dcommunity7rabbita4html7sectionGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web9workbenchN6constrS4623, _M0FP212pixeltessera3web9workbenchN6constrS4624, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web9workbenchN6constrS4625, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, undefined, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web9workbenchN6constrS4626, undefined, -1, undefined, "Interactive Draft"), _M0FP319moonbit_2dcommunity7rabbita4html2h2GsE(undefined, undefined, _M0FP212pixeltessera3web9workbenchN6constrS4627, undefined, -1, undefined, "一个小画布，完整走通状态流。")], 2)), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web9workbenchN6constrS4628, undefined, -1, undefined, "选择图块 → 点击格子绘制 → 撤销 / 重做 / 清空 / 载入示例。所有按钮都由 Rabbita 的 emit(Msg) 驱动。")], 2)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web9workbenchN6constrS4629, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web14palette__panel(model, emit), _M0FP212pixeltessera3web11grid__panel(model, emit), _M0FP212pixeltessera3web16inspector__panel(model, emit)], 3))], 2));
-  }
-  function _M0FP212pixeltessera3web10note__card(kicker, title, body) {
-    return _M0FP319moonbit_2dcommunity7rabbita4html7articleGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web10note__cardN6constrS4632, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web10note__cardN6constrS4633, undefined, -1, undefined, kicker), _M0FP319moonbit_2dcommunity7rabbita4html2h3GsE(undefined, undefined, undefined, undefined, -1, undefined, title), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, undefined, undefined, -1, undefined, body)], 3));
-  }
-  function _M0FP212pixeltessera3web14notes__section() {
-    return _M0FP319moonbit_2dcommunity7rabbita4html7sectionGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, _M0FP212pixeltessera3web14notes__sectionN6constrS4637, _M0FP212pixeltessera3web14notes__sectionN6constrS4638, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14notes__sectionN6constrS4639, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, _M0FP212pixeltessera3web14notes__sectionN6constrS4640, undefined, -1, undefined, "How it works"), _M0FP319moonbit_2dcommunity7rabbita4html2h2GsE(undefined, undefined, _M0FP212pixeltessera3web14notes__sectionN6constrS4641, undefined, -1, undefined, "三件小事，说明它是怎么跑起来的。")], 2)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web14notes__sectionN6constrS4642, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web10note__card("01 · 库", "moonbit-community/rabbita", "Rabbita 是 MoonBit 的声明式函数式 Web UI 框架，受 Elm 与 Bonsai 启发；本页用 @html 构建视图，用 create_pure_state 管理组件状态。"), _M0FP212pixeltessera3web10note__card("02 · 状态", "Model → Msg → update", "模型是带派生的 Eq 数据结构；每次按钮点击发出一个 Msg，纯函数 step 计算下一个 Model，框架负责增量更新 DOM。"), _M0FP212pixeltessera3web10note__card("03 · 运行", "MoonBit → JavaScript", "源码编译为一个 IIFE 脚本，index.html 直接加载 app.js，不需要 Node 或前端构建工具即可打开。")], 3))], 2));
-  }
-  function _M0FP212pixeltessera3web6footer() {
-    return _M0FP319moonbit_2dcommunity7rabbita4html6footerGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web6footerN6constrS4643, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web6footerN6constrS4644, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web6footerN6constrS4645, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, _M0FP212pixeltessera3web6footerN6constrS4646, undefined, -1, undefined, "PixelTessera"), _M0FP319moonbit_2dcommunity7rabbita4html1pGsE(undefined, undefined, undefined, undefined, -1, undefined, "MoonBit × Rabbita 迷你网页示例：纯 MoonBit 视图与状态、类型化交互、离线可运行。")], 2)), _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web6footerN6constrS4647, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP319moonbit_2dcommunity7rabbita4html4spanGsE(undefined, undefined, undefined, undefined, -1, undefined, "MIT License · Copyright (c) 2026 苹果喵喵"), _M0FP319moonbit_2dcommunity7rabbita4html1aGsE(undefined, undefined, undefined, undefined, -1, "https://github.com/PingGuoMiaoMiao/PixelTessera", _M0FP212pixeltessera3web6footerN6constrS4648, _M0FP212pixeltessera3web6footerN6constrS4649, undefined, undefined, "GitHub", -1)], 2))], 2))], 1));
-  }
   function _M0FP212pixeltessera3web4view(model, emit) {
-    return _M0FP319moonbit_2dcommunity7rabbita4html3divGRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web4viewN6constrS4650, undefined, -1, undefined, undefined, undefined, undefined, undefined, undefined, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web6header(emit), _M0FP319moonbit_2dcommunity7rabbita4html6main__GRPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlEE(undefined, undefined, _M0FP212pixeltessera3web4viewN6constrS4651, undefined, -1, undefined, new _M0TPB5ArrayGRP319moonbit_2dcommunity7rabbita4html4HtmlE([_M0FP212pixeltessera3web4hero(emit), _M0FP212pixeltessera3web9workbench(model, emit), _M0FP212pixeltessera3web14notes__section()], 3)), _M0FP212pixeltessera3web6footer()], 3));
+    return _M0FP212pixeltessera3web10page__view(model, emit);
   }
   (() => {
     _M0MP219moonbit_2dcommunity7rabbita3App5mount(_M0FP219moonbit_2dcommunity7rabbita3new(() => {
