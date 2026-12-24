@@ -3,4 +3,5 @@
 
 # Local build / dependency directories
 _build/
+.mooncakes/
 node_modules/
