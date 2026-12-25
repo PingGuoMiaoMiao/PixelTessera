@@ -150,6 +150,62 @@
         "TTTTTTTT",
         "tttttttt"
       ]
+    },
+    9: {
+      name: "砖墙",
+      solid: true,
+      rows: [
+        "tttttttt",
+        "tttTtttt",
+        "tttTtttt",
+        "TTTTTTTT",
+        "tttttttt",
+        "tttttTtt",
+        "tttttTtt",
+        "TTTTTTTT"
+      ]
+    },
+    10: {
+      name: "苔石",
+      solid: true,
+      rows: [
+        "SSSSSSSS",
+        "SgsssSsS",
+        "SggssssS",
+        "SSSSSSSS",
+        "SssSSsgS",
+        "SssSSggS",
+        "SSSSSSSS",
+        "SsssSssS"
+      ]
+    },
+    11: {
+      name: "深水",
+      solid: false,
+      rows: [
+        "bbbbbbbb",
+        "bBbbbbBb",
+        "bbbbBbbb",
+        "Bbbbbbbb",
+        "bbBbbbbb",
+        "bbbbbbBb",
+        "bBbbbbbb",
+        "bbbbbbbb"
+      ]
+    },
+    12: {
+      name: "蘑菇",
+      solid: false,
+      rows: [
+        "........",
+        "...rr...",
+        "..rrrr..",
+        "...rr...",
+        "..mmmm..",
+        "...mm...",
+        "...mm...",
+        "........"
+      ]
     }
   };
 
@@ -159,7 +215,10 @@
     chest: { o: "#3c2b20", y: "#f0bd4a", Y: "#b67c2c", t: "#9a633c", T: "#6e4428", c: "#fff3c4" },
     sign: { o: "#3c2b20", t: "#b77f4c", T: "#85572f", y: "#f1d59a", Y: "#c8a05e" },
     flag: { o: "#3c2b20", r: "#e05b50", R: "#a63836", y: "#f4c54e", t: "#b77f4c", m: "#fffcf5" },
-    orb: { o: "#3c2b20", p: "#a37dd6", P: "#6b4d9a", m: "#fffcf5", y: "#ffd45a" }
+    orb: { o: "#3c2b20", p: "#a37dd6", P: "#6b4d9a", m: "#fffcf5", y: "#ffd45a" },
+    bat: { o: "#3c2b20", p: "#8b6cc9", P: "#5c438a", m: "#fffcf5", y: "#ffd45a" },
+    crystal: { o: "#3c2b20", p: "#a37dd6", P: "#6b4d9a", m: "#fffcf5", b: "#62c3cf", y: "#ffd45a" },
+    lantern: { o: "#3c2b20", t: "#b77f4c", T: "#85572f", y: "#f4c54e", Y: "#cf9a2c", F: "#ffd45a", m: "#fffcf5" }
   };
 
   const SPRITES = {
@@ -318,6 +377,78 @@
         "...oppo...",
         "....oo...."
       ]
+    ],
+    bat: [
+      [
+        "..o....o..",
+        ".opo..opo.",
+        ".oppooppo.",
+        "ooppppppoo",
+        "oppmppmppo",
+        "oppppppppo",
+        ".oPPPPPPo.",
+        "..o....o.."
+      ],
+      [
+        ".oo....oo.",
+        "oppo..oppo",
+        ".oppooppo.",
+        "ooppppppoo",
+        "oppmppmppo",
+        "oppppppppo",
+        ".oPPPPPPo.",
+        "..o....o.."
+      ]
+    ],
+    crystal: [
+      [
+        "....oo....",
+        "...oppo...",
+        "..opmppo..",
+        "..oppppo..",
+        ".opmppppo.",
+        ".oppmpppo.",
+        "opmppppppo",
+        "opppmppppo",
+        ".oppppppo.",
+        "..oPPPPo..",
+        "...oPPo...",
+        "...oooo..."
+      ],
+      [
+        "....oo....",
+        "...ompo...",
+        "..opmppo..",
+        "..oppppo..",
+        ".opmppppo.",
+        ".oppymppo.",
+        "opmppppppo",
+        "opppmppppo",
+        ".oppppppo.",
+        "..oPPPPo..",
+        "...oPPo...",
+        "...oooo..."
+      ]
+    ],
+    lantern: [
+      [
+        "..oooooo..",
+        ".oTTTTTTo.",
+        "..oTTTTo..",
+        ".oyyyyyyo.",
+        "oyFyyyyFyo",
+        "oyyymmyyyo",
+        "oyFyyyyFyo",
+        ".oyyyyyyo.",
+        "..oTTTTo..",
+        "...oTTTo..",
+        "....oTo...",
+        "....oTo...",
+        "....oTo...",
+        "...oTTTo..",
+        "..oTTTTTo.",
+        ".oTTTTTTo."
+      ]
     ]
   };
 
@@ -327,7 +458,10 @@
     chest: { label: "宝箱", kind: "chest", w: 14, h: 12, color: "#b67c2c", clip: null },
     sign: { label: "路牌", kind: "sign", w: 12, h: 12, color: "#85572f", clip: null },
     flag: { label: "检查点", kind: "flag", w: 14, h: 16, color: "#e05b50", clip: null },
-    orb: { label: "能量球", kind: "orb", w: 12, h: 12, color: "#a37dd6", clip: "clip-orb" }
+    orb: { label: "能量球", kind: "orb", w: 12, h: 12, color: "#a37dd6", clip: "clip-orb" },
+    bat: { label: "夜行蝠", kind: "bat", w: 12, h: 10, color: "#8b6cc9", clip: "clip-bat" },
+    crystal: { label: "晶簇", kind: "crystal", w: 12, h: 14, color: "#6b4d9a", clip: "clip-crystal" },
+    lantern: { label: "提灯", kind: "lantern", w: 12, h: 16, color: "#f4c54e", clip: null }
   };
 
   function drawPattern(ctx, rows, palette, x, y, pixel) {
@@ -377,9 +511,12 @@
     return { w: frames[0][0].length * px, h: frames[0].length * px };
   }
 
+  const TILE_IDS = Object.keys(TILES).map(Number).filter(function (n) { return n > 0; }).sort(function (a, b) { return a - b; });
+
   window.PixelTesseraArt = {
     PALETTE: BASE_PALETTE,
     TILES: TILES,
+    TILE_IDS: TILE_IDS,
     SPRITES: SPRITES,
     PREFABS: PREFABS,
     drawPattern: drawPattern,
@@ -387,6 +524,7 @@
     drawSprite: drawSprite,
     spriteSize: spriteSize,
     solidTile: function (id) { return !!(TILES[id] && TILES[id].solid); },
+    isWaterTile: function (id) { return id === 4 || id === 11; },
     tileName: function (id) { return (TILES[id] && TILES[id].name) || "空"; }
   };
 })();

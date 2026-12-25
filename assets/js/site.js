@@ -21,11 +21,11 @@
     [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
     [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
     [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-    [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-    [0,0,0,0,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0],
-    [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-    [1,1,1,1,1,4,4,4,1,1,1,1,1,1,1,4,4,1,1,1],
-    [2,2,2,2,2,4,4,4,2,2,2,2,2,2,2,4,4,2,2,2]
+    [9,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,9],
+    [9,10,0,0,0,3,10,3,0,0,0,0,0,0,0,0,0,0,10,9],
+    [10,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,10],
+    [1,1,1,1,1,4,4,4,1,10,10,1,1,1,1,4,4,1,1,1],
+    [2,2,2,2,2,11,11,11,2,2,2,2,2,2,2,11,11,2,2,2]
   ];
   const DECOR = [
     [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
@@ -36,7 +36,7 @@
     [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
     [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
     [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-    [0,7,6,0,0,0,0,6,0,6,0,0,7,6,0,0,0,7,6,0],
+    [0,7,12,0,0,0,0,6,0,12,0,0,7,6,12,0,0,7,6,0],
     [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
     [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
   ];
@@ -46,7 +46,13 @@
     { kind: "slime", col: 8.3, row: 8.45, collision: { x: 8.3 * TILE + 4, y: 8.45 * TILE + 8, w: 24, h: 20 } },
     { kind: "chest", col: 12.1, row: 8.3, collision: { x: 12.1 * TILE + 4, y: 8.3 * TILE + 8, w: 24, h: 22 } },
     { kind: "sign", col: 18.1, row: 8.25, collision: null },
-    { kind: "flag", col: 14.1, row: 8.15, collision: { x: 14.1 * TILE + 5, y: 8.15 * TILE + 2, w: 22, h: 28, trigger: true } }
+    { kind: "flag", col: 14.1, row: 8.15, collision: { x: 14.1 * TILE + 5, y: 8.15 * TILE + 2, w: 22, h: 28, trigger: true } },
+    { kind: "bat", col: 5.2, row: 4.6, collision: null },
+    { kind: "bat", col: 15.7, row: 3.9, collision: null },
+    { kind: "crystal", col: 4.85, row: 6.05, collision: null },
+    { kind: "crystal", col: 10.7, row: 8, collision: null },
+    { kind: "lantern", col: 3.6, row: 8, collision: null },
+    { kind: "lantern", col: 17.2, row: 8, collision: null }
   ];
 
   function setupCanvas(canvas) {
@@ -64,6 +70,23 @@
         ctx.fillRect(x, y, 1, 1);
       }
     }
+  }
+
+  function drawCloud(ctx, x, y, scale) {
+    ctx.fillStyle = "#f4ecdc";
+    ctx.fillRect(x, y + 6 * scale, 26 * scale, 8 * scale);
+    ctx.fillRect(x + 4 * scale, y + 2 * scale, 16 * scale, 8 * scale);
+    ctx.fillRect(x + 10 * scale, y, 8 * scale, 6 * scale);
+    ctx.fillStyle = "#fffcf5";
+    ctx.fillRect(x + 6 * scale, y + 4 * scale, 12 * scale, 4 * scale);
+    ctx.fillRect(x + 16 * scale, y + 8 * scale, 6 * scale, 3 * scale);
+  }
+
+  function drawSky(ctx) {
+    drawCloud(ctx, 90, 54, 2);
+    drawCloud(ctx, 386, 42, 2);
+    drawCloud(ctx, 268, 102, 1);
+    drawCloud(ctx, 528, 112, 1);
   }
 
   function drawGround(ctx) {
@@ -89,12 +112,13 @@
     };
   }
 
-  function drawEntities(ctx, frame) {
+  function drawEntities(ctx, frame, skipHero) {
     // Draw in back-to-front order.
     for (const e of ENTITIES) {
       if (e.kind === "hero") continue;
       const p = entityPos(e);
-      const f = e.kind === "slime" ? (frame % 2) : 0;
+      const frames = Art.SPRITES[e.kind] ? Art.SPRITES[e.kind].length : 1;
+      const f = frames > 1 ? (frame % frames) : 0;
       ctx.save();
       ctx.globalAlpha = 0.16;
       ctx.fillStyle = "#2e2319";
@@ -104,6 +128,7 @@
       ctx.restore();
       Art.drawSprite(ctx, e.kind, p.x, p.y, f, 2);
     }
+    if (skipHero) return;
     const hero = ENTITIES[0];
     const hp = entityPos(hero);
     ctx.save();
@@ -177,8 +202,9 @@
     canvas.height = ROWS * TILE;
     const ctx = setupCanvas(canvas);
     drawPaper(ctx, canvas.width, canvas.height);
+    drawSky(ctx);
     drawGround(ctx);
-    drawEntities(ctx, frame);
+    drawEntities(ctx, frame, true);
     // Moving preview hero with a tiny hop loop
     const hop = Math.abs(Math.sin(frame * 0.8)) * 8;
     const x = 5 * TILE + 8;
@@ -192,14 +218,16 @@
     ctx.restore();
     Art.drawSprite(ctx, "hero", x, y, frame % 4, 2);
     // Trigger ping
-    const flag = ENTITIES[4];
-    const fp = entityPos(flag);
-    ctx.save();
-    ctx.strokeStyle = "rgba(47, 125, 92, 0.75)";
-    ctx.lineWidth = 2;
-    ctx.setLineDash([4, 3]);
-    ctx.strokeRect(fp.x - 7, fp.y - 3, 34, 27);
-    ctx.restore();
+    const flag = ENTITIES.find(function (e) { return e.kind === "flag"; });
+    if (flag) {
+      const fp = entityPos(flag);
+      ctx.save();
+      ctx.strokeStyle = "rgba(47, 125, 92, 0.75)";
+      ctx.lineWidth = 2;
+      ctx.setLineDash([4, 3]);
+      ctx.strokeRect(fp.x - 7, fp.y - 3, 34, 27);
+      ctx.restore();
+    }
   }
 
   function drawCollisionVisual(canvas) {
@@ -240,11 +268,16 @@
     // Labels drawn with tiny pixel-ish font if available
     ctx.save();
     ctx.font = "10px ui-monospace, Consolas, monospace";
-    ctx.fillStyle = "#6f4a26";
-    const box = ENTITIES[4].collision;
-    ctx.fillText("trigger", box.x, box.y - 5);
-    ctx.fillStyle = "#b84f40";
-    ctx.fillText("collider", ENTITIES[1].collision.x, ENTITIES[1].collision.y - 5);
+    const flagEntity = ENTITIES.find(function (e) { return e.kind === "flag"; });
+    const slimeEntity = ENTITIES.find(function (e) { return e.kind === "slime"; });
+    if (flagEntity && flagEntity.collision) {
+      ctx.fillStyle = "#6f4a26";
+      ctx.fillText("trigger", flagEntity.collision.x, flagEntity.collision.y - 5);
+    }
+    if (slimeEntity && slimeEntity.collision) {
+      ctx.fillStyle = "#b84f40";
+      ctx.fillText("collider", slimeEntity.collision.x, slimeEntity.collision.y - 5);
+    }
     ctx.restore();
   }
 

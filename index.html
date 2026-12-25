@@ -10,7 +10,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <meta name="description" content="PixelTessera 是一个引擎无关的 2D 关卡与像素动画编辑器：在浏览器里编辑瓦片、实体、碰撞与帧动画，导入 Tiled / Aseprite JSON，导出中性 JSON 与 MoonBit 数据模块，并直接试玩预览。">
+  <meta name="description" content="PixelTessera 是一个在浏览器里运行的 2D 关卡与像素动画编辑器：画瓦片、放角色、调碰撞与帧动画，按 P 直接试玩；支持 Tiled / Aseprite JSON 导入，导出中性 JSON、MoonBit 数据模块与 Tiled JSON。">
   <title>PixelTessera — 2D 关卡与像素动画编辑器</title>
   <link rel="stylesheet" href="assets/css/site.css">
   <script>
@@ -60,15 +60,15 @@
     <section class="wrap hero" aria-labelledby="hero-title">
       <p class="crumbs"><a href="#features">功能</a><span class="sep">/</span><span>关卡与像素动画</span></p>
       <h1 class="display" id="hero-title">2D 关卡与像素动画，<br><mark class="pixel-mark">编辑完就能预览</mark>。</h1>
-      <p class="lead">把瓦片层、实体、碰撞与帧动画放进同一个项目。导入 Tiled 与 Aseprite JSON，导出中性 JSON 和 MoonBit 数据模块，在浏览器里直接试玩，不必先打开游戏引擎。</p>
+      <p class="lead">在浏览器里画瓦片、放角色、调碰撞与帧动画，按 P 直接试玩。项目只保存在本地；支持 Tiled / Aseprite JSON 导入，也能导出中性 JSON 与 MoonBit 数据模块。</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="editor.html"><svg aria-hidden="true"><use href="#i-arrow"/></svg>打开编辑器</a>
         <a class="btn" href="docs/DEVELOPMENT_PLAN.md">查看开发计划</a>
       </div>
       <ul class="hero-checks" aria-label="项目特点">
-        <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>浏览器优先，可离线运行</li>
-        <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>无头文档模型，原生可测</li>
-        <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>MIT 开源</li>
+        <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>打开即用，无需安装</li>
+        <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>本地运行，可离线使用</li>
+        <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>MIT 开源，源码可审阅</li>
       </ul>
     </section>
 
@@ -82,7 +82,7 @@
           </div>
           <iframe src="editor.html?embed=1" title="PixelTessera 编辑器实时演示" loading="lazy"></iframe>
           <div class="window-foot">
-            <span>真实可交互：画笔、图层、实体拖拽、动画与试玩都可用。</span>
+            <span>真实可交互：画瓦片、摆角色、拖图层、切动画、按 P 试玩。</span>
             <a href="editor.html">进入完整编辑器 <svg width="12" height="12" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
         </div>
@@ -92,20 +92,20 @@
     <section class="wrap stats-wrap" aria-label="项目范围">
       <dl class="stats">
         <div class="stat">
-          <dt class="stat-label">类编辑对象：瓦片、实体、碰撞、动画</dt>
+          <dt class="stat-label">种原创图块：草地、砖墙、深水…</dt>
+          <dd class="stat-n">12</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat-label">种像素预制体：角色、怪物、宝箱…</dt>
+          <dd class="stat-n">9</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat-label">段示例动画：行走、苔团怪…</dt>
+          <dd class="stat-n">5</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat-label">种导出格式：项目、中性 JSON、MoonBit、Tiled</dt>
           <dd class="stat-n">4</dd>
-        </div>
-        <div class="stat">
-          <dt class="stat-label">种开放格式：Tiled JSON / Aseprite JSON</dt>
-          <dd class="stat-n">2</dd>
-        </div>
-        <div class="stat">
-          <dt class="stat-label">种导出目标：项目、中性 JSON、MoonBit</dt>
-          <dd class="stat-n">3</dd>
-        </div>
-        <div class="stat">
-          <dt class="stat-label">套无头核心：命令栈 + 黄金测试</dt>
-          <dd class="stat-n">1</dd>
         </div>
       </dl>
     </section>
@@ -125,20 +125,20 @@
           </thead>
           <tbody>
             <tr>
-              <td class="pain">地图在 Tiled 里画、动画在别处做、碰撞再手写一遍，数据来回拷贝。</td>
-              <td class="fix"><div class="fix-inner"><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg><span>瓦片层、实体层、碰撞体、触发器与帧动画都在同一个带 schema 版本的项目文件里。</span></div></td>
+              <td class="pain">地图、动画和碰撞分散在几个工具里，数据来回拷贝。</td>
+              <td class="fix"><div class="fix-inner"><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg><span>瓦片、实体、碰撞与帧动画都在同一个带 schema 版本的项目里，改完直接试玩。</span></div></td>
             </tr>
             <tr>
-              <td class="pain">导入开放格式后，不认识的字段悄悄消失，排查靠猜。</td>
-              <td class="fix"><div class="fix-inner"><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg><span>只支持固定子集，不支持的 Tiled / Aseprite 字段会列成丢失报告，不静默丢弃。</span></div></td>
+              <td class="pain">导入开放格式后，不认识的字段悄悄消失。</td>
+              <td class="fix"><div class="fix-inner"><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg><span>不支持的 Tiled / Aseprite 字段会列进丢失报告，不静默丢弃。</span></div></td>
             </tr>
             <tr>
-              <td class="pain">想确认平台够不够得着，只能先导出、接引擎、写控制器。</td>
-              <td class="fix"><div class="fix-inner"><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg><span>内置浏览器试玩：直接读取关卡碰撞，走、跳、碰墙、触发检查点，立刻知道手感。</span></div></td>
+              <td class="pain">想确认跳跃手感，得先导出、接引擎、写控制器。</td>
+              <td class="fix"><div class="fix-inner"><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg><span>浏览器里直接试玩：走、跳、碰墙、落水、触发检查点，马上验证手感。</span></div></td>
             </tr>
             <tr>
-              <td class="pain">编辑器和引擎绑死，换运行时就要重做工具，导出逻辑散落各处。</td>
-              <td class="fix"><div class="fix-inner"><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg><span>无头 <code>model</code> + 命令/撤销栈；导出器独立成层，同一模型输出中性 JSON 与 MoonBit 数据模块。</span></div></td>
+              <td class="pain">编辑器和引擎绑死，换个运行时就得重做工具。</td>
+              <td class="fix"><div class="fix-inner"><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg><span>模型与界面分离，同一份数据可导出中性 JSON、MoonBit 数据模块或 Tiled JSON。</span></div></td>
             </tr>
           </tbody>
         </table>
@@ -160,11 +160,11 @@
         <div class="feature-copy reveal">
           <span class="part-label">01 / 文档模型</span>
           <h3>把瓦片、实体与动画<br>放进<mark class="pixel-mark">同一个场景</mark>。</h3>
-          <p>项目以带 schema 版本的数据描述场景、图层、实体、碰撞体、触发器、动画片段与资源表。图层有顺序、可见性和锁定状态；每次编辑都是一条可撤销的命令，核心模型不依赖 DOM，可在 native 上跑黄金测试。</p>
+          <p>一个带 schema 版本的项目文件，装下场景、图层、实体、碰撞体、触发器、动画片段与资源表。每次编辑都能撤销；核心模型不依赖浏览器，换运行时也不用重做工具。</p>
           <ul class="mini-checks">
-            <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>瓦片层：网格尺寸、图块尺寸、图集引用、绘制/擦除/填充/矩形选择</li>
-            <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>实体层：预制体、位置/旋转/缩放、自定义属性与组件</li>
-            <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>保存失败不破坏原文件，资源缺失与超限明确报错</li>
+            <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>瓦片层：绘制、擦除、填充与矩形选择，支持图层显隐、锁定和排序</li>
+            <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>实体层：预制体、位置、尺寸、旋转、缩放、属性与组件编辑</li>
+            <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>资源缺失、尺寸超限与导入差异都会给出明确提示</li>
           </ul>
           <a class="more-link" href="editor.html">在编辑器里试试 <svg width="12" height="12" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <span class="pixel-tip">无头文档模型 · 命令/撤销栈 · schema_version</span>
@@ -182,7 +182,7 @@
         <div class="feature-copy reveal">
           <span class="part-label">02 / 试玩预览</span>
           <h3>刚画好的关卡，<br><mark class="pixel-mark">马上试一把</mark>。</h3>
-          <p>点击试玩，角色直接空降到场景里。方向键移动、空格跳跃，碰撞直接读取你刚画的瓦片和实体碰撞体；走过触发器会给出调试提示，不必导出、也不必写一行控制器代码。</p>
+          <p>按 P 进入试玩，角色直接落到场景里。方向键或 A/D 移动、空格跳跃，碰撞读取你刚画好的瓦片和实体；落水会回到出生点，走过触发器会显示提示，不用先接引擎。</p>
           <a class="more-link" href="editor.html">打开试玩预览 <svg width="12" height="12" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <span class="pixel-tip">编辑 / 试玩一键切换 · P 快捷键</span>
         </div>
@@ -192,10 +192,10 @@
         <div class="feature-copy reveal">
           <span class="part-label">03 / 碰撞与触发器</span>
           <h3>碰撞来自你的关卡，<br><mark class="pixel-mark">精确到矩形</mark>。</h3>
-          <p>V1 以矩形碰撞为起点：实体可以挂载 <code>Collider</code> 与 <code>Trigger</code> 组件，编辑器直接画出碰撞轮廓，导出时保留。水面试玩会重置角色，触发器会显示当前进入的区域；多边形的扩展边界留在数据模型里。</p>
+          <p>给实体勾选 <code>Collider</code> 或 <code>Trigger</code>，碰撞框会直接画在画布上，并在试玩和导出时生效。V1 先把矩形碰撞做扎实，圆形与多边形留在数据模型的扩展边界里。</p>
           <ul class="mini-checks">
-            <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>碰撞体、触发器可视化叠加层，可随时开关</li>
-            <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>实体位置、尺寸与碰撞数据同一份，导出不丢失</li>
+            <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>碰撞体与触发器叠加层，可随时开关</li>
+            <li><svg class="check-icon" aria-hidden="true"><use href="#i-check"/></svg>实体位置、尺寸和碰撞数据共用同一份，导出不丢失</li>
           </ul>
           <span class="pixel-tip">矩形/圆/多边形可扩展，V1 先冻结矩形</span>
         </div>
@@ -224,7 +224,7 @@
         <div class="feature-copy reveal">
           <span class="part-label">04 / 像素动画</span>
           <h3>帧序列与锚点，<br><mark class="pixel-mark">一处编排</mark>。</h3>
-          <p>在底部时间轴里增删帧、调整每帧时长、选择循环/单次/往复模式，设定锚点与事件标记。可以直接导入 Aseprite 导出的 JSON 帧序列；不支持的切片、图层信息会列入导入报告，而不是悄悄消失。</p>
+          <p>在底部时间轴增删帧、调整每帧时长，设置循环、单次或往复，标记锚点与事件。可以直接导入 Aseprite JSON 帧序列；切片、图层等不支持的字段会列进导入报告。</p>
           <a class="more-link" href="editor.html">编排动画片段 <svg width="12" height="12" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <span class="pixel-tip">循环 / 单次 / 往复 · 事件标记 · 锚点</span>
         </div>
@@ -234,7 +234,7 @@
         <div class="feature-copy reveal">
           <span class="part-label">05 / 导出</span>
           <h3>从项目模型，<br>直达<mark class="pixel-mark">中性 JSON 与 MoonBit</mark>。</h3>
-          <p>导出中性 JSON 场景文件、带类型的 MoonBit 数据模块，或导出为 Tiled JSON 继续在熟悉的工具里使用。导出器的 <code>import_scene</code> / <code>export_scene</code> 接口保持独立，为 Selene / Kagura 适配器保留清晰边界。每一步输出都有样例黄金测试兜底。</p>
+          <p>同一份关卡数据，可以导出为 PixelTessera 项目、中性 JSON、MoonBit 数据模块或 Tiled JSON。导出器独立成层，后续要接 Selene / Kagura 等运行时，只需增加适配器。</p>
           <div class="tool-grid" style="margin-top:6px;width:100%;grid-template-columns:repeat(2,minmax(0,1fr))">
             <div class="tool-card">
               <span class="tool-code">scene.json</span>
@@ -302,25 +302,25 @@
         <li class="step-card">
           <span class="step-num">01</span>
           <h3>导入图集</h3>
-          <p>载入项目或从 Tiled / Aseprite JSON 开始，检查丢失报告与资源表，缺失资源会被标记出来。</p>
+          <p>从项目文件或 Tiled / Aseprite JSON 开始，先看导入报告与资源缺失提示。</p>
           <span class="step-foot">import → model</span>
         </li>
         <li class="step-card">
           <span class="step-num">02</span>
           <h3>绘制关卡</h3>
-          <p>用画笔、橡皮、填充与矩形选择铺设瓦片图层，调整顺序、可见性与锁定，随时撤销重做。</p>
+          <p>用画笔、橡皮、填充和矩形选区铺设瓦片，调整图层顺序、可见性与锁定。</p>
           <span class="step-foot">tile layers → commands</span>
         </li>
         <li class="step-card">
           <span class="step-num">03</span>
           <h3>编排实体与动画</h3>
-          <p>放置角色、宝箱与检查点，勾选碰撞体和触发器；在时间轴里切帧、改时长、设循环与锚点。</p>
+          <p>放置角色、怪物、宝箱与检查点，勾选碰撞体和触发器，在时间轴里切帧、改时长、设循环与锚点。</p>
           <span class="step-foot">entities → clip</span>
         </li>
         <li class="step-card">
           <span class="step-num">04</span>
           <h3>导出并试玩</h3>
-          <p>在浏览器里试玩验证碰撞与跳跃高度，然后导出中性 JSON、MoonBit 数据模块或 Tiled JSON。</p>
+          <p>按 P 验证碰撞、跳跃与触发器，再导出中性 JSON、MoonBit 数据模块或 Tiled JSON。</p>
           <span class="step-foot">preview → export</span>
         </li>
       </ol>

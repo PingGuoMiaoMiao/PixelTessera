@@ -13,6 +13,8 @@
     return;
   }
 
+  const TILE_IDS = Art.TILE_IDS;
+  const TILE_KINDS = TILE_IDS.length;
   const TILE_PX = 16;
   const RENDER_SCALE = 2;
   const EMBED = new URLSearchParams(location.search).has("embed");
@@ -151,19 +153,28 @@
     for (let c = 0; c < cols; c++) {
       if (c >= 17 && c <= 19) {
         set(ground, 12, c, 4);
-        set(ground, 13, c, 4);
+        set(ground, 13, c, 11);
       } else {
         set(ground, 12, c, 1);
         set(ground, 13, c, 2);
       }
     }
-    [4, 5, 6].forEach(function (c) { set(ground, 10, c, 3); });
-    [10, 11, 12, 13].forEach(function (c) { set(ground, 10, c, 3); });
+    // 苔石小径与高台
+    set(ground, 12, 8, 10);
+    set(ground, 12, 9, 10);
+    [4, 5, 6].forEach(function (c) { set(ground, 10, c, c === 5 ? 10 : 3); });
+    [10, 11, 12, 13].forEach(function (c) { set(ground, 10, c, (c === 11 || c === 12) ? 3 : 10); });
     [17, 18, 19].forEach(function (c) { set(ground, 10, c, 8); });
+    // 右侧砖墙遗迹
+    [9, 10, 11].forEach(function (r) {
+      set(ground, r, 22, 9);
+      set(ground, r, 23, r === 10 ? 10 : 9);
+    });
 
     [1, 8, 14, 21].forEach(function (c) { set(decor, 11, c, 6); });
-    [0, 3, 22].forEach(function (c) { set(decor, 11, c, 7); });
+    [0, 3, 20].forEach(function (c) { set(decor, 11, c, 7); });
     [5, 12].forEach(function (c) { set(decor, 9, c, 6); });
+    [11, 16].forEach(function (c) { set(decor, 11, c, 12); });
 
     const groundLayer = makeLayer("layer-ground", "地面", "tile", ground);
     const decorLayer = makeLayer("layer-decor", "装饰", "tile", decor);
@@ -181,9 +192,29 @@
         collider: false, trigger: false, clip: "", properties: {}
       },
       {
+        id: "ent-lantern-1", layerId: "layer-entities", prefab: "lantern", name: "提灯",
+        x: 52, y: 176, w: 12, h: 16, rotation: 0, scale: 1,
+        collider: false, trigger: false, clip: "", properties: {}
+      },
+      {
         id: "ent-slime-1", layerId: "layer-entities", prefab: "slime", name: "苔团怪",
         x: 113, y: 180, w: 14, h: 12, rotation: 0, scale: 1,
         collider: false, trigger: false, clip: "clip-slime", properties: {}
+      },
+      {
+        id: "ent-bat-1", layerId: "layer-entities", prefab: "bat", name: "夜行蝠",
+        x: 150, y: 92, w: 12, h: 10, rotation: 0, scale: 1,
+        collider: false, trigger: false, clip: "clip-bat", properties: {}
+      },
+      {
+        id: "ent-crystal-1", layerId: "layer-entities", prefab: "crystal", name: "晶簇",
+        x: 74, y: 146, w: 12, h: 14, rotation: 0, scale: 1,
+        collider: false, trigger: false, clip: "clip-crystal", properties: {}
+      },
+      {
+        id: "ent-bat-2", layerId: "layer-entities", prefab: "bat", name: "夜行蝠",
+        x: 300, y: 78, w: 12, h: 10, rotation: 0, scale: 1,
+        collider: false, trigger: false, clip: "clip-bat", properties: {}
       },
       {
         id: "ent-orb", layerId: "layer-entities", prefab: "orb", name: "能量球",
@@ -199,6 +230,16 @@
         id: "ent-flag", layerId: "layer-entities", prefab: "flag", name: "检查点",
         x: 241, y: 176, w: 14, h: 16, rotation: 0, scale: 1,
         collider: false, trigger: true, clip: "", properties: {}
+      },
+      {
+        id: "ent-lantern-2", layerId: "layer-entities", prefab: "lantern", name: "提灯",
+        x: 226, y: 176, w: 12, h: 16, rotation: 0, scale: 1,
+        collider: false, trigger: false, clip: "", properties: {}
+      },
+      {
+        id: "ent-crystal-2", layerId: "layer-entities", prefab: "crystal", name: "晶簇",
+        x: 322, y: 178, w: 12, h: 14, rotation: 0, scale: 1,
+        collider: false, trigger: false, clip: "clip-crystal", properties: {}
       },
       {
         id: "ent-slime-2", layerId: "layer-entities", prefab: "slime", name: "苔团怪",
@@ -226,7 +267,9 @@
       animations: [
         createClip("clip-walk", "角色行走", [150, 120, 150, 120], "loop", { x: 5, y: 12 }, ["step"]),
         createClip("clip-slime", "苔团怪", [220, 220], "pingpong", { x: 5, y: 8 }, []),
-        createClip("clip-orb", "能量球", [120, 140, 120, 140], "loop", { x: 5, y: 6 }, [])
+        createClip("clip-orb", "能量球", [120, 140, 120, 140], "loop", { x: 5, y: 6 }, []),
+        createClip("clip-bat", "夜行蝠", [110, 90], "pingpong", { x: 5, y: 5 }, []),
+        createClip("clip-crystal", "晶簇微光", [260, 180, 260], "loop", { x: 5, y: 10 }, [])
       ],
       assets: makeBuiltinAssets(),
       settings: { grid: true, snap: true, showColliders: true }
@@ -587,7 +630,8 @@
   function buildPalettes() {
     const tilePalette = $("tile-palette");
     tilePalette.innerHTML = "";
-    for (let id = 1; id <= 8; id++) {
+    for (let ti = 0; ti < TILE_IDS.length; ti++) {
+      const id = TILE_IDS[ti];
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "tile-btn" + (id === ui.brushTile ? " active" : "");
@@ -613,6 +657,7 @@
       });
       tilePalette.appendChild(btn);
     }
+    $("tile-count").textContent = TILE_KINDS + " 种";
 
     const entityPalette = $("entity-palette");
     entityPalette.innerHTML = "";
@@ -686,7 +731,8 @@
     ctx.imageSmoothingEnabled = false;
     ctx.fillStyle = "#f4ecdc";
     ctx.fillRect(0, 0, canvas.width, canvas.height);
-    for (let id = 1; id <= 8; id++) {
+    for (let ti = 0; ti < TILE_IDS.length; ti++) {
+      const id = TILE_IDS[ti];
       const x = ((id - 1) % 4) * 40;
       const y = Math.floor((id - 1) / 4) * 40;
       ctx.save();
@@ -1197,6 +1243,8 @@
     if (!clip) return "hero";
     const key = (clip.id + " " + clip.name).toLowerCase();
     if (key.indexOf("slime") >= 0 || key.indexOf("苔") >= 0 || key.indexOf("怪") >= 0) return "slime";
+    if (key.indexOf("bat") >= 0 || key.indexOf("蝠") >= 0) return "bat";
+    if (key.indexOf("crystal") >= 0 || key.indexOf("晶") >= 0) return "crystal";
     if (key.indexOf("orb") >= 0 || key.indexOf("能量") >= 0) return "orb";
     return "hero";
   }
@@ -2189,7 +2237,7 @@
     for (let i = 0; i < sc.layers.length; i++) {
       const layer = sc.layers[i];
       if (!layer.visible || layer.type !== "tile") continue;
-      if (layer.data[cy * sc.cols + cx] === 4) return true;
+      if (Art.isWaterTile(layer.data[cy * sc.cols + cx])) return true;
     }
     return false;
   }
@@ -2637,6 +2685,9 @@
   function inferPrefabFromName(name, type, props) {
     const text = (String(name || "") + " " + String(type || "")).toLowerCase();
     if (/hero|player|角色|玩家|旅行/.test(text)) return "hero";
+    if (/bat|蝠/.test(text)) return "bat";
+    if (/crystal|晶/.test(text)) return "crystal";
+    if (/lantern|灯/.test(text)) return "lantern";
     if (/slime|怪|史莱姆/.test(text)) return "slime";
     if (/chest|宝箱|箱/.test(text)) return "chest";
     if (/flag|check|trigger|检查|触发/.test(text)) return "flag";
@@ -2678,8 +2729,8 @@
           const raw = Number(gid) || 0;
           if (raw <= 0) return;
           const index = raw - 1;
-          if (index >= 8) gidOobCount++;
-          mapped[i] = (index % 8) + 1;
+          if (index >= TILE_KINDS) gidOobCount++;
+          mapped[i] = (index % TILE_KINDS) + 1;
         });
         layers.push({
           id: layer.id ? "tiled-layer-" + layer.id : uid("layer"),
@@ -2743,10 +2794,10 @@
     if (layers.length > LIMITS.layers) {
       throw new Error("导入的图层数量超过上限 " + LIMITS.layers);
     }
-    if (gidOobCount > 0) notes.push(gidOobCount + " 个图块 GID 超出内置 8 种图块范围，已按 8 循环映射。");
+    if (gidOobCount > 0) notes.push(gidOobCount + " 个图块 GID 超出内置 " + TILE_KINDS + " 种图块范围，已按 " + TILE_KINDS + " 循环映射。");
     const tileset = Array.isArray(data.tilesets) && data.tilesets.length ? data.tilesets[0] : null;
     if (tileset) {
-      notes.push("外部 tileset 图像未导入；统一映射为内置 8 种图块，原图集记录在资源表中并标记为缺失。");
+      notes.push("外部 tileset 图像未导入；统一映射为内置 " + TILE_KINDS + " 种图块，原图集记录在资源表中并标记为缺失。");
     } else {
       notes.push("源文件未包含 tileset 信息，使用内置图块。");
     }
