@@ -2,6 +2,7 @@
  * PixelTessera — browser editor implementation.
  * Headless-style project model + command history + canvas renderer + browser playtest.
  * Copyright (c) 2026 苹果喵喵 · MIT License (see LICENSE).
+ * SPDX-License-Identifier: MIT
  */
 (function () {
   "use strict";

@@ -2,6 +2,7 @@
  * PixelTessera — product feature page styles.
  * Design language inspired by warm paper / pixel-border editorial layouts.
  * Copyright (c) 2026 苹果喵喵 — MIT License (see LICENSE).
+ * SPDX-License-Identifier: MIT
  */
 @font-face {
   font-family: "Fusion Pixel 12";
@@ -184,9 +185,9 @@ button, input, select, textarea { font: inherit; }
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 18px;
-  padding-top: 66px;
-  padding-bottom: 8px;
+  gap: 22px;
+  padding-top: 72px;
+  padding-bottom: 12px;
 }
 .crumbs {
   display: flex;
@@ -310,7 +311,7 @@ mark.pixel-mark {
 .window-foot a:hover { text-decoration: underline; }
 
 /* ---------- stats ---------- */
-.stats-wrap { padding-top: 34px; }
+.stats-wrap { padding-top: 32px; }
 .stats {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -323,10 +324,10 @@ mark.pixel-mark {
   flex-direction: column-reverse;
   align-items: center;
   justify-content: flex-end;
-  gap: 5px;
-  padding: 22px 14px 24px;
+  gap: 8px;
+  padding: 24px 16px;
   text-align: center;
-  border-left: 1.5px solid var(--line-soft);
+  border-left: 1.5px solid var(--sunk);
 }
 .stat:first-child { border-left: 0; }
 .stat-n {
@@ -339,8 +340,8 @@ mark.pixel-mark {
 .stat-label { margin: 0; color: var(--ink-soft); font-size: 13px; line-height: 1.5; }
 
 /* ---------- sections ---------- */
-.section { padding-top: 102px; }
-.section-head { text-align: center; margin-bottom: 34px; }
+.section { padding-top: 104px; }
+.section-head { text-align: center; margin-bottom: 40px; }
 .section-head.left { text-align: left; margin-bottom: 18px; }
 .eyebrow {
   display: inline-flex;
@@ -397,14 +398,14 @@ mark.pixel-mark {
   font-weight: 500;
   letter-spacing: 0.06em;
   color: var(--muted);
-  border-bottom: 1.5px solid var(--line-soft);
+  border-bottom: 1.5px solid var(--sunk);
 }
 .compare-table th:first-child,
 .compare-table td:first-child { width: 43%; }
 .compare-table td {
   padding: 17px 24px;
   vertical-align: top;
-  border-top: 1.5px solid var(--line-soft);
+  border-top: 1.5px solid var(--sunk);
   font-size: 14px;
   line-height: 1.65;
 }
@@ -447,8 +448,8 @@ mark.pixel-mark {
 .feature-rows {
   display: flex;
   flex-direction: column;
-  gap: 92px;
-  padding-top: 94px;
+  gap: 88px;
+  padding-top: 96px;
 }
 .feature-row { scroll-margin-top: 96px; }
 .feature-row.plain {
@@ -459,7 +460,7 @@ mark.pixel-mark {
 .feature-row.plain .feature-copy { align-items: flex-start; }
 .feature-row.split {
   display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   gap: 64px;
   align-items: center;
 }
@@ -624,9 +625,9 @@ mark.pixel-mark {
   background: var(--paper);
 }
 .detail-item {
-  padding: 21px 24px 22px;
-  border-top: 1.5px solid var(--line-soft);
-  border-left: 1.5px solid var(--line-soft);
+  padding: 22px 24px;
+  border-top: 1.5px solid var(--sunk);
+  border-left: 1.5px solid var(--sunk);
 }
 .detail-item:nth-child(1), .detail-item:nth-child(2) { border-top: 0; }
 .detail-item:nth-child(odd) { border-left: 0; }
@@ -712,7 +713,7 @@ mark.pixel-mark {
   justify-content: space-between;
   gap: 16px;
   padding: 11px 0;
-  border-top: 1.5px solid var(--line-soft);
+  border-top: 1.5px solid var(--sunk);
   font-size: 13px;
   color: var(--ink-soft);
 }
@@ -778,7 +779,7 @@ kbd {
   border: 1.5px solid var(--line);
   background: var(--paper);
 }
-.faq-item { border-top: 1.5px solid var(--line-soft); }
+.faq-item { border-top: 1.5px solid var(--sunk); }
 .faq-item:first-child { border-top: 0; }
 .faq-item summary {
   list-style: none;
@@ -827,12 +828,12 @@ kbd {
 }
 
 /* ---------- finale ---------- */
-.finale-wrap { padding-top: 120px; }
+.finale-wrap { padding-top: 136px; }
 .finale {
   background: var(--paper);
   border: 1.5px solid var(--line);
   box-shadow: 6px 6px 0 var(--shadow-hard);
-  padding: 60px 24px 62px;
+  padding: 72px 24px;
   text-align: center;
   display: flex;
   flex-direction: column;
@@ -844,7 +845,7 @@ kbd {
 
 /* ---------- footer ---------- */
 .site-footer {
-  margin-top: 106px;
+  margin-top: 96px;
   border-top: 1.5px solid var(--line);
   background: var(--paper);
 }
@@ -901,6 +902,7 @@ kbd {
 .reveal { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .btn, .tool-card { transition: none; }
 }
 
 /* ---------- responsive ---------- */
@@ -915,7 +917,8 @@ kbd {
 @media (max-width: 760px) {
   .hero { padding-top: 44px; gap: 16px; }
   .display { font-size: 36px; }
-  .section { padding-top: 76px; }
+  .section { padding-top: 72px; }
+  .section-head { margin-bottom: 28px; }
   .section-title { font-size: 30px; }
   .feature-rows { gap: 64px; padding-top: 68px; }
   .feature-row.split { grid-template-columns: minmax(0, 1fr); gap: 24px; }
@@ -924,16 +927,16 @@ kbd {
   .feature-copy h3 { font-size: 30px; }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stat:nth-child(odd) { border-left: 0; }
-  .stat:nth-child(n+3) { border-top: 1.5px solid var(--line-soft); }
+  .stat:nth-child(n+3) { border-top: 1.5px solid var(--sunk); }
   .compare-table th, .compare-table td { padding-inline: 14px; }
   .compare-table td { font-size: 13px; }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .keys-grid { grid-template-columns: minmax(0, 1fr); }
-  .keys-grid .key-row:nth-child(2) { border-top: 1.5px solid var(--line-soft); }
+  .keys-grid .key-row:nth-child(2) { border-top: 1.5px solid var(--sunk); }
   .details-grid { grid-template-columns: minmax(0, 1fr); }
   .detail-item { border-left: 0; }
-  .detail-item:nth-child(2) { border-top: 1.5px solid var(--line-soft); }
+  .detail-item:nth-child(2) { border-top: 1.5px solid var(--sunk); }
   .window-frame iframe { height: 480px; }
   .finale h2 { font-size: 32px; }
   .finale { padding: 44px 20px; }
@@ -957,7 +960,7 @@ kbd {
   .stat-n { font-size: 36px; }
   .compare-table, .compare-table tbody, .compare-table tr, .compare-table td { display: block; width: 100%; }
   .compare-table thead { display: none; }
-  .compare-table td:first-child { width: 100%; border-top: 1.5px solid var(--line-soft); padding-bottom: 4px; border-bottom: 0; }
+  .compare-table td:first-child { width: 100%; border-top: 1.5px solid var(--sunk); padding-bottom: 4px; border-bottom: 0; }
   .compare-table td.fix { border-top: 0; padding-top: 4px; padding-bottom: 16px; }
   .compare-table tr:first-child td.pain { border-top: 0; }
   .steps, .tool-grid { grid-template-columns: minmax(0, 1fr); }

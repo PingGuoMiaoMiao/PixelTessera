@@ -19,7 +19,7 @@
   --font-sans: "Geist Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
   --font-mono: ui-monospace, "SFMono-Regular", Consolas, "Courier New", monospace;
   --bg: #f3eee5;
-  --dot: #d9ccb8;
+  --dot: #d7cab6;
   --paper: #fffcf5;
   --paper-2: #f4ecdc;
   --paper-3: #fffdf8;
@@ -166,9 +166,9 @@ img, canvas, svg { max-width: 100%; }
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 18px;
-  padding-top: 68px;
-  padding-bottom: 8px;
+  gap: 22px;
+  padding-top: 72px;
+  padding-bottom: 12px;
 }
 .crumbs {
   display: flex;
@@ -422,7 +422,7 @@ img, canvas, svg { max-width: 100%; }
 
 /* ---------- generic section ---------- */
 .section { padding-top: 104px; }
-.section-head { text-align: center; margin-bottom: 38px; }
+.section-head { text-align: center; margin-bottom: 40px; }
 .section-title {
   margin: 0;
   font-family: var(--font-display);
@@ -798,7 +798,7 @@ img, canvas, svg { max-width: 100%; }
 /* ---------- finale ---------- */
 .finale-wrap { padding-top: 136px; }
 .finale {
-  padding: 64px 24px;
+  padding: 72px 24px;
   text-align: center;
   display: flex;
   flex-direction: column;
